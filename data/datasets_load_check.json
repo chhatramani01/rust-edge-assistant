@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "datasets_version": "5.2.0",
+  "method": "datasets.load_dataset(\"json\", data_files={five absolute split paths}); no explicit Features and no custom loading script",
+  "split_rows": {
+    "train": 84000,
+    "validation": 12000,
+    "test": 12000,
+    "ood": 12000,
+    "challenge": 120
+  },
+  "all_rows_iterated_after_arrow_load": true,
+  "decoded_tool_results_checked": 98107,
+  "replay_messages_verified": true,
+  "input_sha256": {
+    "train.jsonl.gz": "1697fa0cae0a4c67e14ce8998c83e99b1825b3094beac30de7a95537c719f0e3",
+    "validation.jsonl.gz": "b1d5fc70ee5eaa3203fe630c7026209f5175e6ce28de2371034a94533624e269",
+    "test.jsonl.gz": "f6df856235f02e1bb3a33e3cedc88c7c66296a415323254931d160e0d8f9ad9c",
+    "ood.jsonl.gz": "d2bb966ef677609367a141a16f67fb84163f9d619de447ab21bd736e88eb0a18",
+    "challenge.jsonl.gz": "6992e8f9d23fb9e0e9ff2afe665164b859f32a76c80ccfadac6cb3515ce6775e"
+  },
+  "features": {
+    "arguments": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "case_type": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "entity_group": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "final_answer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "intent": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "intent_id": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "messages": {
+      "feature": {
+        "_type": "Json"
+      },
+      "_type": "List"
+    },
+    "provenance": {
+      "author": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "fixture_execution": {
+        "dtype": "bool",
+        "_type": "Value"
+      },
+      "generator_version": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "license": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "live_data": {
+        "dtype": "bool",
+        "_type": "Value"
+      },
+      "method": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "seed": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "synthetic": {
+        "dtype": "bool",
+        "_type": "Value"
+      }
+    },
+    "schema_ref": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "split": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "template_family": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "tool_calls": {
+      "feature": {
+        "function": {
+          "arguments": {
+            "dtype": "string",
+            "_type": "Value"
+          },
+          "name": {
+            "dtype": "string",
+            "_type": "Value"
+          }
+        },
+        "id": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    },
+    "tool_results": {
+      "feature": {
+        "name": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "result": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "tool_call_id": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    },
+    "user_text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "dataset_card_front_matter_parsed": true,
+  "tsv_preservation_sha256": {
+    "train.tsv": "d83ef65fda8ec84a8876a2984efd5e75c500bcb028f54e25b57617769862dd2e",
+    "validation.tsv": "5aaccbdc4d579ccdb4a3f5f9303307a66df1538aceef20cb86f3e091cdc592cd",
+    "test.tsv": "e7411437b9270e80658e208dfb2bf00abdeef06ff275d3280449ce752704f387",
+    "ood.tsv": "8c1765a75f37f4d2d6ea9926afb89c49560a3adf88d8179e703c659ea136bf5d",
+    "challenge.tsv": "850da5ee5f1005ff67eed3244032453df15ba6afe9bd21b6b865b23128cc98e0"
+  }
+}

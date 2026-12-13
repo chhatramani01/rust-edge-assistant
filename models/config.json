@@ -1,0 +1,37 @@
+{
+  "format": "EDGRTR02",
+  "version": "0.2.0",
+  "model_type": "custom_rust_intent_mlp",
+  "task": "text-classification",
+  "features": 512,
+  "hidden_size": 48,
+  "num_labels": 12,
+  "max_input_bytes": 192,
+  "input_encoding": "ASCII",
+  "id2label": {
+    "0": "workspace_list",
+    "1": "workspace_read",
+    "2": "workspace_search",
+    "3": "website_fetch",
+    "4": "dataset_info",
+    "5": "watch_add",
+    "6": "watch_check",
+    "7": "plugin_call",
+    "8": "calculate",
+    "9": "general_qa",
+    "10": "clarify",
+    "11": "unsupported"
+  },
+  "quantization": {
+    "weight_storage": "int8",
+    "scheme": "symmetric_per_output_row",
+    "scales": "float32",
+    "biases": "float32",
+    "compute": "float32"
+  },
+  "parameters": 25212,
+  "int8_file_bytes": 25648,
+  "workspace_bytes": 2288,
+  "not_a_generative_language_model": true,
+  "rust_loader": "edge_router_core::Model::from_bytes"
+}

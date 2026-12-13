@@ -1,0 +1,2292 @@
+/workspace/scratch/7b8510fbb2be/rust-personal-assistant/firmware/artifacts/esp32s3-router.elf:     file format elf32-xtensa-le
+
+
+Disassembly of section .rwtext:
+
+Disassembly of section .vectors:
+
+Disassembly of section .text:
+
+4201079c <main>:
+4201079c:	150136        	entry	a1, 0xa80
+4201079f:	fe3281        	l32r	a8, 42010068 <sym_rtc_slow_persistent_start+0x24> (60007058 <_rtc_slow_bss_end+0x10007058>)
+420107a2:	0020c0        	memw
+420107a5:	0898      	l32i.n	a9, a8, 0
+420107a7:	0020c0        	memw
+420107aa:	0888      	l32i.n	a8, a8, 0
+420107ac:	fe3081        	l32r	a8, 4201006c <sym_rtc_slow_persistent_start+0x28> (60007050 <_rtc_slow_bss_end+0x10007050>)
+420107af:	0020c0        	memw
+420107b2:	0888      	l32i.n	a8, a8, 0
+420107b4:	208110        	or	a8, a1, a1
+420107b7:	fe2e91        	l32r	a9, 42010070 <sym_rtc_slow_persistent_start+0x2c> (3fc89e30 <_bss_end>)
+420107ba:	023987        	bltu	a9, a8, 420107c0 <main+0x24>
+420107bd:	044186        	j	420118c7 <main+0x112b>
+420107c0:	fe2d91        	l32r	a9, 42010074 <sym_rtc_slow_persistent_start+0x30> (3fcdb700 <_stack_start>)
+420107c3:	02b987        	bgeu	a9, a8, 420107c9 <main+0x2d>
+420107c6:	043f46        	j	420118c7 <main+0x112b>
+420107c9:	fe2b81        	l32r	a8, 42010078 <sym_rtc_slow_persistent_start+0x34> (3fc89e6c <__stack_chk_guard>)
+420107cc:	fe2c91        	l32r	a9, 4201007c <sym_rtc_slow_persistent_start+0x38> (8000007c <_rtc_fast_bss_end+0x1ff0207c>)
+420107cf:	139080        	wsr.dbreaka0	a8
+420107d2:	13a090        	wsr.dbreakc0	a9
+420107d5:	88a082        	movi	a8, 136
+420107d8:	fe2a61        	l32r	a6, 42010080 <sym_rtc_slow_persistent_start+0x3c> (3fc8997c <_RNvNtCs31xVyTotjAn_7esp_hal6system20PERIPHERAL_REF_COUNT>)
+420107db:	768a      	add.n	a7, a6, a8
+420107dd:	006580        	rsil	a8, 5
+420107e0:	0020c0        	memw
+420107e3:	fe2891        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+420107e6:	03eba0        	rsr.prid	a10
+420107e9:	109a90        	and	a9, a10, a9
+420107ec:	00a122        	movi	a2, 0x100
+420107ef:	130c20        	wsr.scompare1	a2
+420107f2:	09ad      	mov.n	a10, a9
+420107f4:	00e7a2        	s32c1i	a10, a7, 0
+420107f7:	041a27        	beq	a10, a2, 420107ff <main+0x63>
+420107fa:	0b0c      	movi.n	a11, 0
+420107fc:	000046        	j	42010801 <main+0x65>
+420107ff:	1b0c      	movi.n	a11, 1
+42010801:	0020c0        	memw
+42010804:	036b56        	bnez	a11, 4201083e <main+0xa2>
+42010807:	0b0c      	movi.n	a11, 0
+42010809:	1c0c      	movi.n	a12, 1
+4201080b:	029a97        	bne	a10, a9, 42010811 <main+0x75>
+4201080e:	05c5c6        	j	42011f29 <main+0x178d>
+42010811:	0020c0        	memw
+42010814:	13e680        	wsr.ps	a8
+42010817:	002010        	rsync
+4201081a:	006580        	rsil	a8, 5
+4201081d:	0020c0        	memw
+42010820:	fe1991        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+42010823:	03eba0        	rsr.prid	a10
+42010826:	109a90        	and	a9, a10, a9
+42010829:	130c20        	wsr.scompare1	a2
+4201082c:	09ad      	mov.n	a10, a9
+4201082e:	00e7a2        	s32c1i	a10, a7, 0
+42010831:	0cdd      	mov.n	a13, a12
+42010833:	011a27        	beq	a10, a2, 42010838 <main+0x9c>
+42010836:	0bdd      	mov.n	a13, a11
+42010838:	0020c0        	memw
+4201083b:	cc1d66        	bnei	a13, 1, 4201080b <main+0x6f>
+4201083e:	f97c      	movi.n	a9, -1
+42010840:	a199      	s32i.n	a9, a1, 40
+42010842:	022987        	blt	a9, a8, 42010848 <main+0xac>
+42010845:	05b806        	j	42011f29 <main+0x178d>
+42010848:	090c      	movi.n	a9, 0
+4201084a:	fe0fa1        	l32r	a10, 42010088 <sym_rtc_slow_persistent_start+0x44> (3c006e80 <_RNvNtNtNtCs6xIAXtVNyxs_4core7unicode12unicode_data11white_space14WHITESPACE_MAP+0x100>)
+4201084d:	ba9a      	add.n	a11, a10, a9
+4201084f:	000bb2        	l8ui	a11, a11, 0
+42010852:	a0bb60        	addx4	a11, a11, a6
+42010855:	0bc8      	l32i.n	a12, a11, 0
+42010857:	cc1b      	addi.n	a12, a12, 1
+42010859:	0bc9      	s32i.n	a12, a11, 0
+4201085b:	991b      	addi.n	a9, a9, 1
+4201085d:	ec5966        	bnei	a9, 5, 4201084d <main+0xb1>
+42010860:	090c      	movi.n	a9, 0
+42010862:	fe0aa1        	l32r	a10, 4201008c <sym_rtc_slow_persistent_start+0x48> (3c006e85 <_RNvNtNtNtCs6xIAXtVNyxs_4core7unicode12unicode_data11white_space14WHITESPACE_MAP+0x105>)
+42010865:	fe0ab1        	l32r	a11, 42010090 <sym_rtc_slow_persistent_start+0x4c> (3c000120 <_rodata_start>)
+42010868:	2c2c      	movi.n	a12, 34
+4201086a:	da9a      	add.n	a13, a10, a9
+4201086c:	000dd2        	l8ui	a13, a13, 0
+4201086f:	a0ed60        	addx4	a14, a13, a6
+42010872:	0ee8      	l32i.n	a14, a14, 0
+42010874:	19be56        	bnez	a14, 42010a13 <main+0x277>
+42010877:	a0ddb0        	addx4	a13, a13, a11
+4201087a:	0dd8      	l32i.n	a13, a13, 0
+4201087c:	000da0        	jx	a13
+4201087f:	fe07d1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+42010882:	0020c0        	memw
+42010885:	0de8      	l32i.n	a14, a13, 0
+42010887:	df7c      	movi.n	a15, -3
+42010889:	005f86        	j	42010a0b <main+0x26f>
+4201088c:	fe02d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+4201088f:	002a06        	j	4201093b <main+0x19f>
+42010892:	fe02d1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+42010895:	0020c0        	memw
+42010898:	0de8      	l32i.n	a14, a13, 0
+4201089a:	ef7c      	movi.n	a15, -2
+4201089c:	005ac6        	j	42010a0b <main+0x26f>
+4201089f:	fdfdd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420108a2:	0020c0        	memw
+420108a5:	0de8      	l32i.n	a14, a13, 0
+420108a7:	fe04f1        	l32r	a15, 420100b8 <sym_rtc_slow_persistent_start+0x74> (ffefffff <_rtc_fast_bss_end+0x9fe01fff>)
+420108aa:	005746        	j	42010a0b <main+0x26f>
+420108ad:	fdf9d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420108b0:	0020c0        	memw
+420108b3:	0de8      	l32i.n	a14, a13, 0
+420108b5:	fdf8f1        	l32r	a15, 42010098 <sym_rtc_slow_persistent_start+0x54> (ff7fffff <_rtc_fast_bss_end+0x9f701fff>)
+420108b8:	0053c6        	j	42010a0b <main+0x26f>
+420108bb:	fdf8d1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+420108be:	001946        	j	42010927 <main+0x18b>
+420108c1:	fdf6d1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+420108c4:	000406        	j	420108d8 <main+0x13c>
+420108c7:	fdf3d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420108ca:	0020c0        	memw
+420108cd:	0de8      	l32i.n	a14, a13, 0
+420108cf:	fdfcf1        	l32r	a15, 420100c0 <sym_rtc_slow_persistent_start+0x7c> (fffff7ff <_rtc_fast_bss_end+0x9ff017ff>)
+420108d2:	004d46        	j	42010a0b <main+0x26f>
+420108d5:	fdefd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420108d8:	0020c0        	memw
+420108db:	0de8      	l32i.n	a14, a13, 0
+420108dd:	ff6c      	movi.n	a15, -17
+420108df:	004a06        	j	42010a0b <main+0x26f>
+420108e2:	fdecd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420108e5:	0020c0        	memw
+420108e8:	0de8      	l32i.n	a14, a13, 0
+420108ea:	fdeff1        	l32r	a15, 420100a8 <sym_rtc_slow_persistent_start+0x64> (ffff7fff <_rtc_fast_bss_end+0x9fef9fff>)
+420108ed:	004686        	j	42010a0b <main+0x26f>
+420108f0:	fde9d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420108f3:	0020c0        	memw
+420108f6:	0de8      	l32i.n	a14, a13, 0
+420108f8:	fdedf1        	l32r	a15, 420100ac <sym_rtc_slow_persistent_start+0x68> (ffffdfff <_rtc_fast_bss_end+0x9fefffff>)
+420108fb:	004306        	j	42010a0b <main+0x26f>
+420108fe:	fde5d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+42010901:	0020c0        	memw
+42010904:	0de8      	l32i.n	a14, a13, 0
+42010906:	fdf4f1        	l32r	a15, 420100d8 <sym_rtc_slow_persistent_start+0x94> (efffffff <_rtc_fast_bss_end+0x8ff01fff>)
+42010909:	003f86        	j	42010a0b <main+0x26f>
+4201090c:	fde2d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+4201090f:	002706        	j	420109af <main+0x213>
+42010912:	fdf0d1        	l32r	a13, 420100d4 <sym_rtc_slow_persistent_start+0x90> (600c0008 <_rtc_slow_bss_end+0x100c0008>)
+42010915:	002c86        	j	420109cb <main+0x22f>
+42010918:	fddfd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+4201091b:	002b06        	j	420109cb <main+0x22f>
+4201091e:	fddfd1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+42010921:	000c46        	j	42010956 <main+0x1ba>
+42010924:	fddcd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+42010927:	0020c0        	memw
+4201092a:	0de8      	l32i.n	a14, a13, 0
+4201092c:	ffaef2        	movi	a15, 0xfffffeff
+4201092f:	003606        	j	42010a0b <main+0x26f>
+42010932:	fdd8d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+42010935:	002f06        	j	420109f5 <main+0x259>
+42010938:	fdd9d1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+4201093b:	0020c0        	memw
+4201093e:	0de8      	l32i.n	a14, a13, 0
+42010940:	bf7c      	movi.n	a15, -5
+42010942:	003146        	j	42010a0b <main+0x26f>
+42010945:	fde1d1        	l32r	a13, 420100cc <sym_rtc_slow_persistent_start+0x88> (60004f20 <_rtc_slow_bss_end+0x10004f20>)
+42010948:	0020c0        	memw
+4201094b:	0de8      	l32i.n	a14, a13, 0
+4201094d:	fde0f1        	l32r	a15, 420100d0 <sym_rtc_slow_persistent_start+0x8c> (7fffffff <_rtc_fast_bss_end+0x1ff01fff>)
+42010950:	002dc6        	j	42010a0b <main+0x26f>
+42010953:	fdd0d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+42010956:	0020c0        	memw
+42010959:	0de8      	l32i.n	a14, a13, 0
+4201095b:	bfaff2        	movi	a15, -65
+4201095e:	002a46        	j	42010a0b <main+0x26f>
+42010961:	fdccd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+42010964:	0020c0        	memw
+42010967:	0de8      	l32i.n	a14, a13, 0
+42010969:	fdd4f1        	l32r	a15, 420100bc <sym_rtc_slow_persistent_start+0x78> (fffdffff <_rtc_fast_bss_end+0x9fee1fff>)
+4201096c:	0026c6        	j	42010a0b <main+0x26f>
+4201096f:	fdcbd1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+42010972:	001c46        	j	420109e7 <main+0x24b>
+42010975:	fdc9d1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+42010978:	0020c0        	memw
+4201097b:	0de8      	l32i.n	a14, a13, 0
+4201097d:	7f7c      	movi.n	a15, -9
+4201097f:	002206        	j	42010a0b <main+0x26f>
+42010982:	fdc4d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+42010985:	0020c0        	memw
+42010988:	0de8      	l32i.n	a14, a13, 0
+4201098a:	fdcef1        	l32r	a15, 420100c4 <sym_rtc_slow_persistent_start+0x80> (ffdfffff <_rtc_fast_bss_end+0x9fd01fff>)
+4201098d:	001e86        	j	42010a0b <main+0x26f>
+42010990:	fdc1d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+42010993:	0020c0        	memw
+42010996:	0de8      	l32i.n	a14, a13, 0
+42010998:	fdccf1        	l32r	a15, 420100c8 <sym_rtc_slow_persistent_start+0x84> (fffbffff <_rtc_fast_bss_end+0x9fec1fff>)
+4201099b:	001b06        	j	42010a0b <main+0x26f>
+4201099e:	fdbdd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420109a1:	0020c0        	memw
+420109a4:	0de8      	l32i.n	a14, a13, 0
+420109a6:	fdbef1        	l32r	a15, 420100a0 <sym_rtc_slow_persistent_start+0x5c> (feffffff <_rtc_fast_bss_end+0x9ef01fff>)
+420109a9:	001786        	j	42010a0b <main+0x26f>
+420109ac:	fdbcd1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+420109af:	0020c0        	memw
+420109b2:	0de8      	l32i.n	a14, a13, 0
+420109b4:	ffabf2        	movi	a15, 0xfffffbff
+420109b7:	001406        	j	42010a0b <main+0x26f>
+420109ba:	fdb6d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420109bd:	0020c0        	memw
+420109c0:	0de8      	l32i.n	a14, a13, 0
+420109c2:	fdbcf1        	l32r	a15, 420100b4 <sym_rtc_slow_persistent_start+0x70> (fffeffff <_rtc_fast_bss_end+0x9fef1fff>)
+420109c5:	001086        	j	42010a0b <main+0x26f>
+420109c8:	fdb5d1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+420109cb:	0020c0        	memw
+420109ce:	0de8      	l32i.n	a14, a13, 0
+420109d0:	7faff2        	movi	a15, -129
+420109d3:	000d06        	j	42010a0b <main+0x26f>
+420109d6:	fdafd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420109d9:	0020c0        	memw
+420109dc:	0de8      	l32i.n	a14, a13, 0
+420109de:	fdb4f1        	l32r	a15, 420100b0 <sym_rtc_slow_persistent_start+0x6c> (dfffffff <_rtc_fast_bss_end+0x7ff01fff>)
+420109e1:	000986        	j	42010a0b <main+0x26f>
+420109e4:	fdacd1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+420109e7:	0020c0        	memw
+420109ea:	0de8      	l32i.n	a14, a13, 0
+420109ec:	dfaff2        	movi	a15, -33
+420109ef:	000606        	j	42010a0b <main+0x26f>
+420109f2:	fdaad1        	l32r	a13, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+420109f5:	0020c0        	memw
+420109f8:	0de8      	l32i.n	a14, a13, 0
+420109fa:	ffadf2        	movi	a15, 0xfffffdff
+420109fd:	000286        	j	42010a0b <main+0x26f>
+42010a00:	fda5d1        	l32r	a13, 42010094 <sym_rtc_slow_persistent_start+0x50> (600c0018 <_rtc_slow_bss_end+0x100c0018>)
+42010a03:	0020c0        	memw
+42010a06:	0de8      	l32i.n	a14, a13, 0
+42010a08:	fda7f1        	l32r	a15, 420100a4 <sym_rtc_slow_persistent_start+0x60> (fff7ffff <_rtc_fast_bss_end+0x9fe81fff>)
+42010a0b:	10eef0        	and	a14, a14, a15
+42010a0e:	0020c0        	memw
+42010a11:	0de9      	s32i.n	a14, a13, 0
+42010a13:	991b      	addi.n	a9, a9, 1
+42010a15:	0219c7        	beq	a9, a12, 42010a1b <main+0x27f>
+42010a18:	ff9386        	j	4201086a <main+0xce>
+42010a1b:	0020c0        	memw
+42010a1e:	226622        	s32i	a2, a6, 136
+42010a21:	0020c0        	memw
+42010a24:	13e680        	wsr.ps	a8
+42010a27:	002010        	rsync
+42010a2a:	006580        	rsil	a8, 5
+42010a2d:	0020c0        	memw
+42010a30:	fd9591        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+42010a33:	03eba0        	rsr.prid	a10
+42010a36:	10aa90        	and	a10, a10, a9
+42010a39:	fda891        	l32r	a9, 420100dc <sym_rtc_slow_persistent_start+0x98> (3fc89974 <_RNvCs31xVyTotjAn_7esp_hal12ESP_HAL_LOCK>)
+42010a3c:	130c20        	wsr.scompare1	a2
+42010a3f:	0abd      	mov.n	a11, a10
+42010a41:	00e9b2        	s32c1i	a11, a9, 0
+42010a44:	041b27        	beq	a11, a2, 42010a4c <main+0x2b0>
+42010a47:	0c0c      	movi.n	a12, 0
+42010a49:	000046        	j	42010a4e <main+0x2b2>
+42010a4c:	1c0c      	movi.n	a12, 1
+42010a4e:	0020c0        	memw
+42010a51:	03cc56        	bnez	a12, 42010a91 <main+0x2f5>
+42010a54:	0c0c      	movi.n	a12, 0
+42010a56:	1d0c      	movi.n	a13, 1
+42010a58:	2f1ba7        	beq	a11, a10, 42010a8b <main+0x2ef>
+42010a5b:	0020c0        	memw
+42010a5e:	13e680        	wsr.ps	a8
+42010a61:	002010        	rsync
+42010a64:	006580        	rsil	a8, 5
+42010a67:	0020c0        	memw
+42010a6a:	fd86a1        	l32r	a10, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+42010a6d:	03ebb0        	rsr.prid	a11
+42010a70:	10aba0        	and	a10, a11, a10
+42010a73:	130c20        	wsr.scompare1	a2
+42010a76:	0abd      	mov.n	a11, a10
+42010a78:	00e9b2        	s32c1i	a11, a9, 0
+42010a7b:	0ded      	mov.n	a14, a13
+42010a7d:	011b27        	beq	a11, a2, 42010a82 <main+0x2e6>
+42010a80:	0ced      	mov.n	a14, a12
+42010a82:	0020c0        	memw
+42010a85:	cf1e66        	bnei	a14, 1, 42010a58 <main+0x2bc>
+42010a88:	000146        	j	42010a91 <main+0x2f5>
+42010a8b:	fd95a1        	l32r	a10, 420100e0 <sym_rtc_slow_persistent_start+0x9c> (80000000 <_rtc_fast_bss_end+0x1ff02000>)
+42010a8e:	2088a0        	or	a8, a8, a10
+42010a91:	fd94b1        	l32r	a11, 420100e4 <sym_rtc_slow_persistent_start+0xa0> (3fc89dd8 <_ESP_HAL_DEVICE_PERIPHERALS>)
+42010a94:	000ba2        	l8ui	a10, a11, 0
+42010a97:	021a66        	bnei	a10, 1, 42010a9d <main+0x301>
+42010a9a:	038bc6        	j	420118cd <main+0x1131>
+42010a9d:	6179      	s32i.n	a7, a1, 24
+42010a9f:	1a0c      	movi.n	a10, 1
+42010aa1:	004ba2        	s8i	a10, a11, 0
+42010aa4:	00d896        	bltz	a8, 42010ab5 <main+0x319>
+42010aa7:	0020c0        	memw
+42010aaa:	0929      	s32i.n	a2, a9, 0
+42010aac:	0020c0        	memw
+42010aaf:	13e680        	wsr.ps	a8
+42010ab2:	002010        	rsync
+42010ab5:	10a182        	movi	a8, 0x110
+42010ab8:	fd8c71        	l32r	a7, 420100e8 <sym_rtc_slow_persistent_start+0xa4> (3fc89a08 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks10CLOCK_TREE>)
+42010abb:	d78a      	add.n	a13, a7, a8
+42010abd:	006550        	rsil	a5, 5
+42010ac0:	0020c0        	memw
+42010ac3:	fd7081        	l32r	a8, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+42010ac6:	03eb90        	rsr.prid	a9
+42010ac9:	108980        	and	a8, a9, a8
+42010acc:	130c20        	wsr.scompare1	a2
+42010acf:	089d      	mov.n	a9, a8
+42010ad1:	00ed92        	s32c1i	a9, a13, 0
+42010ad4:	011927        	beq	a9, a2, 42010ad9 <main+0x33d>
+42010ad7:	0a0c      	movi.n	a10, 0
+42010ad9:	0020c0        	memw
+42010adc:	036a56        	bnez	a10, 42010b16 <main+0x37a>
+42010adf:	0a0c      	movi.n	a10, 0
+42010ae1:	1b0c      	movi.n	a11, 1
+42010ae3:	029987        	bne	a9, a8, 42010ae9 <main+0x34d>
+42010ae6:	051146        	j	42011f2f <main+0x1793>
+42010ae9:	0020c0        	memw
+42010aec:	13e650        	wsr.ps	a5
+42010aef:	002010        	rsync
+42010af2:	006550        	rsil	a5, 5
+42010af5:	0020c0        	memw
+42010af8:	fd6381        	l32r	a8, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+42010afb:	03eb90        	rsr.prid	a9
+42010afe:	108980        	and	a8, a9, a8
+42010b01:	130c20        	wsr.scompare1	a2
+42010b04:	089d      	mov.n	a9, a8
+42010b06:	00ed92        	s32c1i	a9, a13, 0
+42010b09:	0bcd      	mov.n	a12, a11
+42010b0b:	011927        	beq	a9, a2, 42010b10 <main+0x374>
+42010b0e:	0acd      	mov.n	a12, a10
+42010b10:	0020c0        	memw
+42010b13:	cc1c66        	bnei	a12, 1, 42010ae3 <main+0x347>
+42010b16:	a188      	l32i.n	a8, a1, 40
+42010b18:	022857        	blt	a8, a5, 42010b1e <main+0x382>
+42010b1b:	050406        	j	42011f2f <main+0x1793>
+42010b1e:	71d9      	s32i.n	a13, a1, 28
+42010b20:	fd7381        	l32r	a8, 420100ec <sym_rtc_slow_persistent_start+0xa8> (42013fbc <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks18configure_xtal_clk>)
+42010b23:	0008e0        	callx8	a8
+42010b26:	030c      	movi.n	a3, 0
+42010b28:	1739      	s32i.n	a3, a7, 4
+42010b2a:	140c      	movi.n	a4, 1
+42010b2c:	0749      	s32i.n	a4, a7, 0
+42010b2e:	fd7081        	l32r	a8, 420100f0 <sym_rtc_slow_persistent_start+0xac> (4201419c <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks33refresh_system_pre_div_downstream>)
+42010b31:	0008e0        	callx8	a8
+42010b34:	fd7081        	l32r	a8, 420100f4 <sym_rtc_slow_persistent_start+0xb0> (600c0060 <_rtc_slow_bss_end+0x100c0060>)
+42010b37:	0020c0        	memw
+42010b3a:	0898      	l32i.n	a9, a8, 0
+42010b3c:	00aca2        	movi	a10, 0xfffffc00
+42010b3f:	1099a0        	and	a9, a9, a10
+42010b42:	0020c0        	memw
+42010b45:	0899      	s32i.n	a9, a8, 0
+42010b47:	fd6c81        	l32r	a8, 420100f8 <sym_rtc_slow_persistent_start+0xb4> (420141d8 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks17configure_cpu_clk>)
+42010b4a:	c139      	s32i.n	a3, a1, 48
+42010b4c:	03ad      	mov.n	a10, a3
+42010b4e:	0008e0        	callx8	a8
+42010b51:	fd6681        	l32r	a8, 420100ec <sym_rtc_slow_persistent_start+0xa8> (42013fbc <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks18configure_xtal_clk>)
+42010b54:	0008e0        	callx8	a8
+42010b57:	05a182        	movi	a8, 0x105
+42010b5a:	b179      	s32i.n	a7, a1, 44
+42010b5c:	778a      	add.n	a7, a7, a8
+42010b5e:	d149      	s32i.n	a4, a1, 52
+42010b60:	004742        	s8i	a4, a7, 0
+42010b63:	fd6681        	l32r	a8, 420100fc <sym_rtc_slow_persistent_start+0xb8> (420145c0 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks26refresh_pll_clk_downstream>)
+42010b66:	0008e0        	callx8	a8
+42010b69:	000782        	l8ui	a8, a7, 0
+42010b6c:	102826        	beqi	a8, 2, 42010b80 <main+0x3e4>
+42010b6f:	fd6481        	l32r	a8, 42010100 <sym_rtc_slow_persistent_start+0xbc> (3fc89dec <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks18PLL_CLK_FREQ_CACHE.0>)
+42010b72:	0888      	l32i.n	a8, a8, 0
+42010b74:	0020c0        	memw
+42010b77:	fd6391        	l32r	a9, 42010104 <sym_rtc_slow_persistent_start+0xc0> (1312d000 <PS_WOE+0x130ed000>)
+42010b7a:	029897        	bne	a8, a9, 42010b80 <main+0x3e4>
+42010b7d:	035a86        	j	420118eb <main+0x114f>
+42010b80:	0ca182        	movi	a8, 0x10c
+42010b83:	b148      	l32i.n	a4, a1, 44
+42010b85:	848a      	add.n	a8, a4, a8
+42010b87:	270c      	movi.n	a7, 2
+42010b89:	004872        	s8i	a7, a8, 0
+42010b8c:	0020c0        	memw
+42010b8f:	fd5f81        	l32r	a8, 4201010c <sym_rtc_slow_persistent_start+0xc8> (3fc89dfc <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks26CPU_PLL_DIV_OUT_FREQ_CACHE>)
+42010b92:	fd5f91        	l32r	a9, 42010110 <sym_rtc_slow_persistent_start+0xcc> (e4e1c00 <PS_WOE+0xe4a1c00>)
+42010b95:	0899      	s32i.n	a9, a8, 0
+42010b97:	fd5f81        	l32r	a8, 42010114 <sym_rtc_slow_persistent_start+0xd0> (420143fc <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks26refresh_cpu_clk_downstream>)
+42010b9a:	0008e0        	callx8	a8
+42010b9d:	fd5681        	l32r	a8, 420100f8 <sym_rtc_slow_persistent_start+0xb4> (420141d8 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks17configure_cpu_clk>)
+42010ba0:	9179      	s32i.n	a7, a1, 36
+42010ba2:	07ad      	mov.n	a10, a7
+42010ba4:	0008e0        	callx8	a8
+42010ba7:	c188      	l32i.n	a8, a1, 48
+42010ba9:	3489      	s32i.n	a8, a4, 12
+42010bab:	d188      	l32i.n	a8, a1, 52
+42010bad:	2489      	s32i.n	a8, a4, 8
+42010baf:	0020c0        	memw
+42010bb2:	fd5981        	l32r	a8, 42010118 <sym_rtc_slow_persistent_start+0xd4> (3fc89e00 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks28RC_FAST_CLK_DIV_N_FREQ_CACHE.0>)
+42010bb5:	fd5991        	l32r	a9, 4201011c <sym_rtc_slow_persistent_start+0xd8> (10b0760 <PS_WOE+0x1070760>)
+42010bb8:	0899      	s32i.n	a9, a8, 0
+42010bba:	0aa192        	movi	a9, 0x10a
+42010bbd:	749a      	add.n	a7, a4, a9
+42010bbf:	000792        	l8ui	a9, a7, 0
+42010bc2:	0a2926        	beqi	a9, 2, 42010bd0 <main+0x434>
+42010bc5:	002956        	bnez	a9, 42010bcb <main+0x42f>
+42010bc8:	fd5681        	l32r	a8, 42010120 <sym_rtc_slow_persistent_start+0xdc> (3fc89df0 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks19XTAL_CLK_FREQ_CACHE>)
+42010bcb:	0888      	l32i.n	a8, a8, 0
+42010bcd:	0020c0        	memw
+42010bd0:	5169      	s32i.n	a6, a1, 20
+42010bd2:	fd5481        	l32r	a8, 42010124 <sym_rtc_slow_persistent_start+0xe0> (60008074 <_rtc_slow_bss_end+0x10008074>)
+42010bd5:	0020c0        	memw
+42010bd8:	0898      	l32i.n	a9, a8, 0
+42010bda:	7a7c      	movi.n	a10, -9
+42010bdc:	41a9      	s32i.n	a10, a1, 16
+42010bde:	10a9a0        	and	a10, a9, a10
+42010be1:	0020c0        	memw
+42010be4:	08a9      	s32i.n	a10, a8, 0
+42010be6:	fd50a1        	l32r	a10, 42010128 <sym_rtc_slow_persistent_start+0xe4> (ffff8ff7 <_rtc_fast_bss_end+0x9fefaff7>)
+42010be9:	1099a0        	and	a9, a9, a10
+42010bec:	0020c0        	memw
+42010bef:	0899      	s32i.n	a9, a8, 0
+42010bf1:	8a0c      	movi.n	a10, 8
+42010bf3:	21a9      	s32i.n	a10, a1, 8
+42010bf5:	2099a0        	or	a9, a9, a10
+42010bf8:	0020c0        	memw
+42010bfb:	0899      	s32i.n	a9, a8, 0
+42010bfd:	09a182        	movi	a8, 0x109
+42010c00:	948a      	add.n	a9, a4, a8
+42010c02:	000962        	l8ui	a6, a9, 0
+42010c05:	c188      	l32i.n	a8, a1, 48
+42010c07:	3199      	s32i.n	a9, a1, 12
+42010c09:	004982        	s8i	a8, a9, 0
+42010c0c:	0020c0        	memw
+42010c0f:	fd4781        	l32r	a8, 4201012c <sym_rtc_slow_persistent_start+0xe8> (3fc89df4 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks23RTC_SLOW_CLK_FREQ_CACHE>)
+42010c12:	fd4791        	l32r	a9, 42010130 <sym_rtc_slow_persistent_start+0xec> (21340 <RESERVE_DCACHE+0x11340>)
+42010c15:	0899      	s32i.n	a9, a8, 0
+42010c17:	0ea192        	movi	a9, 0x10e
+42010c1a:	949a      	add.n	a9, a4, a9
+42010c1c:	093d      	mov.n	a3, a9
+42010c1e:	000992        	l8ui	a9, a9, 0
+42010c21:	ffa0a2        	movi	a10, 255
+42010c24:	d1b8      	l32i.n	a11, a1, 52
+42010c26:	082b97        	blt	a11, a9, 42010c32 <main+0x496>
+42010c29:	00d956        	bnez	a9, 42010c3a <main+0x49e>
+42010c2c:	fd3d81        	l32r	a8, 42010120 <sym_rtc_slow_persistent_start+0xdc> (3fc89df0 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks19XTAL_CLK_FREQ_CACHE>)
+42010c2f:	000086        	j	42010c35 <main+0x499>
+42010c32:	0419a7        	beq	a9, a10, 42010c3a <main+0x49e>
+42010c35:	0888      	l32i.n	a8, a8, 0
+42010c37:	0020c0        	memw
+42010c3a:	81a9      	s32i.n	a10, a1, 32
+42010c3c:	fd3e81        	l32r	a8, 42010134 <sym_rtc_slow_persistent_start+0xf0> (42013a70 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks19request_rc_slow_clk>)
+42010c3f:	0008e0        	callx8	a8
+42010c42:	fd3881        	l32r	a8, 42010124 <sym_rtc_slow_persistent_start+0xe0> (60008074 <_rtc_slow_bss_end+0x10008074>)
+42010c45:	0020c0        	memw
+42010c48:	0898      	l32i.n	a9, a8, 0
+42010c4a:	fd3ba1        	l32r	a10, 42010138 <sym_rtc_slow_persistent_start+0xf4> (3fffffff <ets_rom_layout_p+0xe0003>)
+42010c4d:	1099a0        	and	a9, a9, a10
+42010c50:	0020c0        	memw
+42010c53:	0899      	s32i.n	a9, a8, 0
+42010c55:	2ca1a2        	movi	a10, 0x12c
+42010c58:	fd3981        	l32r	a8, 4201013c <sym_rtc_slow_persistent_start+0xf8> (40000600 <ets_delay_us>)
+42010c5b:	0008e0        	callx8	a8
+42010c5e:	00b616        	beqz	a6, 42010c6d <main+0x4d1>
+42010c61:	152626        	beqi	a6, 2, 42010c7a <main+0x4de>
+42010c64:	fd3781        	l32r	a8, 42010140 <sym_rtc_slow_persistent_start+0xfc> (420139cc <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks23release_rc_fast_div_clk>)
+42010c67:	0008e0        	callx8	a8
+42010c6a:	000306        	j	42010c7a <main+0x4de>
+42010c6d:	212482        	l32i	a8, a4, 132
+42010c70:	190c      	movi.n	a9, 1
+42010c72:	738890        	maxu	a8, a8, a9
+42010c75:	880b      	addi.n	a8, a8, -1
+42010c77:	216482        	s32i	a8, a4, 132
+42010c7a:	078d      	mov.n	a8, a7
+42010c7c:	000872        	l8ui	a7, a8, 0
+42010c7f:	d168      	l32i.n	a6, a1, 52
+42010c81:	004862        	s8i	a6, a8, 0
+42010c84:	fd2581        	l32r	a8, 42010118 <sym_rtc_slow_persistent_start+0xd4> (3fc89e00 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks28RC_FAST_CLK_DIV_N_FREQ_CACHE.0>)
+42010c87:	0888      	l32i.n	a8, a8, 0
+42010c89:	0020c0        	memw
+42010c8c:	272482        	l32i	a8, a4, 156
+42010c8f:	06b816        	beqz	a8, 42010cfe <main+0x562>
+42010c92:	fd2c81        	l32r	a8, 42010144 <sym_rtc_slow_persistent_start+0x100> (42013414 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks19request_rc_fast_clk>)
+42010c95:	0008e0        	callx8	a8
+42010c98:	fd2381        	l32r	a8, 42010124 <sym_rtc_slow_persistent_start+0xe0> (60008074 <_rtc_slow_bss_end+0x10008074>)
+42010c9b:	0020c0        	memw
+42010c9e:	0898      	l32i.n	a9, a8, 0
+42010ca0:	fd2aa1        	l32r	a10, 42010148 <sym_rtc_slow_persistent_start+0x104> (20000000 <PS_WOE+0x1ffc0000>)
+42010ca3:	2099a0        	or	a9, a9, a10
+42010ca6:	0020c0        	memw
+42010ca9:	0899      	s32i.n	a9, a8, 0
+42010cab:	3a0c      	movi.n	a10, 3
+42010cad:	fd2381        	l32r	a8, 4201013c <sym_rtc_slow_persistent_start+0xf8> (40000600 <ets_delay_us>)
+42010cb0:	0008e0        	callx8	a8
+42010cb3:	8188      	l32i.n	a8, a1, 32
+42010cb5:	108780        	and	a8, a7, a8
+42010cb8:	5d1866        	bnei	a8, 1, 42010d19 <main+0x57d>
+42010cbb:	202482        	l32i	a8, a4, 128
+42010cbe:	739860        	maxu	a9, a8, a6
+42010cc1:	990b      	addi.n	a9, a9, -1
+42010cc3:	206492        	s32i	a9, a4, 128
+42010cc6:	4f3687        	bltu	a6, a8, 42010d19 <main+0x57d>
+42010cc9:	fd1681        	l32r	a8, 42010124 <sym_rtc_slow_persistent_start+0xe0> (60008074 <_rtc_slow_bss_end+0x10008074>)
+42010ccc:	0020c0        	memw
+42010ccf:	0898      	l32i.n	a9, a8, 0
+42010cd1:	fd1ea1        	l32r	a10, 4201014c <sym_rtc_slow_persistent_start+0x108> (f801fbbf <_rtc_fast_bss_end+0x97f21bbf>)
+42010cd4:	1099a0        	and	a9, a9, a10
+42010cd7:	fd1ea1        	l32r	a10, 42010150 <sym_rtc_slow_persistent_start+0x10c> (c80040 <PS_WOE+0xc40040>)
+42010cda:	2099a0        	or	a9, a9, a10
+42010cdd:	0020c0        	memw
+42010ce0:	0899      	s32i.n	a9, a8, 0
+42010ce2:	fd1c81        	l32r	a8, 42010154 <sym_rtc_slow_persistent_start+0x110> (6000801c <_rtc_slow_bss_end+0x1000801c>)
+42010ce5:	0020c0        	memw
+42010ce8:	0898      	l32i.n	a9, a8, 0
+42010cea:	fd1ba1        	l32r	a10, 42010158 <sym_rtc_slow_persistent_start+0x114> (ffffc03f <_rtc_fast_bss_end+0x9fefe03f>)
+42010ced:	1099a0        	and	a9, a9, a10
+42010cf0:	00a5a2        	movi	a10, 0x500
+42010cf3:	2099a0        	or	a9, a9, a10
+42010cf6:	0020c0        	memw
+42010cf9:	0899      	s32i.n	a9, a8, 0
+42010cfb:	000686        	j	42010d19 <main+0x57d>
+42010cfe:	fd0981        	l32r	a8, 42010124 <sym_rtc_slow_persistent_start+0xe0> (60008074 <_rtc_slow_bss_end+0x10008074>)
+42010d01:	0020c0        	memw
+42010d04:	0898      	l32i.n	a9, a8, 0
+42010d06:	fd10a1        	l32r	a10, 42010148 <sym_rtc_slow_persistent_start+0x104> (20000000 <PS_WOE+0x1ffc0000>)
+42010d09:	2099a0        	or	a9, a9, a10
+42010d0c:	0020c0        	memw
+42010d0f:	0899      	s32i.n	a9, a8, 0
+42010d11:	3a0c      	movi.n	a10, 3
+42010d13:	fd0a81        	l32r	a8, 4201013c <sym_rtc_slow_persistent_start+0xf8> (40000600 <ets_delay_us>)
+42010d16:	0008e0        	callx8	a8
+42010d19:	000372        	l8ui	a7, a3, 0
+42010d1c:	9188      	l32i.n	a8, a1, 36
+42010d1e:	004382        	s8i	a8, a3, 0
+42010d21:	fd0281        	l32r	a8, 4201012c <sym_rtc_slow_persistent_start+0xe8> (3fc89df4 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks23RTC_SLOW_CLK_FREQ_CACHE>)
+42010d24:	0888      	l32i.n	a8, a8, 0
+42010d26:	0020c0        	memw
+42010d29:	282482        	l32i	a8, a4, 160
+42010d2c:	069816        	beqz	a8, 42010d99 <main+0x5fd>
+42010d2f:	fd0b81        	l32r	a8, 4201015c <sym_rtc_slow_persistent_start+0x118> (420143d0 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks20request_rtc_slow_clk>)
+42010d32:	0008e0        	callx8	a8
+42010d35:	fd0a81        	l32r	a8, 42010160 <sym_rtc_slow_persistent_start+0x11c> (600c002c <_rtc_slow_bss_end+0x100c002c>)
+42010d38:	0020c0        	memw
+42010d3b:	0898      	l32i.n	a9, a8, 0
+42010d3d:	fd09a1        	l32r	a10, 42010164 <sym_rtc_slow_persistent_start+0x120> (f0ffffff <_rtc_fast_bss_end+0x90f01fff>)
+42010d40:	1099a0        	and	a9, a9, a10
+42010d43:	fd09a1        	l32r	a10, 42010168 <sym_rtc_slow_persistent_start+0x124> (1000000 <PS_WOE+0xfc0000>)
+42010d46:	2099a0        	or	a9, a9, a10
+42010d49:	0020c0        	memw
+42010d4c:	0899      	s32i.n	a9, a8, 0
+42010d4e:	3138      	l32i.n	a3, a1, 12
+42010d50:	632677        	blt	a6, a7, 42010db7 <main+0x61b>
+42010d53:	083716        	beqz	a7, 42010dda <main+0x63e>
+42010d56:	202482        	l32i	a8, a4, 128
+42010d59:	739860        	maxu	a9, a8, a6
+42010d5c:	990b      	addi.n	a9, a9, -1
+42010d5e:	206492        	s32i	a9, a4, 128
+42010d61:	753687        	bltu	a6, a8, 42010dda <main+0x63e>
+42010d64:	fcf081        	l32r	a8, 42010124 <sym_rtc_slow_persistent_start+0xe0> (60008074 <_rtc_slow_bss_end+0x10008074>)
+42010d67:	0020c0        	memw
+42010d6a:	0898      	l32i.n	a9, a8, 0
+42010d6c:	fcf8a1        	l32r	a10, 4201014c <sym_rtc_slow_persistent_start+0x108> (f801fbbf <_rtc_fast_bss_end+0x97f21bbf>)
+42010d6f:	1099a0        	and	a9, a9, a10
+42010d72:	fcf7a1        	l32r	a10, 42010150 <sym_rtc_slow_persistent_start+0x10c> (c80040 <PS_WOE+0xc40040>)
+42010d75:	2099a0        	or	a9, a9, a10
+42010d78:	0020c0        	memw
+42010d7b:	0899      	s32i.n	a9, a8, 0
+42010d7d:	fcf581        	l32r	a8, 42010154 <sym_rtc_slow_persistent_start+0x110> (6000801c <_rtc_slow_bss_end+0x1000801c>)
+42010d80:	0020c0        	memw
+42010d83:	0898      	l32i.n	a9, a8, 0
+42010d85:	fcf4a1        	l32r	a10, 42010158 <sym_rtc_slow_persistent_start+0x114> (ffffc03f <_rtc_fast_bss_end+0x9fefe03f>)
+42010d88:	1099a0        	and	a9, a9, a10
+42010d8b:	00a5a2        	movi	a10, 0x500
+42010d8e:	2099a0        	or	a9, a9, a10
+42010d91:	0020c0        	memw
+42010d94:	0899      	s32i.n	a9, a8, 0
+42010d96:	001006        	j	42010dda <main+0x63e>
+42010d99:	fcf181        	l32r	a8, 42010160 <sym_rtc_slow_persistent_start+0x11c> (600c002c <_rtc_slow_bss_end+0x100c002c>)
+42010d9c:	0020c0        	memw
+42010d9f:	0898      	l32i.n	a9, a8, 0
+42010da1:	fcf0a1        	l32r	a10, 42010164 <sym_rtc_slow_persistent_start+0x120> (f0ffffff <_rtc_fast_bss_end+0x90f01fff>)
+42010da4:	1099a0        	and	a9, a9, a10
+42010da7:	fcf0a1        	l32r	a10, 42010168 <sym_rtc_slow_persistent_start+0x124> (1000000 <PS_WOE+0xfc0000>)
+42010daa:	2099a0        	or	a9, a9, a10
+42010dad:	0020c0        	memw
+42010db0:	0899      	s32i.n	a9, a8, 0
+42010db2:	3138      	l32i.n	a3, a1, 12
+42010db4:	000886        	j	42010dda <main+0x63e>
+42010db7:	1f2766        	bnei	a7, 2, 42010dda <main+0x63e>
+42010dba:	000382        	l8ui	a8, a3, 0
+42010dbd:	00e816        	beqz	a8, 42010dcf <main+0x633>
+42010dc0:	022866        	bnei	a8, 2, 42010dc6 <main+0x62a>
+42010dc3:	02cb06        	j	420118f3 <main+0x1157>
+42010dc6:	fcde81        	l32r	a8, 42010140 <sym_rtc_slow_persistent_start+0xfc> (420139cc <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks23release_rc_fast_div_clk>)
+42010dc9:	0008e0        	callx8	a8
+42010dcc:	000286        	j	42010dda <main+0x63e>
+42010dcf:	212482        	l32i	a8, a4, 132
+42010dd2:	738860        	maxu	a8, a8, a6
+42010dd5:	880b      	addi.n	a8, a8, -1
+42010dd7:	216482        	s32i	a8, a4, 132
+42010dda:	fcda81        	l32r	a8, 42010144 <sym_rtc_slow_persistent_start+0x100> (42013414 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks19request_rc_fast_clk>)
+42010ddd:	0008e0        	callx8	a8
+42010de0:	fcd581        	l32r	a8, 42010134 <sym_rtc_slow_persistent_start+0xf0> (42013a70 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks19request_rc_slow_clk>)
+42010de3:	0008e0        	callx8	a8
+42010de6:	fce281        	l32r	a8, 42010170 <sym_rtc_slow_persistent_start+0x12c> (42013acc <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks15request_pll_clk>)
+42010de9:	0008e0        	callx8	a8
+42010dec:	fce281        	l32r	a8, 42010174 <sym_rtc_slow_persistent_start+0x130> (42013a38 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks23request_rc_fast_div_clk>)
+42010def:	0008e0        	callx8	a8
+42010df2:	fcda81        	l32r	a8, 4201015c <sym_rtc_slow_persistent_start+0x118> (420143d0 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks20request_rtc_slow_clk>)
+42010df5:	0008e0        	callx8	a8
+42010df8:	0020c0        	memw
+42010dfb:	446422        	s32i	a2, a4, 0x110
+42010dfe:	0020c0        	memw
+42010e01:	13e650        	wsr.ps	a5
+42010e04:	002010        	rsync
+42010e07:	006580        	rsil	a8, 5
+42010e0a:	0020c0        	memw
+42010e0d:	fc9d91        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+42010e10:	03eba0        	rsr.prid	a10
+42010e13:	109a90        	and	a9, a10, a9
+42010e16:	130c20        	wsr.scompare1	a2
+42010e19:	09bd      	mov.n	a11, a9
+42010e1b:	71e8      	l32i.n	a14, a1, 28
+42010e1d:	00eeb2        	s32c1i	a11, a14, 0
+42010e20:	011b27        	beq	a11, a2, 42010e25 <main+0x689>
+42010e23:	c168      	l32i.n	a6, a1, 48
+42010e25:	0020c0        	memw
+42010e28:	036656        	bnez	a6, 42010e62 <main+0x6c6>
+42010e2b:	0a0c      	movi.n	a10, 0
+42010e2d:	1c0c      	movi.n	a12, 1
+42010e2f:	029b97        	bne	a11, a9, 42010e35 <main+0x699>
+42010e32:	043fc6        	j	42011f35 <main+0x1799>
+42010e35:	0020c0        	memw
+42010e38:	13e680        	wsr.ps	a8
+42010e3b:	002010        	rsync
+42010e3e:	006580        	rsil	a8, 5
+42010e41:	0020c0        	memw
+42010e44:	fc9091        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+42010e47:	03ebb0        	rsr.prid	a11
+42010e4a:	109b90        	and	a9, a11, a9
+42010e4d:	130c20        	wsr.scompare1	a2
+42010e50:	09bd      	mov.n	a11, a9
+42010e52:	00eeb2        	s32c1i	a11, a14, 0
+42010e55:	0cdd      	mov.n	a13, a12
+42010e57:	011b27        	beq	a11, a2, 42010e5c <main+0x6c0>
+42010e5a:	0add      	mov.n	a13, a10
+42010e5c:	0020c0        	memw
+42010e5f:	cc1d66        	bnei	a13, 1, 42010e2f <main+0x693>
+42010e62:	a198      	l32i.n	a9, a1, 40
+42010e64:	022987        	blt	a9, a8, 42010e6a <main+0x6ce>
+42010e67:	043286        	j	42011f35 <main+0x1799>
+42010e6a:	000392        	l8ui	a9, a3, 0
+42010e6d:	0020c0        	memw
+42010e70:	446422        	s32i	a2, a4, 0x110
+42010e73:	0020c0        	memw
+42010e76:	13e680        	wsr.ps	a8
+42010e79:	002010        	rsync
+42010e7c:	00a916        	beqz	a9, 42010e8a <main+0x6ee>
+42010e7f:	022966        	bnei	a9, 2, 42010e85 <main+0x6e9>
+42010e82:	029346        	j	420118d3 <main+0x1137>
+42010e85:	1a0c      	movi.n	a10, 1
+42010e87:	000046        	j	42010e8c <main+0x6f0>
+42010e8a:	0a0c      	movi.n	a10, 0
+42010e8c:	0b1c      	movi.n	a11, 16
+42010e8e:	fcba81        	l32r	a8, 42010178 <sym_rtc_slow_persistent_start+0x134> (42013470 <_RINvMs6_CsjwEGXl1XR8y_8esp_syncINtB6_17NonReentrantMutexNtNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks9ClockTreeE4withmNCNvMs_NtB10_5clockNtB2b_8RtcClock9calibrate0EB10_>)
+42010e91:	0008e0        	callx8	a8
+42010e94:	fcba81        	l32r	a8, 4201017c <sym_rtc_slow_persistent_start+0x138> (60008054 <_rtc_slow_bss_end+0x10008054>)
+42010e97:	0020c0        	memw
+42010e9a:	08a9      	s32i.n	a10, a8, 0
+42010e9c:	1a0c      	movi.n	a10, 1
+42010e9e:	80a0b2        	movi	a11, 128
+42010ea1:	fcb581        	l32r	a8, 42010178 <sym_rtc_slow_persistent_start+0x134> (42013470 <_RINvMs6_CsjwEGXl1XR8y_8esp_syncINtB6_17NonReentrantMutexNtNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks9ClockTreeE4withmNCNvMs_NtB10_5clockNtB2b_8RtcClock9calibrate0EB10_>)
+42010ea4:	31a9      	s32i.n	a10, a1, 12
+42010ea6:	0008e0        	callx8	a8
+42010ea9:	fcb581        	l32r	a8, 42010180 <sym_rtc_slow_persistent_start+0x13c> (40378e30 <_RNvNtNtCs31xVyTotjAn_7esp_hal4gpio6wakeup13record_wakeup>)
+42010eac:	0008e0        	callx8	a8
+42010eaf:	0a0c      	movi.n	a10, 0
+42010eb1:	fcb481        	l32r	a8, 42010184 <sym_rtc_slow_persistent_start+0x140> (42013320 <_RNvNtCs31xVyTotjAn_7esp_hal8rtc_cntl12reset_reason>)
+42010eb4:	71a9      	s32i.n	a10, a1, 28
+42010eb6:	0008e0        	callx8	a8
+42010eb9:	8188      	l32i.n	a8, a1, 32
+42010ebb:	108a80        	and	a8, a10, a8
+42010ebe:	c129      	s32i.n	a2, a1, 48
+42010ec0:	025826        	beqi	a8, 5, 42010ec6 <main+0x72a>
+42010ec3:	004546        	j	42010fdc <main+0x840>
+42010ec6:	fcb081        	l32r	a8, 42010188 <sym_rtc_slow_persistent_start+0x144> (6000803c <_rtc_slow_bss_end+0x1000803c>)
+42010ec9:	0020c0        	memw
+42010ecc:	0888      	l32i.n	a8, a8, 0
+42010ece:	fcaf91        	l32r	a9, 4201018c <sym_rtc_slow_persistent_start+0x148> (38000 <RESERVE_DCACHE+0x28000>)
+42010ed1:	108890        	and	a8, a8, a9
+42010ed4:	104816        	beqz	a8, 42010fdc <main+0x840>
+42010ed7:	fcae81        	l32r	a8, 42010190 <sym_rtc_slow_persistent_start+0x14c> (600080e0 <_rtc_slow_bss_end+0x100080e0>)
+42010eda:	0020c0        	memw
+42010edd:	0888      	l32i.n	a8, a8, 0
+42010edf:	fcade1        	l32r	a14, 42010194 <sym_rtc_slow_persistent_start+0x150> (3fffff <PS_WOE+0x3bffff>)
+42010ee2:	10d8e0        	and	a13, a8, a14
+42010ee5:	fcac81        	l32r	a8, 42010198 <sym_rtc_slow_persistent_start+0x154> (600084dc <_rtc_slow_bss_end+0x100084dc>)
+42010ee8:	0020c0        	memw
+42010eeb:	0898      	l32i.n	a9, a8, 0
+42010eed:	fca681        	l32r	a8, 42010188 <sym_rtc_slow_persistent_start+0x144> (6000803c <_rtc_slow_bss_end+0x1000803c>)
+42010ef0:	0020c0        	memw
+42010ef3:	0888      	l32i.n	a8, a8, 0
+42010ef5:	fca9a1        	l32r	a10, 4201019c <sym_rtc_slow_persistent_start+0x158> (8000 <RESERVE_ICACHE>)
+42010ef8:	1088a0        	and	a8, a8, a10
+42010efb:	459b90        	extui	a9, a9, 27, 5
+42010efe:	0f0c      	movi.n	a15, 0
+42010f00:	f67c      	movi.n	a6, -1
+42010f02:	6b1c      	movi.n	a11, 22
+42010f04:	1c0c      	movi.n	a12, 1
+42010f06:	30ae60        	xor	a10, a14, a6
+42010f09:	7e0b      	addi.n	a7, a14, -1
+42010f0b:	10aa70        	and	a10, a10, a7
+42010f0e:	4171a0        	srli	a7, a10, 1
+42010f11:	fca351        	l32r	a5, 420101a0 <sym_rtc_slow_persistent_start+0x15c> (55555555 <_rtc_slow_bss_end+0x5555555>)
+42010f14:	107750        	and	a7, a7, a5
+42010f17:	c0aa70        	sub	a10, a10, a7
+42010f1a:	fca271        	l32r	a7, 420101a4 <sym_rtc_slow_persistent_start+0x160> (33333333 <PS_WOE+0x332f3333>)
+42010f1d:	105a70        	and	a5, a10, a7
+42010f20:	41a2a0        	srli	a10, a10, 2
+42010f23:	10aa70        	and	a10, a10, a7
+42010f26:	a5aa      	add.n	a10, a5, a10
+42010f28:	4174a0        	srli	a7, a10, 4
+42010f2b:	aa7a      	add.n	a10, a10, a7
+42010f2d:	fc9e71        	l32r	a7, 420101a8 <sym_rtc_slow_persistent_start+0x164> (f0f0f0f <PS_WOE+0xf0b0f0f>)
+42010f30:	10aa70        	and	a10, a10, a7
+42010f33:	fc9e71        	l32r	a7, 420101ac <sym_rtc_slow_persistent_start+0x168> (1010101 <PS_WOE+0xfd0101>)
+42010f36:	82aa70        	mull	a10, a10, a7
+42010f39:	75a8a0        	extui	a10, a10, 24, 8
+42010f3c:	023ab7        	bltu	a10, a11, 42010f42 <main+0x7a6>
+42010f3f:	03ff86        	j	42011f41 <main+0x17a5>
+42010f42:	401a00        	ssl	a10
+42010f45:	a17c00        	sll	a7, a12
+42010f48:	fc9b51        	l32r	a5, 420101b4 <sym_rtc_slow_persistent_start+0x170> (60008428 <_rtc_slow_bss_end+0x10008428>)
+42010f4b:	a0aa50        	addx4	a10, a10, a5
+42010f4e:	0020c0        	memw
+42010f51:	0aa8      	l32i.n	a10, a10, 0
+42010f53:	01aab0        	slli	a10, a10, 21
+42010f56:	31afa0        	srai	a10, a10, 31
+42010f59:	10aa70        	and	a10, a10, a7
+42010f5c:	20faf0        	or	a15, a10, a15
+42010f5f:	30a760        	xor	a10, a7, a6
+42010f62:	10eea0        	and	a14, a14, a10
+42010f65:	f9de56        	bnez	a14, 42010f06 <main+0x76a>
+42010f68:	20afd0        	or	a10, a15, a13
+42010f6b:	0d0c      	movi.n	a13, 0
+42010f6d:	ae1c      	movi.n	a14, 26
+42010f6f:	0f3c      	movi.n	a15, 48
+42010f71:	fc9161        	l32r	a6, 420101b8 <sym_rtc_slow_persistent_start+0x174> (3c006ede <_RNvNtNtNtCs6xIAXtVNyxs_4core7unicode12unicode_data11white_space14WHITESPACE_MAP+0x15e>)
+42010f74:	f51c      	movi.n	a5, 31
+42010f76:	0d4d      	mov.n	a4, a13
+42010f78:	eac472        	addi	a7, a4, -22
+42010f7b:	053e77        	bltu	a14, a7, 42010f84 <main+0x7e8>
+42010f7e:	5a14f7        	beq	a4, a15, 42010fdc <main+0x840>
+42010f81:	001486        	j	42010fd7 <main+0x83b>
+42010f84:	0c3d      	mov.n	a3, a12
+42010f86:	0198d7        	bne	a8, a13, 42010f8b <main+0x7ef>
+42010f89:	0d3d      	mov.n	a3, a13
+42010f8b:	764a      	add.n	a7, a6, a4
+42010f8d:	000772        	l8ui	a7, a7, 0
+42010f90:	0c2d      	mov.n	a2, a12
+42010f92:	011797        	beq	a7, a9, 42010f97 <main+0x7fb>
+42010f95:	0d2d      	mov.n	a2, a13
+42010f97:	102320        	and	a2, a3, a2
+42010f9a:	103750        	and	a3, a7, a5
+42010f9d:	401300        	ssl	a3
+42010fa0:	a13c00        	sll	a3, a12
+42010fa3:	00d256        	bnez	a2, 42010fb4 <main+0x818>
+42010fa6:	1033a0        	and	a3, a3, a10
+42010fa9:	007356        	bnez	a3, 42010fb4 <main+0x818>
+42010fac:	c128      	l32i.n	a2, a1, 48
+42010fae:	2594f7        	bne	a4, a15, 42010fd7 <main+0x83b>
+42010fb1:	0009c6        	j	42010fdc <main+0x840>
+42010fb4:	fc8231        	l32r	a3, 420101bc <sym_rtc_slow_persistent_start+0x178> (600080d8 <_rtc_slow_bss_end+0x100080d8>)
+42010fb7:	0020c0        	memw
+42010fba:	0338      	l32i.n	a3, a3, 0
+42010fbc:	0234b7        	bltu	a4, a11, 42010fc2 <main+0x826>
+42010fbf:	024e06        	j	420118fb <main+0x115f>
+42010fc2:	fc7f21        	l32r	a2, 420101c0 <sym_rtc_slow_persistent_start+0x17c> (3fc89874 <_data_start>)
+42010fc5:	a07720        	addx4	a7, a7, a2
+42010fc8:	0778      	l32i.n	a7, a7, 0
+42010fca:	107370        	and	a7, a3, a7
+42010fcd:	fc7b31        	l32r	a3, 420101bc <sym_rtc_slow_persistent_start+0x178> (600080d8 <_rtc_slow_bss_end+0x100080d8>)
+42010fd0:	0020c0        	memw
+42010fd3:	0379      	s32i.n	a7, a3, 0
+42010fd5:	c128      	l32i.n	a2, a1, 48
+42010fd7:	441b      	addi.n	a4, a4, 1
+42010fd9:	ffe6c6        	j	42010f78 <main+0x7dc>
+42010fdc:	fc7a51        	l32r	a5, 420101c4 <sym_rtc_slow_persistent_start+0x180> (60008090 <_rtc_slow_bss_end+0x10008090>)
+42010fdf:	0020c0        	memw
+42010fe2:	0588      	l32i.n	a8, a5, 0
+42010fe4:	fc3691        	l32r	a9, 420100bc <sym_rtc_slow_persistent_start+0x78> (fffdffff <_rtc_fast_bss_end+0x9fee1fff>)
+42010fe7:	108890        	and	a8, a8, a9
+42010fea:	0020c0        	memw
+42010fed:	0589      	s32i.n	a8, a5, 0
+42010fef:	fc76a1        	l32r	a10, 420101c8 <sym_rtc_slow_persistent_start+0x184> (3c006ea7 <_RNvNtNtNtCs6xIAXtVNyxs_4core7unicode12unicode_data11white_space14WHITESPACE_MAP+0x127>)
+42010ff2:	fc7681        	l32r	a8, 420101cc <sym_rtc_slow_persistent_start+0x188> (42013ce4 <_RNvMs0_NtNtCs31xVyTotjAn_7esp_hal3rom6regi2cNtB5_14RawRegI2cField11write_field>)
+42010ff5:	7178      	l32i.n	a7, a1, 28
+42010ff7:	07bd      	mov.n	a11, a7
+42010ff9:	0008e0        	callx8	a8
+42010ffc:	fc75a1        	l32r	a10, 420101d0 <sym_rtc_slow_persistent_start+0x18c> (3c006eac <_RNvNtNtNtCs6xIAXtVNyxs_4core7unicode12unicode_data11white_space14WHITESPACE_MAP+0x12c>)
+42010fff:	fc7381        	l32r	a8, 420101cc <sym_rtc_slow_persistent_start+0x188> (42013ce4 <_RNvMs0_NtNtCs31xVyTotjAn_7esp_hal3rom6regi2cNtB5_14RawRegI2cField11write_field>)
+42011002:	07bd      	mov.n	a11, a7
+42011004:	0008e0        	callx8	a8
+42011007:	fc7361        	l32r	a6, 420101d4 <sym_rtc_slow_persistent_start+0x190> (60008034 <_rtc_slow_bss_end+0x10008034>)
+4201100a:	0020c0        	memw
+4201100d:	0688      	l32i.n	a8, a6, 0
+4201100f:	fc7291        	l32r	a9, 420101d8 <sym_rtc_slow_persistent_start+0x194> (fbffffff <_rtc_fast_bss_end+0x9bf01fff>)
+42011012:	d199      	s32i.n	a9, a1, 52
+42011014:	108890        	and	a8, a8, a9
+42011017:	0020c0        	memw
+4201101a:	0689      	s32i.n	a8, a6, 0
+4201101c:	fc4e81        	l32r	a8, 42010154 <sym_rtc_slow_persistent_start+0x110> (6000801c <_rtc_slow_bss_end+0x1000801c>)
+4201101f:	0020c0        	memw
+42011022:	0898      	l32i.n	a9, a8, 0
+42011024:	fc6ea1        	l32r	a10, 420101dc <sym_rtc_slow_persistent_start+0x198> (ffc03f <PS_WOE+0xfbc03f>)
+42011027:	1099a0        	and	a9, a9, a10
+4201102a:	fc6da1        	l32r	a10, 420101e0 <sym_rtc_slow_persistent_start+0x19c> (14000500 <PS_WOE+0x13fc0500>)
+4201102d:	2099a0        	or	a9, a9, a10
+42011030:	0020c0        	memw
+42011033:	0899      	s32i.n	a9, a8, 0
+42011035:	fc6b81        	l32r	a8, 420101e4 <sym_rtc_slow_persistent_start+0x1a0> (6000802c <_rtc_slow_bss_end+0x1000802c>)
+42011038:	0020c0        	memw
+4201103b:	0898      	l32i.n	a9, a8, 0
+4201103d:	fc6aa1        	l32r	a10, 420101e8 <sym_rtc_slow_persistent_start+0x1a4> (ffff00ff <_rtc_fast_bss_end+0x9fef20ff>)
+42011040:	1099a0        	and	a9, a9, a10
+42011043:	00a2a2        	movi	a10, 0x200
+42011046:	2099a0        	or	a9, a9, a10
+42011049:	0020c0        	memw
+4201104c:	0899      	s32i.n	a9, a8, 0
+4201104e:	fc6781        	l32r	a8, 420101ec <sym_rtc_slow_persistent_start+0x1a8> (60008024 <_rtc_slow_bss_end+0x10008024>)
+42011051:	0020c0        	memw
+42011054:	0898      	l32i.n	a9, a8, 0
+42011056:	fc6691        	l32r	a9, 420101f0 <sym_rtc_slow_persistent_start+0x1ac> (2010201 <PS_WOE+0x1fd0201>)
+42011059:	0020c0        	memw
+4201105c:	0899      	s32i.n	a9, a8, 0
+4201105e:	fc6581        	l32r	a8, 420101f4 <sym_rtc_slow_persistent_start+0x1b0> (60008030 <_rtc_slow_bss_end+0x10008030>)
+42011061:	0020c0        	memw
+42011064:	08a8      	l32i.n	a10, a8, 0
+42011066:	fc64b1        	l32r	a11, 420101f8 <sym_rtc_slow_persistent_start+0x1b4> (ffff0000 <_rtc_fast_bss_end+0x9fef2000>)
+42011069:	10aab0        	and	a10, a10, a11
+4201106c:	01a2b2        	movi	a11, 0x201
+4201106f:	20aab0        	or	a10, a10, a11
+42011072:	0020c0        	memw
+42011075:	08a9      	s32i.n	a10, a8, 0
+42011077:	fc61a1        	l32r	a10, 420101fc <sym_rtc_slow_persistent_start+0x1b8> (60008028 <_rtc_slow_bss_end+0x10008028>)
+4201107a:	0020c0        	memw
+4201107d:	0ab8      	l32i.n	a11, a10, 0
+4201107f:	0020c0        	memw
+42011082:	0a99      	s32i.n	a9, a10, 0
+42011084:	0020c0        	memw
+42011087:	0898      	l32i.n	a9, a8, 0
+42011089:	fc5da1        	l32r	a10, 42010200 <sym_rtc_slow_persistent_start+0x1bc> (ffff <RESERVE_ICACHE+0x7fff>)
+4201108c:	1099a0        	and	a9, a9, a10
+4201108f:	fc5da1        	l32r	a10, 42010204 <sym_rtc_slow_persistent_start+0x1c0> (2010000 <PS_WOE+0x1fd0000>)
+42011092:	2099a0        	or	a9, a9, a10
+42011095:	0020c0        	memw
+42011098:	0899      	s32i.n	a9, a8, 0
+4201109a:	fc5ba1        	l32r	a10, 42010208 <sym_rtc_slow_persistent_start+0x1c4> (3c006b3f <_rodata_start+0x6a1f>)
+4201109d:	741c      	movi.n	a4, 23
+4201109f:	fc4b81        	l32r	a8, 420101cc <sym_rtc_slow_persistent_start+0x188> (42013ce4 <_RNvMs0_NtNtCs31xVyTotjAn_7esp_hal3rom6regi2cNtB5_14RawRegI2cField11write_field>)
+420110a2:	04bd      	mov.n	a11, a4
+420110a4:	0008e0        	callx8	a8
+420110a7:	fc5931        	l32r	a3, 4201020c <sym_rtc_slow_persistent_start+0x1c8> (3c006b44 <_rodata_start+0x6a24>)
+420110aa:	fc4881        	l32r	a8, 420101cc <sym_rtc_slow_persistent_start+0x188> (42013ce4 <_RNvMs0_NtNtCs31xVyTotjAn_7esp_hal3rom6regi2cNtB5_14RawRegI2cField11write_field>)
+420110ad:	03ad      	mov.n	a10, a3
+420110af:	04bd      	mov.n	a11, a4
+420110b1:	0008e0        	callx8	a8
+420110b4:	fc5781        	l32r	a8, 42010210 <sym_rtc_slow_persistent_start+0x1cc> (60008020 <_rtc_slow_bss_end+0x10008020>)
+420110b7:	0020c0        	memw
+420110ba:	0898      	l32i.n	a9, a8, 0
+420110bc:	fc56a1        	l32r	a10, 42010214 <sym_rtc_slow_persistent_start+0x1d0> (ff007fff <_rtc_fast_bss_end+0x9ef09fff>)
+420110bf:	1099a0        	and	a9, a9, a10
+420110c2:	fc55a1        	l32r	a10, 42010218 <sym_rtc_slow_persistent_start+0x1d4> (80000 <PS_WOE+0x40000>)
+420110c5:	2099a0        	or	a9, a9, a10
+420110c8:	0020c0        	memw
+420110cb:	0899      	s32i.n	a9, a8, 0
+420110cd:	e41c      	movi.n	a4, 30
+420110cf:	fc3f81        	l32r	a8, 420101cc <sym_rtc_slow_persistent_start+0x188> (42013ce4 <_RNvMs0_NtNtCs31xVyTotjAn_7esp_hal3rom6regi2cNtB5_14RawRegI2cField11write_field>)
+420110d2:	03ad      	mov.n	a10, a3
+420110d4:	04bd      	mov.n	a11, a4
+420110d6:	0008e0        	callx8	a8
+420110d9:	fc50a1        	l32r	a10, 4201021c <sym_rtc_slow_persistent_start+0x1d8> (3c006b49 <_rodata_start+0x6a29>)
+420110dc:	fc3c81        	l32r	a8, 420101cc <sym_rtc_slow_persistent_start+0x188> (42013ce4 <_RNvMs0_NtNtCs31xVyTotjAn_7esp_hal3rom6regi2cNtB5_14RawRegI2cField11write_field>)
+420110df:	04bd      	mov.n	a11, a4
+420110e1:	0008e0        	callx8	a8
+420110e4:	fc4f81        	l32r	a8, 42010220 <sym_rtc_slow_persistent_start+0x1dc> (600c412c <_rtc_slow_bss_end+0x100c412c>)
+420110e7:	0020c0        	memw
+420110ea:	0898      	l32i.n	a9, a8, 0
+420110ec:	eb7c      	movi.n	a11, -2
+420110ee:	1099b0        	and	a9, a9, a11
+420110f1:	0020c0        	memw
+420110f4:	0899      	s32i.n	a9, a8, 0
+420110f6:	fc4b81        	l32r	a8, 42010224 <sym_rtc_slow_persistent_start+0x1e0> (600260a8 <_rtc_slow_bss_end+0x100260a8>)
+420110f9:	0020c0        	memw
+420110fc:	0879      	s32i.n	a7, a8, 0
+420110fe:	fc4a81        	l32r	a8, 42010228 <sym_rtc_slow_persistent_start+0x1e4> (600c4008 <_rtc_slow_bss_end+0x100c4008>)
+42011101:	0020c0        	memw
+42011104:	0898      	l32i.n	a9, a8, 0
+42011106:	1099b0        	and	a9, a9, a11
+42011109:	0020c0        	memw
+4201110c:	0899      	s32i.n	a9, a8, 0
+4201110e:	fc4781        	l32r	a8, 4201022c <sym_rtc_slow_persistent_start+0x1e8> (600c4068 <_rtc_slow_bss_end+0x100c4068>)
+42011111:	0020c0        	memw
+42011114:	0898      	l32i.n	a9, a8, 0
+42011116:	1099b0        	and	a9, a9, a11
+42011119:	0020c0        	memw
+4201111c:	0899      	s32i.n	a9, a8, 0
+4201111e:	fc4481        	l32r	a8, 42010230 <sym_rtc_slow_persistent_start+0x1ec> (600030e8 <_rtc_slow_bss_end+0x100030e8>)
+42011121:	0020c0        	memw
+42011124:	0898      	l32i.n	a9, a8, 0
+42011126:	1099b0        	and	a9, a9, a11
+42011129:	0020c0        	memw
+4201112c:	0899      	s32i.n	a9, a8, 0
+4201112e:	fc4181        	l32r	a8, 42010234 <sym_rtc_slow_persistent_start+0x1f0> (600020e8 <_rtc_slow_bss_end+0x100020e8>)
+42011131:	0020c0        	memw
+42011134:	0898      	l32i.n	a9, a8, 0
+42011136:	1099b0        	and	a9, a9, a11
+42011139:	0020c0        	memw
+4201113c:	0899      	s32i.n	a9, a8, 0
+4201113e:	fbf981        	l32r	a8, 42010124 <sym_rtc_slow_persistent_start+0xe0> (60008074 <_rtc_slow_bss_end+0x10008074>)
+42011141:	0020c0        	memw
+42011144:	0898      	l32i.n	a9, a8, 0
+42011146:	d1a8      	l32i.n	a10, a1, 52
+42011148:	1099a0        	and	a9, a9, a10
+4201114b:	0020c0        	memw
+4201114e:	0899      	s32i.n	a9, a8, 0
+42011150:	fc3a81        	l32r	a8, 42010238 <sym_rtc_slow_persistent_start+0x1f4> (60008000 <_rtc_slow_bss_end+0x10008000>)
+42011153:	0020c0        	memw
+42011156:	0898      	l32i.n	a9, a8, 0
+42011158:	fbd5a1        	l32r	a10, 420100ac <sym_rtc_slow_persistent_start+0x68> (ffffdfff <_rtc_fast_bss_end+0x9fefffff>)
+4201115b:	1099a0        	and	a9, a9, a10
+4201115e:	0020c0        	memw
+42011161:	0899      	s32i.n	a9, a8, 0
+42011163:	0020c0        	memw
+42011166:	0698      	l32i.n	a9, a6, 0
+42011168:	fbd8a1        	l32r	a10, 420100c8 <sym_rtc_slow_persistent_start+0x84> (fffbffff <_rtc_fast_bss_end+0x9fec1fff>)
+4201116b:	1099a0        	and	a9, a9, a10
+4201116e:	0020c0        	memw
+42011171:	0699      	s32i.n	a9, a6, 0
+42011173:	0020c0        	memw
+42011176:	0898      	l32i.n	a9, a8, 0
+42011178:	fc31c1        	l32r	a12, 4201023c <sym_rtc_slow_persistent_start+0x1f8> (fffff57f <_rtc_fast_bss_end+0x9ff0157f>)
+4201117b:	1099c0        	and	a9, a9, a12
+4201117e:	0020c0        	memw
+42011181:	0899      	s32i.n	a9, a8, 0
+42011183:	fc2f81        	l32r	a8, 42010240 <sym_rtc_slow_persistent_start+0x1fc> (60008088 <_rtc_slow_bss_end+0x10008088>)
+42011186:	0020c0        	memw
+42011189:	0898      	l32i.n	a9, a8, 0
+4201118b:	fbc6c1        	l32r	a12, 420100a4 <sym_rtc_slow_persistent_start+0x60> (fff7ffff <_rtc_fast_bss_end+0x9fe81fff>)
+4201118e:	1099c0        	and	a9, a9, a12
+42011191:	0020c0        	memw
+42011194:	0899      	s32i.n	a9, a8, 0
+42011196:	fc2bc1        	l32r	a12, 42010244 <sym_rtc_slow_persistent_start+0x200> (60008084 <_rtc_slow_bss_end+0x10008084>)
+42011199:	0020c0        	memw
+4201119c:	0c98      	l32i.n	a9, a12, 0
+4201119e:	fc2ad1        	l32r	a13, 42010248 <sym_rtc_slow_persistent_start+0x204> (5fffffff <_rtc_slow_bss_end+0xfffffff>)
+420111a1:	1099d0        	and	a9, a9, a13
+420111a4:	0020c0        	memw
+420111a7:	0c99      	s32i.n	a9, a12, 0
+420111a9:	0020c0        	memw
+420111ac:	0898      	l32i.n	a9, a8, 0
+420111ae:	ad7c      	movi.n	a13, -6
+420111b0:	1099d0        	and	a9, a9, a13
+420111b3:	0020c0        	memw
+420111b6:	0899      	s32i.n	a9, a8, 0
+420111b8:	0020c0        	memw
+420111bb:	0cd8      	l32i.n	a13, a12, 0
+420111bd:	fc2391        	l32r	a9, 4201024c <sym_rtc_slow_persistent_start+0x208> (10000000 <PS_WOE+0xffc0000>)
+420111c0:	20dd90        	or	a13, a13, a9
+420111c3:	0020c0        	memw
+420111c6:	0cd9      	s32i.n	a13, a12, 0
+420111c8:	fc22c1        	l32r	a12, 42010250 <sym_rtc_slow_persistent_start+0x20c> (600c0014 <_rtc_slow_bss_end+0x100c0014>)
+420111cb:	0020c0        	memw
+420111ce:	0cd8      	l32i.n	a13, a12, 0
+420111d0:	10bdb0        	and	a11, a13, a11
+420111d3:	0020c0        	memw
+420111d6:	0cb9      	s32i.n	a11, a12, 0
+420111d8:	0020c0        	memw
+420111db:	05b8      	l32i.n	a11, a5, 0
+420111dd:	fc6c      	movi.n	a12, -17
+420111df:	10bbc0        	and	a11, a11, a12
+420111e2:	0020c0        	memw
+420111e5:	05b9      	s32i.n	a11, a5, 0
+420111e7:	0020c0        	memw
+420111ea:	08b8      	l32i.n	a11, a8, 0
+420111ec:	fc1ac1        	l32r	a12, 42010254 <sym_rtc_slow_persistent_start+0x210> (fffff6ff <_rtc_fast_bss_end+0x9ff016ff>)
+420111ef:	10bbc0        	and	a11, a11, a12
+420111f2:	0020c0        	memw
+420111f5:	08b9      	s32i.n	a11, a8, 0
+420111f7:	fc18b1        	l32r	a11, 42010258 <sym_rtc_slow_persistent_start+0x214> (6002609c <_rtc_slow_bss_end+0x1002609c>)
+420111fa:	0020c0        	memw
+420111fd:	0bc8      	l32i.n	a12, a11, 0
+420111ff:	ad6c      	movi.n	a13, -22
+42011201:	10ccd0        	and	a12, a12, a13
+42011204:	0020c0        	memw
+42011207:	0bc9      	s32i.n	a12, a11, 0
+42011209:	fc14b1        	l32r	a11, 4201025c <sym_rtc_slow_persistent_start+0x218> (6001d054 <_rtc_slow_bss_end+0x1001d054>)
+4201120c:	0020c0        	memw
+4201120f:	0bc8      	l32i.n	a12, a11, 0
+42011211:	5d7c      	movi.n	a13, -11
+42011213:	10ccd0        	and	a12, a12, a13
+42011216:	0020c0        	memw
+42011219:	0bc9      	s32i.n	a12, a11, 0
+4201121b:	fc11b1        	l32r	a11, 42010260 <sym_rtc_slow_persistent_start+0x21c> (6001ccd4 <_rtc_slow_bss_end+0x1001ccd4>)
+4201121e:	0020c0        	memw
+42011221:	000bc2        	l8ui	a12, a11, 0
+42011224:	d5a0d2        	movi	a13, 213
+42011227:	10ccd0        	and	a12, a12, a13
+4201122a:	0020c0        	memw
+4201122d:	004bc2        	s8i	a12, a11, 0
+42011230:	fc0db1        	l32r	a11, 42010264 <sym_rtc_slow_persistent_start+0x220> (60006090 <_rtc_slow_bss_end+0x10006090>)
+42011233:	0020c0        	memw
+42011236:	000bc2        	l8ui	a12, a11, 0
+42011239:	dfa0d2        	movi	a13, 223
+4201123c:	10ccd0        	and	a12, a12, a13
+4201123f:	0020c0        	memw
+42011242:	004bc2        	s8i	a12, a11, 0
+42011245:	fc08b1        	l32r	a11, 42010268 <sym_rtc_slow_persistent_start+0x224> (600050f0 <_rtc_slow_bss_end+0x100050f0>)
+42011248:	0020c0        	memw
+4201124b:	0bc8      	l32i.n	a12, a11, 0
+4201124d:	ffab32        	movi	a3, 0xfffffbff
+42011250:	10cc30        	and	a12, a12, a3
+42011253:	0020c0        	memw
+42011256:	0bc9      	s32i.n	a12, a11, 0
+42011258:	fc05b1        	l32r	a11, 4201026c <sym_rtc_slow_persistent_start+0x228> (600260b0 <_rtc_slow_bss_end+0x100260b0>)
+4201125b:	0020c0        	memw
+4201125e:	0bc8      	l32i.n	a12, a11, 0
+42011260:	fc04d1        	l32r	a13, 42010270 <sym_rtc_slow_persistent_start+0x22c> (ffffc000 <_rtc_fast_bss_end+0x9fefe000>)
+42011263:	10ccd0        	and	a12, a12, a13
+42011266:	0020c0        	memw
+42011269:	0bc9      	s32i.n	a12, a11, 0
+4201126b:	0020c0        	memw
+4201126e:	05b8      	l32i.n	a11, a5, 0
+42011270:	fb92c1        	l32r	a12, 420100b8 <sym_rtc_slow_persistent_start+0x74> (ffefffff <_rtc_fast_bss_end+0x9fe01fff>)
+42011273:	10bbc0        	and	a11, a11, a12
+42011276:	0020c0        	memw
+42011279:	05b9      	s32i.n	a11, a5, 0
+4201127b:	fbfeb1        	l32r	a11, 42010274 <sym_rtc_slow_persistent_start+0x230> (60008094 <_rtc_slow_bss_end+0x10008094>)
+4201127e:	0020c0        	memw
+42011281:	0bc8      	l32i.n	a12, a11, 0
+42011283:	fbadd1        	l32r	a13, 42010138 <sym_rtc_slow_persistent_start+0xf4> (3fffffff <ets_rom_layout_p+0xe0003>)
+42011286:	10ccd0        	and	a12, a12, a13
+42011289:	0020c0        	memw
+4201128c:	0bc9      	s32i.n	a12, a11, 0
+4201128e:	0020c0        	memw
+42011291:	0bc8      	l32i.n	a12, a11, 0
+42011293:	fbf9d1        	l32r	a13, 42010278 <sym_rtc_slow_persistent_start+0x234> (cfffffff <_rtc_fast_bss_end+0x6ff01fff>)
+42011296:	10ccd0        	and	a12, a12, a13
+42011299:	0020c0        	memw
+4201129c:	0bc9      	s32i.n	a12, a11, 0
+4201129e:	0020c0        	memw
+420112a1:	05c8      	l32i.n	a12, a5, 0
+420112a3:	10aca0        	and	a10, a12, a10
+420112a6:	0020c0        	memw
+420112a9:	05a9      	s32i.n	a10, a5, 0
+420112ab:	0020c0        	memw
+420112ae:	0ba8      	l32i.n	a10, a11, 0
+420112b0:	fbf3c1        	l32r	a12, 4201027c <sym_rtc_slow_persistent_start+0x238> (ff3fffff <_rtc_fast_bss_end+0x9f301fff>)
+420112b3:	10aac0        	and	a10, a10, a12
+420112b6:	0020c0        	memw
+420112b9:	0ba9      	s32i.n	a10, a11, 0
+420112bb:	0020c0        	memw
+420112be:	05a8      	l32i.n	a10, a5, 0
+420112c0:	fbf0c1        	l32r	a12, 42010280 <sym_rtc_slow_persistent_start+0x23c> (ffffefff <_rtc_fast_bss_end+0x9ff00fff>)
+420112c3:	10aac0        	and	a10, a10, a12
+420112c6:	0020c0        	memw
+420112c9:	05a9      	s32i.n	a10, a5, 0
+420112cb:	0020c0        	memw
+420112ce:	0ba8      	l32i.n	a10, a11, 0
+420112d0:	fbedc1        	l32r	a12, 42010284 <sym_rtc_slow_persistent_start+0x240> (f3ffffff <_rtc_fast_bss_end+0x93f01fff>)
+420112d3:	10aac0        	and	a10, a10, a12
+420112d6:	0020c0        	memw
+420112d9:	0ba9      	s32i.n	a10, a11, 0
+420112db:	0020c0        	memw
+420112de:	05a8      	l32i.n	a10, a5, 0
+420112e0:	fbeac1        	l32r	a12, 42010288 <sym_rtc_slow_persistent_start+0x244> (ffbfffff <_rtc_fast_bss_end+0x9fb01fff>)
+420112e3:	10aac0        	and	a10, a10, a12
+420112e6:	0020c0        	memw
+420112e9:	05a9      	s32i.n	a10, a5, 0
+420112eb:	0020c0        	memw
+420112ee:	0ba8      	l32i.n	a10, a11, 0
+420112f0:	fbe7c1        	l32r	a12, 4201028c <sym_rtc_slow_persistent_start+0x248> (fcffffff <_rtc_fast_bss_end+0x9cf01fff>)
+420112f3:	10aac0        	and	a10, a10, a12
+420112f6:	0020c0        	memw
+420112f9:	0ba9      	s32i.n	a10, a11, 0
+420112fb:	0020c0        	memw
+420112fe:	05a8      	l32i.n	a10, a5, 0
+42011300:	fbe4c1        	l32r	a12, 42010290 <sym_rtc_slow_persistent_start+0x24c> (ffffbfff <_rtc_fast_bss_end+0x9fefdfff>)
+42011303:	10aac0        	and	a10, a10, a12
+42011306:	0020c0        	memw
+42011309:	05a9      	s32i.n	a10, a5, 0
+4201130b:	0020c0        	memw
+4201130e:	08a8      	l32i.n	a10, a8, 0
+42011310:	fbe1c1        	l32r	a12, 42010294 <sym_rtc_slow_persistent_start+0x250> (fff7ffcf <_rtc_fast_bss_end+0x9fe81fcf>)
+42011313:	10aac0        	and	a10, a10, a12
+42011316:	0020c0        	memw
+42011319:	08a9      	s32i.n	a10, a8, 0
+4201131b:	fbdf81        	l32r	a8, 42010298 <sym_rtc_slow_persistent_start+0x254> (600c0010 <_rtc_slow_bss_end+0x100c0010>)
+4201131e:	0020c0        	memw
+42011321:	08a8      	l32i.n	a10, a8, 0
+42011323:	4148      	l32i.n	a4, a1, 16
+42011325:	10aa40        	and	a10, a10, a4
+42011328:	0020c0        	memw
+4201132b:	08a9      	s32i.n	a10, a8, 0
+4201132d:	0020c0        	memw
+42011330:	0b88      	l32i.n	a8, a11, 0
+42011332:	fbdaa1        	l32r	a10, 4201029c <sym_rtc_slow_persistent_start+0x258> (ffffafff <_rtc_fast_bss_end+0x9fefcfff>)
+42011335:	1088a0        	and	a8, a8, a10
+42011338:	0020c0        	memw
+4201133b:	0b89      	s32i.n	a8, a11, 0
+4201133d:	0020c0        	memw
+42011340:	0b88      	l32i.n	a8, a11, 0
+42011342:	208890        	or	a8, a8, a9
+42011345:	0020c0        	memw
+42011348:	0b89      	s32i.n	a8, a11, 0
+4201134a:	0020c0        	memw
+4201134d:	0588      	l32i.n	a8, a5, 0
+4201134f:	fbd491        	l32r	a9, 420102a0 <sym_rtc_slow_persistent_start+0x25c> (20000 <RESERVE_DCACHE+0x10000>)
+42011352:	208890        	or	a8, a8, a9
+42011355:	0020c0        	memw
+42011358:	0589      	s32i.n	a8, a5, 0
+4201135a:	fbd281        	l32r	a8, 420102a4 <sym_rtc_slow_persistent_start+0x260> (60008040 <_rtc_slow_bss_end+0x10008040>)
+4201135d:	0020c0        	memw
+42011360:	0879      	s32i.n	a7, a8, 0
+42011362:	fbd181        	l32r	a8, 420102a8 <sym_rtc_slow_persistent_start+0x264> (6000804c <_rtc_slow_bss_end+0x1000804c>)
+42011365:	0020c0        	memw
+42011368:	a198      	l32i.n	a9, a1, 40
+4201136a:	0899      	s32i.n	a9, a8, 0
+4201136c:	fb8781        	l32r	a8, 42010188 <sym_rtc_slow_persistent_start+0x144> (6000803c <_rtc_slow_bss_end+0x1000803c>)
+4201136f:	0020c0        	memw
+42011372:	0898      	l32i.n	a9, a8, 0
+42011374:	fbcea1        	l32r	a10, 420102ac <sym_rtc_slow_persistent_start+0x268> (7fff <VECTORS_SIZE+0x7bff>)
+42011377:	1099a0        	and	a9, a9, a10
+4201137a:	0020c0        	memw
+4201137d:	0899      	s32i.n	a9, a8, 0
+4201137f:	fbcc81        	l32r	a8, 420102b0 <sym_rtc_slow_persistent_start+0x26c> (600080b8 <_rtc_slow_bss_end+0x100080b8>)
+42011382:	fbcc91        	l32r	a9, 420102b4 <sym_rtc_slow_persistent_start+0x270> (8f1d312a <_rtc_fast_bss_end+0x2f0d512a>)
+42011385:	0020c0        	memw
+42011388:	0899      	s32i.n	a9, a8, 0
+4201138a:	fbcb91        	l32r	a9, 420102b8 <sym_rtc_slow_persistent_start+0x274> (600080b4 <_rtc_slow_bss_end+0x100080b4>)
+4201138d:	fbcba1        	l32r	a10, 420102bc <sym_rtc_slow_persistent_start+0x278> (84b00000 <_rtc_fast_bss_end+0x24a02000>)
+42011390:	0020c0        	memw
+42011393:	09a9      	s32i.n	a10, a9, 0
+42011395:	0020c0        	memw
+42011398:	0879      	s32i.n	a7, a8, 0
+4201139a:	fbc991        	l32r	a9, 420102c0 <sym_rtc_slow_persistent_start+0x27c> (600080b0 <_rtc_slow_bss_end+0x100080b0>)
+4201139d:	fbc981        	l32r	a8, 420102c4 <sym_rtc_slow_persistent_start+0x280> (50d83aa1 <_rtc_slow_bss_end+0xd83aa1>)
+420113a0:	0020c0        	memw
+420113a3:	0989      	s32i.n	a8, a9, 0
+420113a5:	fbc8a1        	l32r	a10, 420102c8 <sym_rtc_slow_persistent_start+0x284> (60008098 <_rtc_slow_bss_end+0x10008098>)
+420113a8:	0020c0        	memw
+420113ab:	0a79      	s32i.n	a7, a10, 0
+420113ad:	0020c0        	memw
+420113b0:	0979      	s32i.n	a7, a9, 0
+420113b2:	fbc691        	l32r	a9, 420102cc <sym_rtc_slow_persistent_start+0x288> (6001f064 <_rtc_slow_bss_end+0x1001f064>)
+420113b5:	0020c0        	memw
+420113b8:	0989      	s32i.n	a8, a9, 0
+420113ba:	0020c0        	memw
+420113bd:	0979      	s32i.n	a7, a9, 0
+420113bf:	0020c0        	memw
+420113c2:	0989      	s32i.n	a8, a9, 0
+420113c4:	fbc3a1        	l32r	a10, 420102d0 <sym_rtc_slow_persistent_start+0x28c> (6001f048 <_rtc_slow_bss_end+0x1001f048>)
+420113c7:	0020c0        	memw
+420113ca:	0ab8      	l32i.n	a11, a10, 0
+420113cc:	fb41c1        	l32r	a12, 420100d0 <sym_rtc_slow_persistent_start+0x8c> (7fffffff <_rtc_fast_bss_end+0x1ff01fff>)
+420113cf:	10bbc0        	and	a11, a11, a12
+420113d2:	0020c0        	memw
+420113d5:	0ab9      	s32i.n	a11, a10, 0
+420113d7:	0020c0        	memw
+420113da:	0979      	s32i.n	a7, a9, 0
+420113dc:	fbbe91        	l32r	a9, 420102d4 <sym_rtc_slow_persistent_start+0x290> (60020064 <_rtc_slow_bss_end+0x10020064>)
+420113df:	0020c0        	memw
+420113e2:	0989      	s32i.n	a8, a9, 0
+420113e4:	0020c0        	memw
+420113e7:	0979      	s32i.n	a7, a9, 0
+420113e9:	0020c0        	memw
+420113ec:	0989      	s32i.n	a8, a9, 0
+420113ee:	fbba81        	l32r	a8, 420102d8 <sym_rtc_slow_persistent_start+0x294> (60020048 <_rtc_slow_bss_end+0x10020048>)
+420113f1:	0020c0        	memw
+420113f4:	08a8      	l32i.n	a10, a8, 0
+420113f6:	10aac0        	and	a10, a10, a12
+420113f9:	0020c0        	memw
+420113fc:	08a9      	s32i.n	a10, a8, 0
+420113fe:	0020c0        	memw
+42011401:	0979      	s32i.n	a7, a9, 0
+42011403:	fb4781        	l32r	a8, 42010120 <sym_rtc_slow_persistent_start+0xdc> (3fc89df0 <_RNvNtNtNtCs31xVyTotjAn_7esp_hal3soc14implementation6clocks19XTAL_CLK_FREQ_CACHE>)
+42011406:	0888      	l32i.n	a8, a8, 0
+42011408:	a90c      	movi.n	a9, 10
+4201140a:	828890        	mull	a8, a8, a9
+4201140d:	fbb391        	l32r	a9, 420102dc <sym_rtc_slow_persistent_start+0x298> (51eb851f <_rtc_slow_bss_end+0x1eb851f>)
+42011410:	a29890        	muluh	a9, a8, a9
+42011413:	419390        	srli	a9, a9, 3
+42011416:	fbb2a1        	l32r	a10, 420102e0 <sym_rtc_slow_persistent_start+0x29c> (68c26139 <_rtc_fast_bss_end+0x8b28139>)
+42011419:	8299a0        	mull	a9, a9, a10
+4201141c:	01a960        	slli	a10, a9, 26
+4201141f:	419690        	srli	a9, a9, 6
+42011422:	2099a0        	or	a9, a9, a10
+42011425:	0020c0        	memw
+42011428:	fbafa1        	l32r	a10, 420102e4 <sym_rtc_slow_persistent_start+0x2a0> (10c7 <VECTORS_SIZE+0xcc7>)
+4201142b:	1539a7        	bltu	a9, a10, 42011444 <main+0xca8>
+4201142e:	fbae91        	l32r	a9, 420102e8 <sym_rtc_slow_persistent_start+0x2a4> (6b5fca6b <_rtc_fast_bss_end+0xb4fea6b>)
+42011431:	a28890        	muluh	a8, a8, a9
+42011434:	a58580        	extui	a8, a8, 21, 11
+42011437:	fbad91        	l32r	a9, 420102ec <sym_rtc_slow_persistent_start+0x2a8> (40000000 <ets_rom_layout_p+0xe0004>)
+4201143a:	209890        	or	a9, a8, a9
+4201143d:	5178      	l32i.n	a7, a1, 20
+4201143f:	6168      	l32i.n	a6, a1, 24
+42011441:	001dc6        	j	420114bc <main+0xd20>
+42011444:	fbab91        	l32r	a9, 420102f0 <sym_rtc_slow_persistent_start+0x2ac> (55e63b89 <_rtc_slow_bss_end+0x5e63b89>)
+42011447:	a29890        	muluh	a9, a8, a9
+4201144a:	859790        	extui	a9, a9, 23, 9
+4201144d:	a90b      	addi.n	a10, a9, -1
+4201144f:	30b9a0        	xor	a11, a9, a10
+42011452:	5178      	l32i.n	a7, a1, 20
+42011454:	6168      	l32i.n	a6, a1, 24
+42011456:	59bab7        	bgeu	a10, a11, 420114b3 <main+0xd17>
+42011459:	418190        	srli	a8, a9, 1
+4201145c:	208980        	or	a8, a9, a8
+4201145f:	419280        	srli	a9, a8, 2
+42011462:	208890        	or	a8, a8, a9
+42011465:	419480        	srli	a9, a8, 4
+42011468:	208890        	or	a8, a8, a9
+4201146b:	419880        	srli	a9, a8, 8
+4201146e:	208890        	or	a8, a8, a9
+42011471:	f59080        	extui	a9, a8, 16, 16
+42011474:	208890        	or	a8, a8, a9
+42011477:	f97c      	movi.n	a9, -1
+42011479:	308890        	xor	a8, a8, a9
+4201147c:	419180        	srli	a9, a8, 1
+4201147f:	fb48a1        	l32r	a10, 420101a0 <sym_rtc_slow_persistent_start+0x15c> (55555555 <_rtc_slow_bss_end+0x5555555>)
+42011482:	1099a0        	and	a9, a9, a10
+42011485:	c08890        	sub	a8, a8, a9
+42011488:	fb4791        	l32r	a9, 420101a4 <sym_rtc_slow_persistent_start+0x160> (33333333 <PS_WOE+0x332f3333>)
+4201148b:	10a890        	and	a10, a8, a9
+4201148e:	418280        	srli	a8, a8, 2
+42011491:	108890        	and	a8, a8, a9
+42011494:	8a8a      	add.n	a8, a10, a8
+42011496:	419480        	srli	a9, a8, 4
+42011499:	889a      	add.n	a8, a8, a9
+4201149b:	fb4391        	l32r	a9, 420101a8 <sym_rtc_slow_persistent_start+0x164> (f0f0f0f <PS_WOE+0xf0b0f0f>)
+4201149e:	108890        	and	a8, a8, a9
+420114a1:	fb4291        	l32r	a9, 420101ac <sym_rtc_slow_persistent_start+0x168> (1010101 <PS_WOE+0xfd0101>)
+420114a4:	828890        	mull	a8, a8, a9
+420114a7:	758880        	extui	a8, a8, 24, 8
+420114aa:	fb9391        	l32r	a9, 420102f8 <sym_rtc_slow_persistent_start+0x2b4> (8000001f <_rtc_fast_bss_end+0x1ff0201f>)
+420114ad:	309890        	xor	a9, a8, a9
+420114b0:	000206        	j	420114bc <main+0xd20>
+420114b3:	fb90a1        	l32r	a10, 420102f4 <sym_rtc_slow_persistent_start+0x2b0> (17d7840 <PS_WOE+0x1797840>)
+420114b6:	02b8a7        	bgeu	a8, a10, 420114bc <main+0xd20>
+420114b9:	010786        	j	420118db <main+0x113f>
+420114bc:	fb9081        	l32r	a8, 420102fc <sym_rtc_slow_persistent_start+0x2b8> (3fc89970 <ESP_HAL_SYSTIMER_CORRECTION>)
+420114bf:	0899      	s32i.n	a9, a8, 0
+420114c1:	fb8f81        	l32r	a8, 42010300 <sym_rtc_slow_persistent_start+0x2bc> (42013340 <EspDefaultHandler>)
+420114c4:	fb9091        	l32r	a9, 42010304 <sym_rtc_slow_persistent_start+0x2c0> (42013340 <EspDefaultHandler>)
+420114c7:	021987        	beq	a9, a8, 420114cd <main+0xd31>
+420114ca:	002846        	j	4201156f <main+0xdd3>
+420114cd:	1139      	s32i.n	a3, a1, 4
+420114cf:	160c      	movi.n	a6, 1
+420114d1:	116162        	s32i	a6, a1, 68
+420114d4:	050c      	movi.n	a5, 0
+420114d6:	106152        	s32i	a5, a1, 64
+420114d9:	9188      	l32i.n	a8, a1, 36
+420114db:	f189      	s32i.n	a8, a1, 60
+420114dd:	38c182        	addi	a8, a1, 56
+420114e0:	388b      	addi.n	a3, a8, 8
+420114e2:	081c      	movi.n	a8, 16
+420114e4:	d189      	s32i.n	a8, a1, 52
+420114e6:	fb8871        	l32r	a7, 42010308 <sym_rtc_slow_persistent_start+0x2c4> (42014758 <_RNvNtCs31xVyTotjAn_7esp_hal9interrupt13mapped_to_raw>)
+420114e9:	f27c      	movi.n	a2, -1
+420114eb:	054d      	mov.n	a4, a5
+420114ed:	b159      	s32i.n	a5, a1, 44
+420114ef:	178426        	beqi	a4, 8, 4201150a <main+0xd6e>
+420114f2:	834a      	add.n	a8, a3, a4
+420114f4:	08a8      	l32i.n	a10, a8, 0
+420114f6:	d1b8      	l32i.n	a11, a1, 52
+420114f8:	0007e0        	callx8	a7
+420114fb:	068d      	mov.n	a8, a6
+420114fd:	019a27        	bne	a10, a2, 42011502 <main+0xd66>
+42011500:	b188      	l32i.n	a8, a1, 44
+42011502:	205850        	or	a5, a8, a5
+42011505:	444b      	addi.n	a4, a4, 4
+42011507:	e78466        	bnei	a4, 8, 420114f2 <main+0xd56>
+4201150a:	180c      	movi.n	a8, 1
+4201150c:	109580        	and	a9, a5, a8
+4201150f:	5178      	l32i.n	a7, a1, 20
+42011511:	c128      	l32i.n	a2, a1, 48
+42011513:	6168      	l32i.n	a6, a1, 24
+42011515:	4148      	l32i.n	a4, a1, 16
+42011517:	1138      	l32i.n	a3, a1, 4
+42011519:	052956        	bnez	a9, 4201156f <main+0xdd3>
+4201151c:	fadaa1        	l32r	a10, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+4201151f:	03eb90        	rsr.prid	a9
+42011522:	10d9a0        	and	a13, a9, a10
+42011525:	fb7991        	l32r	a9, 4201030c <sym_rtc_slow_persistent_start+0x2c8> (600c2040 <_rtc_slow_bss_end+0x100c2040>)
+42011528:	fb7ab1        	l32r	a11, 42010310 <sym_rtc_slow_persistent_start+0x2cc> (600c2840 <_rtc_slow_bss_end+0x100c2840>)
+4201152b:	0c0c      	movi.n	a12, 0
+4201152d:	0bed      	mov.n	a14, a11
+4201152f:	011dc7        	beq	a13, a12, 42011534 <main+0xd98>
+42011532:	09ed      	mov.n	a14, a9
+42011534:	0020c0        	memw
+42011537:	0ef8      	l32i.n	a15, a14, 0
+42011539:	0d6c      	movi.n	a13, -32
+4201153b:	10ffd0        	and	a15, a15, a13
+4201153e:	d158      	l32i.n	a5, a1, 52
+42011540:	20ff50        	or	a15, a15, a5
+42011543:	0020c0        	memw
+42011546:	0ef9      	s32i.n	a15, a14, 0
+42011548:	fb73e1        	l32r	a14, 42010314 <sym_rtc_slow_persistent_start+0x2d0> (403796e8 <__INTERRUPTS>)
+4201154b:	fb73f1        	l32r	a15, 42010318 <sym_rtc_slow_persistent_start+0x2d4> (40378f4c <_RNvNtNtCs31xVyTotjAn_7esp_hal4gpio9interrupt49___esp_hal_internal_default_gpio_interrupt_handler>)
+4201154e:	0020c0        	memw
+42011551:	106ef2        	s32i	a15, a14, 64
+42011554:	03ebe0        	rsr.prid	a14
+42011557:	10aea0        	and	a10, a14, a10
+4201155a:	011ac7        	beq	a10, a12, 4201155f <main+0xdc3>
+4201155d:	0b9d      	mov.n	a9, a11
+4201155f:	0020c0        	memw
+42011562:	09a8      	l32i.n	a10, a9, 0
+42011564:	10aad0        	and	a10, a10, a13
+42011567:	208a80        	or	a8, a10, a8
+4201156a:	0020c0        	memw
+4201156d:	0989      	s32i.n	a8, a9, 0
+4201156f:	fb6b81        	l32r	a8, 4201031c <sym_rtc_slow_persistent_start+0x2d8> (3fceffd4 <syscall_table_ptr>)
+42011572:	fb6b91        	l32r	a9, 42010320 <sym_rtc_slow_persistent_start+0x2dc> (3fc89d38 <_RNvNtCsj7TrEMAd84k_11esp_rom_sys7syscall13SYSCALL_TABLE>)
+42011575:	0899      	s32i.n	a9, a8, 0
+42011577:	006580        	rsil	a8, 5
+4201157a:	0020c0        	memw
+4201157d:	fac191        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+42011580:	03eba0        	rsr.prid	a10
+42011583:	109a90        	and	a9, a10, a9
+42011586:	130c20        	wsr.scompare1	a2
+42011589:	09bd      	mov.n	a11, a9
+4201158b:	00e6b2        	s32c1i	a11, a6, 0
+4201158e:	31a8      	l32i.n	a10, a1, 12
+42011590:	011b27        	beq	a11, a2, 42011595 <main+0xdf9>
+42011593:	71a8      	l32i.n	a10, a1, 28
+42011595:	0020c0        	memw
+42011598:	036a56        	bnez	a10, 420115d2 <main+0xe36>
+4201159b:	0a0c      	movi.n	a10, 0
+4201159d:	1c0c      	movi.n	a12, 1
+4201159f:	029b97        	bne	a11, a9, 420115a5 <main+0xe09>
+420115a2:	026546        	j	42011f3b <main+0x179f>
+420115a5:	0020c0        	memw
+420115a8:	13e680        	wsr.ps	a8
+420115ab:	002010        	rsync
+420115ae:	006580        	rsil	a8, 5
+420115b1:	0020c0        	memw
+420115b4:	fab491        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+420115b7:	03ebb0        	rsr.prid	a11
+420115ba:	109b90        	and	a9, a11, a9
+420115bd:	130c20        	wsr.scompare1	a2
+420115c0:	09bd      	mov.n	a11, a9
+420115c2:	00e6b2        	s32c1i	a11, a6, 0
+420115c5:	0cdd      	mov.n	a13, a12
+420115c7:	011b27        	beq	a11, a2, 420115cc <main+0xe30>
+420115ca:	0add      	mov.n	a13, a10
+420115cc:	0020c0        	memw
+420115cf:	cc1d66        	bnei	a13, 1, 4201159f <main+0xe03>
+420115d2:	a198      	l32i.n	a9, a1, 40
+420115d4:	022987        	blt	a9, a8, 420115da <main+0xe3e>
+420115d7:	025806        	j	42011f3b <main+0x179f>
+420115da:	202792        	l32i	a9, a7, 128
+420115dd:	a91b      	addi.n	a10, a9, 1
+420115df:	2067a2        	s32i	a10, a7, 128
+420115e2:	02d916        	beqz	a9, 42011613 <main+0xe77>
+420115e5:	0020c0        	memw
+420115e8:	226722        	s32i	a2, a7, 136
+420115eb:	0020c0        	memw
+420115ee:	13e680        	wsr.ps	a8
+420115f1:	002010        	rsync
+420115f4:	006580        	rsil	a8, 5
+420115f7:	0020c0        	memw
+420115fa:	faa291        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+420115fd:	03eba0        	rsr.prid	a10
+42011600:	109a90        	and	a9, a10, a9
+42011603:	130c20        	wsr.scompare1	a2
+42011606:	09ad      	mov.n	a10, a9
+42011608:	00e6a2        	s32c1i	a10, a6, 0
+4201160b:	481a27        	beq	a10, a2, 42011657 <main+0xebb>
+4201160e:	0b0c      	movi.n	a11, 0
+42011610:	001146        	j	42011659 <main+0xebd>
+42011613:	faa2a1        	l32r	a10, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+42011616:	0020c0        	memw
+42011619:	0ab8      	l32i.n	a11, a10, 0
+4201161b:	00a492        	movi	a9, 0x400
+4201161e:	20bb90        	or	a11, a11, a9
+42011621:	0020c0        	memw
+42011624:	0ab9      	s32i.n	a11, a10, 0
+42011626:	0020c0        	memw
+42011629:	226722        	s32i	a2, a7, 136
+4201162c:	0020c0        	memw
+4201162f:	13e680        	wsr.ps	a8
+42011632:	002010        	rsync
+42011635:	006580        	rsil	a8, 5
+42011638:	0020c0        	memw
+4201163b:	fa92a1        	l32r	a10, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+4201163e:	03ebb0        	rsr.prid	a11
+42011641:	10aba0        	and	a10, a11, a10
+42011644:	130c20        	wsr.scompare1	a2
+42011647:	0abd      	mov.n	a11, a10
+42011649:	00e6b2        	s32c1i	a11, a6, 0
+4201164c:	029b27        	bne	a11, a2, 42011652 <main+0xeb6>
+4201164f:	001ec6        	j	420116ce <main+0xf32>
+42011652:	0c0c      	movi.n	a12, 0
+42011654:	001e06        	j	420116d0 <main+0xf34>
+42011657:	1b0c      	movi.n	a11, 1
+42011659:	0020c0        	memw
+4201165c:	036b56        	bnez	a11, 42011696 <main+0xefa>
+4201165f:	0b0c      	movi.n	a11, 0
+42011661:	1c0c      	movi.n	a12, 1
+42011663:	029a97        	bne	a10, a9, 42011669 <main+0xecd>
+42011666:	0237c6        	j	42011f49 <main+0x17ad>
+42011669:	0020c0        	memw
+4201166c:	13e680        	wsr.ps	a8
+4201166f:	002010        	rsync
+42011672:	006580        	rsil	a8, 5
+42011675:	0020c0        	memw
+42011678:	fa8391        	l32r	a9, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+4201167b:	03eba0        	rsr.prid	a10
+4201167e:	109a90        	and	a9, a10, a9
+42011681:	130c20        	wsr.scompare1	a2
+42011684:	09ad      	mov.n	a10, a9
+42011686:	00e6a2        	s32c1i	a10, a6, 0
+42011689:	0cdd      	mov.n	a13, a12
+4201168b:	011a27        	beq	a10, a2, 42011690 <main+0xef4>
+4201168e:	0bdd      	mov.n	a13, a11
+42011690:	0020c0        	memw
+42011693:	cc1d66        	bnei	a13, 1, 42011663 <main+0xec7>
+42011696:	a198      	l32i.n	a9, a1, 40
+42011698:	022987        	blt	a9, a8, 4201169e <main+0xf02>
+4201169b:	022a86        	j	42011f49 <main+0x17ad>
+4201169e:	202792        	l32i	a9, a7, 128
+420116a1:	23e916        	beqz	a9, 420118e3 <main+0x1147>
+420116a4:	a90b      	addi.n	a10, a9, -1
+420116a6:	2067a2        	s32i	a10, a7, 128
+420116a9:	0f1966        	bnei	a9, 1, 420116bc <main+0xf20>
+420116ac:	fa7c91        	l32r	a9, 4201009c <sym_rtc_slow_persistent_start+0x58> (600c001c <_rtc_slow_bss_end+0x100c001c>)
+420116af:	0020c0        	memw
+420116b2:	09a8      	l32i.n	a10, a9, 0
+420116b4:	10aa30        	and	a10, a10, a3
+420116b7:	0020c0        	memw
+420116ba:	09a9      	s32i.n	a10, a9, 0
+420116bc:	0020c0        	memw
+420116bf:	226722        	s32i	a2, a7, 136
+420116c2:	0020c0        	memw
+420116c5:	13e680        	wsr.ps	a8
+420116c8:	002010        	rsync
+420116cb:	001c86        	j	42011741 <main+0xfa5>
+420116ce:	1c0c      	movi.n	a12, 1
+420116d0:	0020c0        	memw
+420116d3:	036c56        	bnez	a12, 4201170d <main+0xf71>
+420116d6:	0c0c      	movi.n	a12, 0
+420116d8:	1d0c      	movi.n	a13, 1
+420116da:	029ba7        	bne	a11, a10, 420116e0 <main+0xf44>
+420116dd:	021b86        	j	42011f4f <main+0x17b3>
+420116e0:	0020c0        	memw
+420116e3:	13e680        	wsr.ps	a8
+420116e6:	002010        	rsync
+420116e9:	006580        	rsil	a8, 5
+420116ec:	0020c0        	memw
+420116ef:	fa65a1        	l32r	a10, 42010084 <sym_rtc_slow_persistent_start+0x40> (2000 <VECTORS_SIZE+0x1c00>)
+420116f2:	03ebb0        	rsr.prid	a11
+420116f5:	10aba0        	and	a10, a11, a10
+420116f8:	130c20        	wsr.scompare1	a2
+420116fb:	0abd      	mov.n	a11, a10
+420116fd:	00e6b2        	s32c1i	a11, a6, 0
+42011700:	0ded      	mov.n	a14, a13
+42011702:	011b27        	beq	a11, a2, 42011707 <main+0xf6b>
+42011705:	0ced      	mov.n	a14, a12
+42011707:	0020c0        	memw
+4201170a:	cc1e66        	bnei	a14, 1, 420116da <main+0xf3e>
+4201170d:	fa7c      	movi.n	a10, -1
+4201170f:	022a87        	blt	a10, a8, 42011715 <main+0xf79>
+42011712:	020e46        	j	42011f4f <main+0x17b3>
+42011715:	fb04a1        	l32r	a10, 42010328 <sym_rtc_slow_persistent_start+0x2e4> (600c0024 <_rtc_slow_bss_end+0x100c0024>)
+42011718:	0020c0        	memw
+4201171b:	0ab8      	l32i.n	a11, a10, 0
+4201171d:	209b90        	or	a9, a11, a9
+42011720:	0020c0        	memw
+42011723:	0a99      	s32i.n	a9, a10, 0
+42011725:	0020c0        	memw
+42011728:	0a98      	l32i.n	a9, a10, 0
+4201172a:	109930        	and	a9, a9, a3
+4201172d:	0020c0        	memw
+42011730:	0a99      	s32i.n	a9, a10, 0
+42011732:	0020c0        	memw
+42011735:	226722        	s32i	a2, a7, 136
+42011738:	0020c0        	memw
+4201173b:	13e680        	wsr.ps	a8
+4201173e:	002010        	rsync
+42011741:	fafa81        	l32r	a8, 4201032c <sym_rtc_slow_persistent_start+0x2e8> (60038010 <_rtc_slow_bss_end+0x10038010>)
+42011744:	0020c0        	memw
+42011747:	0898      	l32i.n	a9, a8, 0
+42011749:	109940        	and	a9, a9, a4
+4201174c:	0020c0        	memw
+4201174f:	0899      	s32i.n	a9, a8, 0
+42011751:	faf791        	l32r	a9, 42010330 <sym_rtc_slow_persistent_start+0x2ec> (60038014 <_rtc_slow_bss_end+0x10038014>)
+42011754:	0020c0        	memw
+42011757:	21a8      	l32i.n	a10, a1, 8
+42011759:	09a9      	s32i.n	a10, a9, 0
+4201175b:	0020c0        	memw
+4201175e:	08a8      	l32i.n	a10, a8, 0
+42011760:	bb7c      	movi.n	a11, -5
+42011762:	10aab0        	and	a10, a10, a11
+42011765:	0020c0        	memw
+42011768:	08a9      	s32i.n	a10, a8, 0
+4201176a:	420c      	movi.n	a2, 4
+4201176c:	0020c0        	memw
+4201176f:	0929      	s32i.n	a2, a9, 0
+42011771:	faf081        	l32r	a8, 42010334 <sym_rtc_slow_persistent_start+0x2f0> (60007030 <_rtc_slow_bss_end+0x10007030>)
+42011774:	0020c0        	memw
+42011777:	0888      	l32i.n	a8, a8, 0
+42011779:	faef91        	l32r	a9, 42010338 <sym_rtc_slow_persistent_start+0x2f4> (2000000 <PS_WOE+0x1fc0000>)
+4201177c:	108890        	and	a8, a8, a9
+4201177f:	018816        	beqz	a8, 4201179b <main+0xfff>
+42011782:	faee81        	l32r	a8, 4201033c <sym_rtc_slow_persistent_start+0x2f8> (60038018 <_rtc_slow_bss_end+0x10038018>)
+42011785:	0020c0        	memw
+42011788:	0898      	l32i.n	a9, a8, 0
+4201178a:	faeda1        	l32r	a10, 42010340 <sym_rtc_slow_persistent_start+0x2fc> (fffff4ff <_rtc_fast_bss_end+0x9ff014ff>)
+4201178d:	1099a0        	and	a9, a9, a10
+42011790:	00a3a2        	movi	a10, 0x300
+42011793:	2099a0        	or	a9, a9, a10
+42011796:	0020c0        	memw
+42011799:	0899      	s32i.n	a9, a8, 0
+4201179b:	370c      	movi.n	a7, 3
+4201179d:	0020c0        	memw
+420117a0:	fa2a81        	l32r	a8, 42010048 <sym_rtc_slow_persistent_start+0x4> (3fc89dd4 <ESP_HAL_WAKE_LOCK_COUNT>)
+420117a3:	08b8      	l32i.n	a11, a8, 0
+420117a5:	090c      	movi.n	a9, 0
+420117a7:	1a0c      	movi.n	a10, 1
+420117a9:	cb1b      	addi.n	a12, a11, 1
+420117ab:	130cb0        	wsr.scompare1	a11
+420117ae:	00e8c2        	s32c1i	a12, a8, 0
+420117b1:	0add      	mov.n	a13, a10
+420117b3:	011cb7        	beq	a12, a11, 420117b8 <main+0x101c>
+420117b6:	09dd      	mov.n	a13, a9
+420117b8:	0cbd      	mov.n	a11, a12
+420117ba:	eb1d66        	bnei	a13, 1, 420117a9 <main+0x100d>
+420117bd:	0020c0        	memw
+420117c0:	0020c0        	memw
+420117c3:	08b8      	l32i.n	a11, a8, 0
+420117c5:	090c      	movi.n	a9, 0
+420117c7:	1a0c      	movi.n	a10, 1
+420117c9:	cb1b      	addi.n	a12, a11, 1
+420117cb:	130cb0        	wsr.scompare1	a11
+420117ce:	00e8c2        	s32c1i	a12, a8, 0
+420117d1:	0add      	mov.n	a13, a10
+420117d3:	011cb7        	beq	a12, a11, 420117d8 <main+0x103c>
+420117d6:	09dd      	mov.n	a13, a9
+420117d8:	0cbd      	mov.n	a11, a12
+420117da:	eb1d66        	bnei	a13, 1, 420117c9 <main+0x102d>
+420117dd:	0020c0        	memw
+420117e0:	080c      	movi.n	a8, 0
+420117e2:	f4a092        	movi	a9, 244
+420117e5:	fad7a1        	l32r	a10, 42010344 <sym_rtc_slow_persistent_start+0x300> (3c000434 <_rodata_start+0x314>)
+420117e8:	1b0c      	movi.n	a11, 1
+420117ea:	08dd      	mov.n	a13, a8
+420117ec:	cd4b      	addi.n	a12, a13, 4
+420117ee:	029c97        	bne	a12, a9, 420117f4 <main+0x1058>
+420117f1:	004386        	j	42011903 <main+0x1167>
+420117f4:	dada      	add.n	a13, a10, a13
+420117f6:	fad4e1        	l32r	a14, 42010348 <sym_rtc_slow_persistent_start+0x304> (6250 <VECTORS_SIZE+0x5e50>)
+420117f9:	edea      	add.n	a14, a13, a14
+420117fb:	000ee2        	l8ui	a14, a14, 0
+420117fe:	fad3f1        	l32r	a15, 4201034c <sym_rtc_slow_persistent_start+0x308> (6251 <VECTORS_SIZE+0x5e51>)
+42011801:	fdfa      	add.n	a15, a13, a15
+42011803:	000ff2        	l8ui	a15, a15, 0
+42011806:	11ff80        	slli	a15, a15, 8
+42011809:	20efe0        	or	a14, a15, a14
+4201180c:	fad1f1        	l32r	a15, 42010350 <sym_rtc_slow_persistent_start+0x30c> (6252 <VECTORS_SIZE+0x5e52>)
+4201180f:	fdfa      	add.n	a15, a13, a15
+42011811:	000ff2        	l8ui	a15, a15, 0
+42011814:	11ff00        	slli	a15, a15, 16
+42011817:	20eef0        	or	a14, a14, a15
+4201181a:	facef1        	l32r	a15, 42010354 <sym_rtc_slow_persistent_start+0x310> (6253 <VECTORS_SIZE+0x5e53>)
+4201181d:	fdfa      	add.n	a15, a13, a15
+4201181f:	000ff2        	l8ui	a15, a15, 0
+42011822:	01ff80        	slli	a15, a15, 24
+42011825:	20fef0        	or	a15, a14, a15
+42011828:	fa2ae1        	l32r	a14, 420100d0 <sym_rtc_slow_persistent_start+0x8c> (7fffffff <_rtc_fast_bss_end+0x1ff01fff>)
+4201182b:	10efe0        	and	a14, a15, a14
+4201182e:	faca61        	l32r	a6, 42010358 <sym_rtc_slow_persistent_start+0x314> (ff800000 <_rtc_fast_bss_end+0x9f702000>)
+42011831:	6e6a      	add.n	a6, a14, a6
+42011833:	faca51        	l32r	a5, 4201035c <sym_rtc_slow_persistent_start+0x318> (7effffff <_rtc_fast_bss_end+0x1ef01fff>)
+42011836:	0bed      	mov.n	a14, a11
+42011838:	013567        	bltu	a5, a6, 4201183d <main+0x10a1>
+4201183b:	08ed      	mov.n	a14, a8
+4201183d:	0b6d      	mov.n	a6, a11
+4201183f:	012f87        	blt	a15, a8, 42011844 <main+0x10a8>
+42011842:	086d      	mov.n	a6, a8
+42011844:	5f0b      	addi.n	a5, a15, -1
+42011846:	fac641        	l32r	a4, 42010360 <sym_rtc_slow_persistent_start+0x31c> (7ffffe <PS_WOE+0x7bfffe>)
+42011849:	0bfd      	mov.n	a15, a11
+4201184b:	013457        	bltu	a4, a5, 42011850 <main+0x10b4>
+4201184e:	08fd      	mov.n	a15, a8
+42011850:	20ee60        	or	a14, a14, a6
+42011853:	10efe0        	and	a14, a15, a14
+42011856:	03fe56        	bnez	a14, 42011899 <main+0x10fd>
+42011859:	fac2e1        	l32r	a14, 42010364 <sym_rtc_slow_persistent_start+0x320> (6340 <VECTORS_SIZE+0x5f40>)
+4201185c:	edea      	add.n	a14, a13, a14
+4201185e:	000ee2        	l8ui	a14, a14, 0
+42011861:	11eef0        	slli	a14, a14, 1
+42011864:	fac1f1        	l32r	a15, 42010368 <sym_rtc_slow_persistent_start+0x324> (6341 <VECTORS_SIZE+0x5f41>)
+42011867:	fdfa      	add.n	a15, a13, a15
+42011869:	000ff2        	l8ui	a15, a15, 0
+4201186c:	11ff70        	slli	a15, a15, 9
+4201186f:	20efe0        	or	a14, a15, a14
+42011872:	fabef1        	l32r	a15, 4201036c <sym_rtc_slow_persistent_start+0x328> (6342 <VECTORS_SIZE+0x5f42>)
+42011875:	fdfa      	add.n	a15, a13, a15
+42011877:	000ff2        	l8ui	a15, a15, 0
+4201187a:	01fff0        	slli	a15, a15, 17
+4201187d:	20efe0        	or	a14, a15, a14
+42011880:	fabcf1        	l32r	a15, 42010370 <sym_rtc_slow_persistent_start+0x32c> (6343 <VECTORS_SIZE+0x5f43>)
+42011883:	ddfa      	add.n	a13, a13, a15
+42011885:	000dd2        	l8ui	a13, a13, 0
+42011888:	01dd70        	slli	a13, a13, 25
+4201188b:	20ede0        	or	a14, a13, a14
+4201188e:	fab9f1        	l32r	a15, 42010374 <sym_rtc_slow_persistent_start+0x330> (ff000000 <_rtc_fast_bss_end+0x9ef02000>)
+42011891:	0cdd      	mov.n	a13, a12
+42011893:	02bef7        	bgeu	a14, a15, 42011899 <main+0x10fd>
+42011896:	ffd486        	j	420117ec <main+0x1050>
+42011899:	fab7a1        	l32r	a10, 42010378 <sym_rtc_slow_persistent_start+0x334> (3c006b74 <_rodata_start+0x6a54>)
+4201189c:	9b2c      	movi.n	a11, 41
+4201189e:	f9ed81        	l32r	a8, 42010054 <sym_rtc_slow_persistent_start+0x10> (42010688 <_RNvMNtNtCs31xVyTotjAn_7esp_hal3usb15usb_serial_jtagINtB2_15UsbSerialJtagTxNtB6_8BlockingE5writeCsbiVy3PZ8YbN_14esp32s3_router>)
+420118a1:	0008e0        	callx8	a8
+420118a4:	f9eb81        	l32r	a8, 42010050 <sym_rtc_slow_persistent_start+0xc> (60038004 <_rtc_slow_bss_end+0x10038004>)
+420118a7:	0020c0        	memw
+420118aa:	0898      	l32i.n	a9, a8, 0
+420118ac:	1a0c      	movi.n	a10, 1
+420118ae:	2099a0        	or	a9, a9, a10
+420118b1:	0020c0        	memw
+420118b4:	0899      	s32i.n	a9, a8, 0
+420118b6:	f9e681        	l32r	a8, 42010050 <sym_rtc_slow_persistent_start+0xc> (60038004 <_rtc_slow_bss_end+0x10038004>)
+420118b9:	0020c0        	memw
+420118bc:	0888      	l32i.n	a8, a8, 0
+420118be:	108870        	and	a8, a8, a7
+420118c1:	ff1816        	beqz	a8, 420118b6 <main+0x111a>
+420118c4:	ffff06        	j	420118c4 <main+0x1128>
+420118c7:	fac881        	l32r	a8, 420103e8 <sym_rtc_slow_persistent_start+0x3a4> (42014a58 <_RNvNtCs6xIAXtVNyxs_4core9panicking9panic_fmt>)
+420118ca:	0008e0        	callx8	a8
+420118cd:	fac681        	l32r	a8, 420103e8 <sym_rtc_slow_persistent_start+0x3a4> (42014a58 <_RNvNtCs6xIAXtVNyxs_4core9panicking9panic_fmt>)
+420118d0:	0008e0        	callx8	a8
+420118d3:	ca2c      	movi.n	a10, 44
+420118d5:	fa2581        	l32r	a8, 4201016c <sym_rtc_slow_persistent_start+0x128> (4201334c <_RINvNtCs31xVyTotjAn_7esp_hal3fmt15___unwrap_failedNtB2_9NoneErrorEB4_>)
+420118d8:	0008e0        	callx8	a8
+420118db:	7a2c      	movi.n	a10, 39
+420118dd:	fa2381        	l32r	a8, 4201016c <sym_rtc_slow_persistent_start+0x128> (4201334c <_RINvNtCs31xVyTotjAn_7esp_hal3fmt15___unwrap_failedNtB2_9NoneErrorEB4_>)
+420118e0:	0008e0        	callx8	a8
+420118e3:	ba1c      	movi.n	a10, 27
+420118e5:	fa0881        	l32r	a8, 42010108 <sym_rtc_slow_persistent_start+0xc4> (420126e4 <_RNvNtCs6xIAXtVNyxs_4core9panicking5panic>)
+420118e8:	0008e0        	callx8	a8
+420118eb:	8a5c      	movi.n	a10, 88
+420118ed:	fa0681        	l32r	a8, 42010108 <sym_rtc_slow_persistent_start+0xc4> (420126e4 <_RNvNtCs6xIAXtVNyxs_4core9panicking5panic>)
+420118f0:	0008e0        	callx8	a8
+420118f3:	3a1c      	movi.n	a10, 19
+420118f5:	fa1d81        	l32r	a8, 4201016c <sym_rtc_slow_persistent_start+0x128> (4201334c <_RINvNtCs31xVyTotjAn_7esp_hal3fmt15___unwrap_failedNtB2_9NoneErrorEB4_>)
+420118f8:	0008e0        	callx8	a8
+420118fb:	8a2c      	movi.n	a10, 40
+420118fd:	fa0281        	l32r	a8, 42010108 <sym_rtc_slow_persistent_start+0xc4> (420126e4 <_RNvNtCs6xIAXtVNyxs_4core9panicking5panic>)
+42011900:	0008e0        	callx8	a8
+42011903:	38c1a2        	addi	a10, a1, 56
+42011906:	060c      	movi.n	a6, 0
+42011908:	fa9dc1        	l32r	a12, 4201037c <sym_rtc_slow_persistent_start+0x338> (8f0 <VECTORS_SIZE+0x4f0>)
+4201190b:	fa9d81        	l32r	a8, 42010380 <sym_rtc_slow_persistent_start+0x33c> (400011e8 <memset>)
+4201190e:	06bd      	mov.n	a11, a6
+42011910:	0008e0        	callx8	a8
+42011913:	882c      	movi.n	a8, 40
+42011915:	09d882        	addmi	a8, a8, 0x900
+42011918:	818a      	add.n	a8, a1, a8
+4201191a:	00c8a2        	addi	a10, a8, 0
+4201191d:	c4a0c2        	movi	a12, 196
+42011920:	fa9881        	l32r	a8, 42010380 <sym_rtc_slow_persistent_start+0x33c> (400011e8 <memset>)
+42011923:	06bd      	mov.n	a11, a6
+42011925:	0008e0        	callx8	a8
+42011928:	eea082        	movi	a8, 238
+4201192b:	09d882        	addmi	a8, a8, 0x900
+4201192e:	818a      	add.n	a8, a1, a8
+42011930:	004862        	s8i	a6, a8, 0
+42011933:	9188      	l32i.n	a8, a1, 36
+42011935:	eca092        	movi	a9, 236
+42011938:	09d992        	addmi	a9, a9, 0x900
+4201193b:	919a      	add.n	a9, a1, a9
+4201193d:	005982        	s16i	a8, a9, 0
+42011940:	f0a082        	movi	a8, 240
+42011943:	09d882        	addmi	a8, a8, 0x900
+42011946:	818a      	add.n	a8, a1, a8
+42011948:	0869      	s32i.n	a6, a8, 0
+4201194a:	f4a082        	movi	a8, 244
+4201194d:	09d882        	addmi	a8, a8, 0x900
+42011950:	818a      	add.n	a8, a1, a8
+42011952:	00c882        	addi	a8, a8, 0
+42011955:	884b      	addi.n	a8, a8, 4
+42011957:	6189      	s32i.n	a8, a1, 24
+42011959:	140c      	movi.n	a4, 1
+4201195b:	c1a082        	movi	a8, 193
+4201195e:	c189      	s32i.n	a8, a1, 48
+42011960:	fa9181        	l32r	a8, 420103a4 <sym_rtc_slow_persistent_start+0x360> (42012708 <_RNvNtNtCs6xIAXtVNyxs_4core3str8converts9from_utf8>)
+42011963:	b189      	s32i.n	a8, a1, 44
+42011965:	fa9081        	l32r	a8, 420103a8 <sym_rtc_slow_persistent_start+0x364> (3c006864 <_rodata_start+0x6744>)
+42011968:	7189      	s32i.n	a8, a1, 28
+4201196a:	065d      	mov.n	a5, a6
+4201196c:	81d8      	l32i.n	a13, a1, 32
+4201196e:	f9b881        	l32r	a8, 42010050 <sym_rtc_slow_persistent_start+0xc> (60038004 <_rtc_slow_bss_end+0x10038004>)
+42011971:	0020c0        	memw
+42011974:	0888      	l32i.n	a8, a8, 0
+42011976:	108820        	and	a8, a8, a2
+42011979:	ff1816        	beqz	a8, 4201196e <main+0x11d2>
+4201197c:	f9b481        	l32r	a8, 4201004c <sym_rtc_slow_persistent_start+0x8> (60038000 <_rtc_slow_bss_end+0x10038000>)
+4201197f:	0020c0        	memw
+42011982:	0888      	l32i.n	a8, a8, 0
+42011984:	eda092        	movi	a9, 237
+42011987:	09d992        	addmi	a9, a9, 0x900
+4201198a:	919a      	add.n	a9, a1, a9
+4201198c:	000992        	l8ui	a9, a9, 0
+4201198f:	016916        	beqz	a9, 420119a9 <main+0x120d>
+42011992:	9198      	l32i.n	a9, a1, 36
+42011994:	eca0a2        	movi	a10, 236
+42011997:	09daa2        	addmi	a10, a10, 0x900
+4201199a:	a1aa      	add.n	a10, a1, a10
+4201199c:	005a92        	s16i	a9, a10, 0
+4201199f:	e8a092        	movi	a9, 232
+420119a2:	09d992        	addmi	a9, a9, 0x900
+420119a5:	919a      	add.n	a9, a1, a9
+420119a7:	0969      	s32i.n	a6, a9, 0
+420119a9:	1098d0        	and	a9, a8, a13
+420119ac:	1b9966        	bnei	a9, 10, 420119cb <main+0x122f>
+420119af:	eea082        	movi	a8, 238
+420119b2:	09d882        	addmi	a8, a8, 0x900
+420119b5:	818a      	add.n	a8, a1, a8
+420119b7:	000882        	l8ui	a8, a8, 0
+420119ba:	eea092        	movi	a9, 238
+420119bd:	09d992        	addmi	a9, a9, 0x900
+420119c0:	919a      	add.n	a9, a1, a9
+420119c2:	004962        	s8i	a6, a9, 0
+420119c5:	fa5856        	bnez	a8, 4201196e <main+0x11d2>
+420119c8:	000706        	j	420119e8 <main+0x124c>
+420119cb:	da0c      	movi.n	a10, 13
+420119cd:	0419a7        	beq	a9, a10, 420119d5 <main+0x1239>
+420119d0:	0b0c      	movi.n	a11, 0
+420119d2:	000046        	j	420119d7 <main+0x123b>
+420119d5:	1b0c      	movi.n	a11, 1
+420119d7:	eea0c2        	movi	a12, 238
+420119da:	09dcc2        	addmi	a12, a12, 0x900
+420119dd:	c1ca      	add.n	a12, a1, a12
+420119df:	004cb2        	s8i	a11, a12, 0
+420119e2:	0219a7        	beq	a9, a10, 420119e8 <main+0x124c>
+420119e5:	004306        	j	42011af5 <main+0x1359>
+420119e8:	eda082        	movi	a8, 237
+420119eb:	09d882        	addmi	a8, a8, 0x900
+420119ee:	818a      	add.n	a8, a1, a8
+420119f0:	004842        	s8i	a4, a8, 0
+420119f3:	eca082        	movi	a8, 236
+420119f6:	09d882        	addmi	a8, a8, 0x900
+420119f9:	818a      	add.n	a8, a1, a8
+420119fb:	000882        	l8ui	a8, a8, 0
+420119fe:	022826        	beqi	a8, 2, 42011a04 <main+0x1268>
+42011a01:	0059c6        	j	42011b6c <main+0x13d0>
+42011a04:	e8a082        	movi	a8, 232
+42011a07:	09d882        	addmi	a8, a8, 0x900
+42011a0a:	818a      	add.n	a8, a1, a8
+42011a0c:	08c8      	l32i.n	a12, a8, 0
+42011a0e:	f5cc16        	beqz	a12, 4201196e <main+0x11d2>
+42011a11:	551b      	addi.n	a5, a5, 1
+42011a13:	f0a082        	movi	a8, 240
+42011a16:	09d882        	addmi	a8, a8, 0x900
+42011a19:	818a      	add.n	a8, a1, a8
+42011a1b:	0859      	s32i.n	a5, a8, 0
+42011a1d:	c188      	l32i.n	a8, a1, 48
+42011a1f:	023c87        	bltu	a12, a8, 42011a25 <main+0x1289>
+42011a22:	013d06        	j	42011f1a <main+0x177e>
+42011a25:	d159      	s32i.n	a5, a1, 52
+42011a27:	082c      	movi.n	a8, 32
+42011a29:	0ad882        	addmi	a8, a8, 0xa00
+42011a2c:	818a      	add.n	a8, a1, a8
+42011a2e:	00c8a2        	addi	a10, a8, 0
+42011a31:	882c      	movi.n	a8, 40
+42011a33:	09d882        	addmi	a8, a8, 0x900
+42011a36:	818a      	add.n	a8, a1, a8
+42011a38:	00c8b2        	addi	a11, a8, 0
+42011a3b:	b188      	l32i.n	a8, a1, 44
+42011a3d:	0008e0        	callx8	a8
+42011a40:	082c      	movi.n	a8, 32
+42011a42:	0ad882        	addmi	a8, a8, 0xa00
+42011a45:	818a      	add.n	a8, a1, a8
+42011a47:	0888      	l32i.n	a8, a8, 0
+42011a49:	045d      	mov.n	a5, a4
+42011a4b:	089867        	bne	a8, a6, 42011a57 <main+0x12bb>
+42011a4e:	492c      	movi.n	a9, 36
+42011a50:	0ad992        	addmi	a9, a9, 0xa00
+42011a53:	919a      	add.n	a9, a1, a9
+42011a55:	0958      	l32i.n	a5, a9, 0
+42011a57:	063d      	mov.n	a3, a6
+42011a59:	089867        	bne	a8, a6, 42011a65 <main+0x12c9>
+42011a5c:	882c      	movi.n	a8, 40
+42011a5e:	0ad882        	addmi	a8, a8, 0xa00
+42011a61:	818a      	add.n	a8, a1, a8
+42011a63:	0838      	l32i.n	a3, a8, 0
+42011a65:	205366        	bnei	a3, 5, 42011a89 <main+0x12ed>
+42011a68:	530c      	movi.n	a3, 5
+42011a6a:	fa5081        	l32r	a8, 420103ac <sym_rtc_slow_persistent_start+0x368> (4000120c <memcmp>)
+42011a6d:	05ad      	mov.n	a10, a5
+42011a6f:	71b8      	l32i.n	a11, a1, 28
+42011a71:	03cd      	mov.n	a12, a3
+42011a73:	0008e0        	callx8	a8
+42011a76:	390a16        	beqz	a10, 42011e0a <main+0x166e>
+42011a79:	fa4db1        	l32r	a11, 420103b0 <sym_rtc_slow_persistent_start+0x36c> (3c006869 <_rodata_start+0x6749>)
+42011a7c:	fa4c81        	l32r	a8, 420103ac <sym_rtc_slow_persistent_start+0x368> (4000120c <memcmp>)
+42011a7f:	05ad      	mov.n	a10, a5
+42011a81:	03cd      	mov.n	a12, a3
+42011a83:	0008e0        	callx8	a8
+42011a86:	429a16        	beqz	a10, 42011eb3 <main+0x1717>
+42011a89:	f4a082        	movi	a8, 244
+42011a8c:	09d882        	addmi	a8, a8, 0x900
+42011a8f:	818a      	add.n	a8, a1, a8
+42011a91:	00c8a2        	addi	a10, a8, 0
+42011a94:	fa2cb1        	l32r	a11, 42010344 <sym_rtc_slow_persistent_start+0x300> (3c000434 <_rodata_start+0x314>)
+42011a97:	fa47c1        	l32r	a12, 420103b4 <sym_rtc_slow_persistent_start+0x370> (6430 <VECTORS_SIZE+0x6030>)
+42011a9a:	38c1f2        	addi	a15, a1, 56
+42011a9d:	fa4681        	l32r	a8, 420103b8 <sym_rtc_slow_persistent_start+0x374> (420129dc <_RNvMs0_Cs8iBDr1oHRFD_16edge_router_coreNtB5_5Model8classify>)
+42011aa0:	05dd      	mov.n	a13, a5
+42011aa2:	03ed      	mov.n	a14, a3
+42011aa4:	0008e0        	callx8	a8
+42011aa7:	f4a082        	movi	a8, 244
+42011aaa:	09d882        	addmi	a8, a8, 0x900
+42011aad:	818a      	add.n	a8, a1, a8
+42011aaf:	000882        	l8ui	a8, a8, 0
+42011ab2:	163816        	beqz	a8, 42011c19 <main+0x147d>
+42011ab5:	fa3881        	l32r	a8, 42010398 <sym_rtc_slow_persistent_start+0x354> (420129b0 <_RNvXs8_NtNtNtCs6xIAXtVNyxs_4core3fmt3num3impmNtB9_7Display3fmt>)
+42011ab8:	492c      	movi.n	a9, 36
+42011aba:	0ad992        	addmi	a9, a9, 0xa00
+42011abd:	919a      	add.n	a9, a1, a9
+42011abf:	0989      	s32i.n	a8, a9, 0
+42011ac1:	f0a082        	movi	a8, 240
+42011ac4:	09d882        	addmi	a8, a8, 0x900
+42011ac7:	818a      	add.n	a8, a1, a8
+42011ac9:	00c882        	addi	a8, a8, 0
+42011acc:	092c      	movi.n	a9, 32
+42011ace:	0ad992        	addmi	a9, a9, 0xa00
+42011ad1:	919a      	add.n	a9, a1, a9
+42011ad3:	0989      	s32i.n	a8, a9, 0
+42011ad5:	b85c      	movi.n	a8, 91
+42011ad7:	0ad882        	addmi	a8, a8, 0xa00
+42011ada:	818a      	add.n	a8, a1, a8
+42011adc:	00c8a2        	addi	a10, a8, 0
+42011adf:	f960b1        	l32r	a11, 42010060 <sym_rtc_slow_persistent_start+0x1c> (3c006ba0 <_rodata_start+0x6a80>)
+42011ae2:	fa3ec1        	l32r	a12, 420103dc <sym_rtc_slow_persistent_start+0x398> (3c0069cf <_rodata_start+0x68af>)
+42011ae5:	082c      	movi.n	a8, 32
+42011ae7:	0ad882        	addmi	a8, a8, 0xa00
+42011aea:	818a      	add.n	a8, a1, a8
+42011aec:	00c8d2        	addi	a13, a8, 0
+42011aef:	f95d81        	l32r	a8, 42010064 <sym_rtc_slow_persistent_start+0x20> (42012000 <_RNvNtCs6xIAXtVNyxs_4core3fmt5write>)
+42011af2:	00fe86        	j	42011ef0 <main+0x1754>
+42011af5:	eca0a2        	movi	a10, 236
+42011af8:	09daa2        	addmi	a10, a10, 0x900
+42011afb:	a1aa      	add.n	a10, a1, a10
+42011afd:	000aa2        	l8ui	a10, a10, 0
+42011b00:	022a26        	beqi	a10, 2, 42011b06 <main+0x136a>
+42011b03:	ff99c6        	j	4201196e <main+0x11d2>
+42011b06:	9a0c      	movi.n	a10, 9
+42011b08:	0f19a7        	beq	a9, a10, 42011b1b <main+0x137f>
+42011b0b:	e0c892        	addi	a9, a8, -32
+42011b0e:	1099d0        	and	a9, a9, a13
+42011b11:	ea5c      	movi.n	a10, 94
+42011b13:	04ba97        	bgeu	a10, a9, 42011b1b <main+0x137f>
+42011b16:	180c      	movi.n	a8, 1
+42011b18:	000446        	j	42011b2d <main+0x1391>
+42011b1b:	e8a092        	movi	a9, 232
+42011b1e:	09d992        	addmi	a9, a9, 0x900
+42011b21:	919a      	add.n	a9, a1, a9
+42011b23:	09a8      	l32i.n	a10, a9, 0
+42011b25:	c0a092        	movi	a9, 192
+42011b28:	0f9a97        	bne	a10, a9, 42011b3b <main+0x139f>
+42011b2b:	080c      	movi.n	a8, 0
+42011b2d:	eca092        	movi	a9, 236
+42011b30:	09d992        	addmi	a9, a9, 0x900
+42011b33:	919a      	add.n	a9, a1, a9
+42011b35:	004982        	s8i	a8, a9, 0
+42011b38:	ff8c86        	j	4201196e <main+0x11d2>
+42011b3b:	bfa092        	movi	a9, 191
+42011b3e:	02b9a7        	bgeu	a9, a10, 42011b44 <main+0x13a8>
+42011b41:	010406        	j	42011f55 <main+0x17b9>
+42011b44:	892c      	movi.n	a9, 40
+42011b46:	09d992        	addmi	a9, a9, 0x900
+42011b49:	919a      	add.n	a9, a1, a9
+42011b4b:	00c992        	addi	a9, a9, 0
+42011b4e:	99aa      	add.n	a9, a9, a10
+42011b50:	004982        	s8i	a8, a9, 0
+42011b53:	e8a082        	movi	a8, 232
+42011b56:	09d882        	addmi	a8, a8, 0x900
+42011b59:	818a      	add.n	a8, a1, a8
+42011b5b:	0888      	l32i.n	a8, a8, 0
+42011b5d:	881b      	addi.n	a8, a8, 1
+42011b5f:	e8a092        	movi	a9, 232
+42011b62:	09d992        	addmi	a9, a9, 0x900
+42011b65:	919a      	add.n	a9, a1, a9
+42011b67:	0989      	s32i.n	a8, a9, 0
+42011b69:	ff8046        	j	4201196e <main+0x11d2>
+42011b6c:	551b      	addi.n	a5, a5, 1
+42011b6e:	f0a092        	movi	a9, 240
+42011b71:	09d992        	addmi	a9, a9, 0x900
+42011b74:	919a      	add.n	a9, a1, a9
+42011b76:	0959      	s32i.n	a5, a9, 0
+42011b78:	e90c      	movi.n	a9, 14
+42011b7a:	f8a0a2        	movi	a10, 248
+42011b7d:	09daa2        	addmi	a10, a10, 0x900
+42011b80:	a1aa      	add.n	a10, a1, a10
+42011b82:	0a99      	s32i.n	a9, a10, 0
+42011b84:	190c      	movi.n	a9, 1
+42011b86:	108890        	and	a8, a8, a9
+42011b89:	090c      	movi.n	a9, 0
+42011b8b:	059897        	bne	a8, a9, 42011b94 <main+0x13f8>
+42011b8e:	f9fd81        	l32r	a8, 42010384 <sym_rtc_slow_persistent_start+0x340> (3c006b58 <_rodata_start+0x6a38>)
+42011b91:	000086        	j	42011b97 <main+0x13fb>
+42011b94:	f9fd81        	l32r	a8, 42010388 <sym_rtc_slow_persistent_start+0x344> (3c006b66 <_rodata_start+0x6a46>)
+42011b97:	f4a092        	movi	a9, 244
+42011b9a:	09d992        	addmi	a9, a9, 0x900
+42011b9d:	919a      	add.n	a9, a1, a9
+42011b9f:	0989      	s32i.n	a8, a9, 0
+42011ba1:	f9fa81        	l32r	a8, 4201038c <sym_rtc_slow_persistent_start+0x348> (4201239c <_RNvXsd_NtNtNtCs6xIAXtVNyxs_4core3fmt3num3impjNtB9_7Display3fmt>)
+42011ba4:	493c      	movi.n	a9, 52
+42011ba6:	0ad992        	addmi	a9, a9, 0xa00
+42011ba9:	919a      	add.n	a9, a1, a9
+42011bab:	0989      	s32i.n	a8, a9, 0
+42011bad:	f9f881        	l32r	a8, 42010390 <sym_rtc_slow_persistent_start+0x34c> (3fc8996c <_data_start+0xf8>)
+42011bb0:	093c      	movi.n	a9, 48
+42011bb2:	0ad992        	addmi	a9, a9, 0xa00
+42011bb5:	919a      	add.n	a9, a1, a9
+42011bb7:	0989      	s32i.n	a8, a9, 0
+42011bb9:	f9f681        	l32r	a8, 42010394 <sym_rtc_slow_persistent_start+0x350> (4201249c <_RNvXs1i_NtCs6xIAXtVNyxs_4core3fmtReNtB6_7Display3fmtB8_>)
+42011bbc:	c92c      	movi.n	a9, 44
+42011bbe:	0ad992        	addmi	a9, a9, 0xa00
+42011bc1:	919a      	add.n	a9, a1, a9
+42011bc3:	0989      	s32i.n	a8, a9, 0
+42011bc5:	f4a082        	movi	a8, 244
+42011bc8:	09d882        	addmi	a8, a8, 0x900
+42011bcb:	818a      	add.n	a8, a1, a8
+42011bcd:	00c882        	addi	a8, a8, 0
+42011bd0:	892c      	movi.n	a9, 40
+42011bd2:	0ad992        	addmi	a9, a9, 0xa00
+42011bd5:	919a      	add.n	a9, a1, a9
+42011bd7:	0989      	s32i.n	a8, a9, 0
+42011bd9:	f9ef81        	l32r	a8, 42010398 <sym_rtc_slow_persistent_start+0x354> (420129b0 <_RNvXs8_NtNtNtCs6xIAXtVNyxs_4core3fmt3num3impmNtB9_7Display3fmt>)
+42011bdc:	492c      	movi.n	a9, 36
+42011bde:	0ad992        	addmi	a9, a9, 0xa00
+42011be1:	919a      	add.n	a9, a1, a9
+42011be3:	0989      	s32i.n	a8, a9, 0
+42011be5:	f0a082        	movi	a8, 240
+42011be8:	09d882        	addmi	a8, a8, 0x900
+42011beb:	818a      	add.n	a8, a1, a8
+42011bed:	00c882        	addi	a8, a8, 0
+42011bf0:	092c      	movi.n	a9, 32
+42011bf2:	0ad992        	addmi	a9, a9, 0xa00
+42011bf5:	919a      	add.n	a9, a1, a9
+42011bf7:	0989      	s32i.n	a8, a9, 0
+42011bf9:	b85c      	movi.n	a8, 91
+42011bfb:	0ad882        	addmi	a8, a8, 0xa00
+42011bfe:	818a      	add.n	a8, a1, a8
+42011c00:	00c8a2        	addi	a10, a8, 0
+42011c03:	f917b1        	l32r	a11, 42010060 <sym_rtc_slow_persistent_start+0x1c> (3c006ba0 <_rodata_start+0x6a80>)
+42011c06:	f9e5c1        	l32r	a12, 4201039c <sym_rtc_slow_persistent_start+0x358> (3c006af5 <_rodata_start+0x69d5>)
+42011c09:	082c      	movi.n	a8, 32
+42011c0b:	0ad882        	addmi	a8, a8, 0xa00
+42011c0e:	818a      	add.n	a8, a1, a8
+42011c10:	00c8d2        	addi	a13, a8, 0
+42011c13:	f91481        	l32r	a8, 42010064 <sym_rtc_slow_persistent_start+0x20> (42012000 <_RNvNtCs6xIAXtVNyxs_4core3fmt5write>)
+42011c16:	007a86        	j	42011e04 <main+0x1668>
+42011c19:	6198      	l32i.n	a9, a1, 24
+42011c1b:	2988      	l32i.n	a8, a9, 8
+42011c1d:	ca0c      	movi.n	a10, 12
+42011c1f:	0adaa2        	addmi	a10, a10, 0xa00
+42011c22:	a1aa      	add.n	a10, a1, a10
+42011c24:	0a89      	s32i.n	a8, a10, 0
+42011c26:	1988      	l32i.n	a8, a9, 4
+42011c28:	8a0c      	movi.n	a10, 8
+42011c2a:	0adaa2        	addmi	a10, a10, 0xa00
+42011c2d:	a1aa      	add.n	a10, a1, a10
+42011c2f:	0a89      	s32i.n	a8, a10, 0
+42011c31:	09a8      	l32i.n	a10, a9, 0
+42011c33:	480c      	movi.n	a8, 4
+42011c35:	0ad882        	addmi	a8, a8, 0xa00
+42011c38:	818a      	add.n	a8, a1, a8
+42011c3a:	08a9      	s32i.n	a10, a8, 0
+42011c3c:	b80c      	movi.n	a8, 11
+42011c3e:	d158      	l32i.n	a5, a1, 52
+42011c40:	02b8a7        	bgeu	a8, a10, 42011c46 <main+0x14aa>
+42011c43:	00c5c6        	j	42011f5e <main+0x17c2>
+42011c46:	f9dd81        	l32r	a8, 420103bc <sym_rtc_slow_persistent_start+0x378> (0 <bootloader.NAME>)
+42011c49:	fa8850        	wfr	f8, a8
+42011c4c:	880c      	movi.n	a8, 8
+42011c4e:	0ad882        	addmi	a8, a8, 0xa00
+42011c51:	818a      	add.n	a8, a1, a8
+42011c53:	000893        	lsi	f9, a8, 0
+42011c56:	4b0980        	olt.s	b0, f9, f8
+42011c59:	faa800        	mov.s	f10, f8
+42011c5c:	021076        	bt	b0, 42011c62 <main+0x14c6>
+42011c5f:	faa900        	mov.s	f10, f9
+42011c62:	f9d781        	l32r	a8, 420103c0 <sym_rtc_slow_persistent_start+0x37c> (3f800000 <_rodata_end+0x37f90ec>)
+42011c65:	fa9850        	wfr	f9, a8
+42011c68:	7b0a90        	ule.s	b0, f10, f9
+42011c6b:	fab900        	mov.s	f11, f9
+42011c6e:	020076        	bf	b0, 42011c74 <main+0x14d8>
+42011c71:	faba00        	mov.s	f11, f10
+42011c74:	f9d481        	l32r	a8, 420103c4 <sym_rtc_slow_persistent_start+0x380> (447a0000 <strlen+0x278b544>)
+42011c77:	faa850        	wfr	f10, a8
+42011c7a:	2acba0        	mul.s	f12, f11, f10
+42011c7d:	f9d281        	l32r	a8, 420103c8 <sym_rtc_slow_persistent_start+0x384> (3f000000 <_rodata_end+0x2ff90ec>)
+42011c80:	fab850        	wfr	f11, a8
+42011c83:	0adcb0        	add.s	f13, f12, f11
+42011c86:	080c      	movi.n	a8, 0
+42011c88:	5b0d80        	ult.s	b0, f13, f8
+42011c8b:	089d      	mov.n	a9, a8
+42011c8d:	021076        	bt	b0, 42011c93 <main+0x14f7>
+42011c90:	ea9d00        	utrunc.s	a9, f13, 0
+42011c93:	f9ceb1        	l32r	a11, 420103cc <sym_rtc_slow_persistent_start+0x388> (4f7fffff <strlen+0xd7eb543>)
+42011c96:	facb50        	wfr	f12, a11
+42011c99:	7b0dc0        	ule.s	b0, f13, f12
+42011c9c:	a1c8      	l32i.n	a12, a1, 40
+42011c9e:	010076        	bf	b0, 42011ca3 <main+0x1507>
+42011ca1:	09cd      	mov.n	a12, a9
+42011ca3:	f9cb91        	l32r	a9, 420103d0 <sym_rtc_slow_persistent_start+0x38c> (10624dd3 <PS_WOE+0x105e4dd3>)
+42011ca6:	a2bc90        	muluh	a11, a12, a9
+42011ca9:	41d6b0        	srli	a13, a11, 6
+42011cac:	cb0c      	movi.n	a11, 12
+42011cae:	0adbb2        	addmi	a11, a11, 0xa00
+42011cb1:	b1ba      	add.n	a11, a1, a11
+42011cb3:	000bd3        	lsi	f13, a11, 0
+42011cb6:	0b1c      	movi.n	a11, 16
+42011cb8:	0adbb2        	addmi	a11, a11, 0xa00
+42011cbb:	b1ba      	add.n	a11, a1, a11
+42011cbd:	0bd9      	s32i.n	a13, a11, 0
+42011cbf:	e8a3b2        	movi	a11, 0x3e8
+42011cc2:	82ddb0        	mull	a13, a13, a11
+42011cc5:	c0ccd0        	sub	a12, a12, a13
+42011cc8:	4d1c      	movi.n	a13, 20
+42011cca:	0addd2        	addmi	a13, a13, 0xa00
+42011ccd:	d1da      	add.n	a13, a1, a13
+42011ccf:	0dc9      	s32i.n	a12, a13, 0
+42011cd1:	4b0d80        	olt.s	b0, f13, f8
+42011cd4:	fae800        	mov.s	f14, f8
+42011cd7:	021076        	bt	b0, 42011cdd <main+0x1541>
+42011cda:	faed00        	mov.s	f14, f13
+42011cdd:	7b0e90        	ule.s	b0, f14, f9
+42011ce0:	020076        	bf	b0, 42011ce6 <main+0x154a>
+42011ce3:	fa9e00        	mov.s	f9, f14
+42011ce6:	2a99a0        	mul.s	f9, f9, f10
+42011ce9:	0a99b0        	add.s	f9, f9, f11
+42011cec:	5b0980        	ult.s	b0, f9, f8
+42011cef:	021076        	bt	b0, 42011cf5 <main+0x1559>
+42011cf2:	ea8900        	utrunc.s	a8, f9, 0
+42011cf5:	7b09c0        	ule.s	b0, f9, f12
+42011cf8:	a1c8      	l32i.n	a12, a1, 40
+42011cfa:	010076        	bf	b0, 42011cff <main+0x1563>
+42011cfd:	08cd      	mov.n	a12, a8
+42011cff:	a28c90        	muluh	a8, a12, a9
+42011d02:	418680        	srli	a8, a8, 6
+42011d05:	891c      	movi.n	a9, 24
+42011d07:	0ad992        	addmi	a9, a9, 0xa00
+42011d0a:	919a      	add.n	a9, a1, a9
+42011d0c:	0989      	s32i.n	a8, a9, 0
+42011d0e:	8288b0        	mull	a8, a8, a11
+42011d11:	c08c80        	sub	a8, a12, a8
+42011d14:	c91c      	movi.n	a9, 28
+42011d16:	0ad992        	addmi	a9, a9, 0xa00
+42011d19:	919a      	add.n	a9, a1, a9
+42011d1b:	0989      	s32i.n	a8, a9, 0
+42011d1d:	f99e81        	l32r	a8, 42010398 <sym_rtc_slow_persistent_start+0x354> (420129b0 <_RNvXs8_NtNtNtCs6xIAXtVNyxs_4core3fmt3num3impmNtB9_7Display3fmt>)
+42011d20:	495c      	movi.n	a9, 84
+42011d22:	0ad992        	addmi	a9, a9, 0xa00
+42011d25:	919a      	add.n	a9, a1, a9
+42011d27:	0989      	s32i.n	a8, a9, 0
+42011d29:	c91c      	movi.n	a9, 28
+42011d2b:	0ad992        	addmi	a9, a9, 0xa00
+42011d2e:	919a      	add.n	a9, a1, a9
+42011d30:	00c992        	addi	a9, a9, 0
+42011d33:	0b5c      	movi.n	a11, 80
+42011d35:	0adbb2        	addmi	a11, a11, 0xa00
+42011d38:	b1ba      	add.n	a11, a1, a11
+42011d3a:	0b99      	s32i.n	a9, a11, 0
+42011d3c:	c94c      	movi.n	a9, 76
+42011d3e:	0ad992        	addmi	a9, a9, 0xa00
+42011d41:	919a      	add.n	a9, a1, a9
+42011d43:	0989      	s32i.n	a8, a9, 0
+42011d45:	891c      	movi.n	a9, 24
+42011d47:	0ad992        	addmi	a9, a9, 0xa00
+42011d4a:	919a      	add.n	a9, a1, a9
+42011d4c:	00c992        	addi	a9, a9, 0
+42011d4f:	8b4c      	movi.n	a11, 72
+42011d51:	0adbb2        	addmi	a11, a11, 0xa00
+42011d54:	b1ba      	add.n	a11, a1, a11
+42011d56:	0b99      	s32i.n	a9, a11, 0
+42011d58:	494c      	movi.n	a9, 68
+42011d5a:	0ad992        	addmi	a9, a9, 0xa00
+42011d5d:	919a      	add.n	a9, a1, a9
+42011d5f:	0989      	s32i.n	a8, a9, 0
+42011d61:	491c      	movi.n	a9, 20
+42011d63:	0ad992        	addmi	a9, a9, 0xa00
+42011d66:	919a      	add.n	a9, a1, a9
+42011d68:	00c992        	addi	a9, a9, 0
+42011d6b:	0b4c      	movi.n	a11, 64
+42011d6d:	0adbb2        	addmi	a11, a11, 0xa00
+42011d70:	b1ba      	add.n	a11, a1, a11
+42011d72:	0b99      	s32i.n	a9, a11, 0
+42011d74:	c93c      	movi.n	a9, 60
+42011d76:	0ad992        	addmi	a9, a9, 0xa00
+42011d79:	919a      	add.n	a9, a1, a9
+42011d7b:	0989      	s32i.n	a8, a9, 0
+42011d7d:	091c      	movi.n	a9, 16
+42011d7f:	0ad992        	addmi	a9, a9, 0xa00
+42011d82:	919a      	add.n	a9, a1, a9
+42011d84:	00c992        	addi	a9, a9, 0
+42011d87:	8b3c      	movi.n	a11, 56
+42011d89:	0adbb2        	addmi	a11, a11, 0xa00
+42011d8c:	b1ba      	add.n	a11, a1, a11
+42011d8e:	0b99      	s32i.n	a9, a11, 0
+42011d90:	f98191        	l32r	a9, 42010394 <sym_rtc_slow_persistent_start+0x350> (4201249c <_RNvXs1i_NtCs6xIAXtVNyxs_4core3fmtReNtB6_7Display3fmtB8_>)
+42011d93:	4b3c      	movi.n	a11, 52
+42011d95:	0adbb2        	addmi	a11, a11, 0xa00
+42011d98:	b1ba      	add.n	a11, a1, a11
+42011d9a:	0b99      	s32i.n	a9, a11, 0
+42011d9c:	f98e91        	l32r	a9, 420103d4 <sym_rtc_slow_persistent_start+0x390> (3c0068e8 <_rodata_start+0x67c8>)
+42011d9f:	b09a90        	addx8	a9, a10, a9
+42011da2:	0a3c      	movi.n	a10, 48
+42011da4:	0adaa2        	addmi	a10, a10, 0xa00
+42011da7:	a1aa      	add.n	a10, a1, a10
+42011da9:	0a99      	s32i.n	a9, a10, 0
+42011dab:	f97891        	l32r	a9, 4201038c <sym_rtc_slow_persistent_start+0x348> (4201239c <_RNvXsd_NtNtNtCs6xIAXtVNyxs_4core3fmt3num3impjNtB9_7Display3fmt>)
+42011dae:	ca2c      	movi.n	a10, 44
+42011db0:	0adaa2        	addmi	a10, a10, 0xa00
+42011db3:	a1aa      	add.n	a10, a1, a10
+42011db5:	0a99      	s32i.n	a9, a10, 0
+42011db7:	490c      	movi.n	a9, 4
+42011db9:	0ad992        	addmi	a9, a9, 0xa00
+42011dbc:	919a      	add.n	a9, a1, a9
+42011dbe:	00c992        	addi	a9, a9, 0
+42011dc1:	8a2c      	movi.n	a10, 40
+42011dc3:	0adaa2        	addmi	a10, a10, 0xa00
+42011dc6:	a1aa      	add.n	a10, a1, a10
+42011dc8:	0a99      	s32i.n	a9, a10, 0
+42011dca:	492c      	movi.n	a9, 36
+42011dcc:	0ad992        	addmi	a9, a9, 0xa00
+42011dcf:	919a      	add.n	a9, a1, a9
+42011dd1:	0989      	s32i.n	a8, a9, 0
+42011dd3:	f0a082        	movi	a8, 240
+42011dd6:	09d882        	addmi	a8, a8, 0x900
+42011dd9:	818a      	add.n	a8, a1, a8
+42011ddb:	00c882        	addi	a8, a8, 0
+42011dde:	092c      	movi.n	a9, 32
+42011de0:	0ad992        	addmi	a9, a9, 0xa00
+42011de3:	919a      	add.n	a9, a1, a9
+42011de5:	0989      	s32i.n	a8, a9, 0
+42011de7:	b85c      	movi.n	a8, 91
+42011de9:	0ad882        	addmi	a8, a8, 0xa00
+42011dec:	818a      	add.n	a8, a1, a8
+42011dee:	00c8a2        	addi	a10, a8, 0
+42011df1:	f89bb1        	l32r	a11, 42010060 <sym_rtc_slow_persistent_start+0x1c> (3c006ba0 <_rodata_start+0x6a80>)
+42011df4:	f979c1        	l32r	a12, 420103d8 <sym_rtc_slow_persistent_start+0x394> (3c006948 <_rodata_start+0x6828>)
+42011df7:	082c      	movi.n	a8, 32
+42011df9:	0ad882        	addmi	a8, a8, 0xa00
+42011dfc:	818a      	add.n	a8, a1, a8
+42011dfe:	00c8d2        	addi	a13, a8, 0
+42011e01:	f89881        	l32r	a8, 42010064 <sym_rtc_slow_persistent_start+0x20> (42012000 <_RNvNtCs6xIAXtVNyxs_4core3fmt5write>)
+42011e04:	0008e0        	callx8	a8
+42011e07:	003a86        	j	42011ef5 <main+0x1759>
+42011e0a:	f96a81        	l32r	a8, 420103b4 <sym_rtc_slow_persistent_start+0x370> (6430 <VECTORS_SIZE+0x6030>)
+42011e0d:	490c      	movi.n	a9, 4
+42011e0f:	0ad992        	addmi	a9, a9, 0xa00
+42011e12:	919a      	add.n	a9, a1, a9
+42011e14:	0989      	s32i.n	a8, a9, 0
+42011e16:	c80c      	movi.n	a8, 12
+42011e18:	f4a092        	movi	a9, 244
+42011e1b:	09d992        	addmi	a9, a9, 0x900
+42011e1e:	919a      	add.n	a9, a1, a9
+42011e20:	0989      	s32i.n	a8, a9, 0
+42011e22:	f95a81        	l32r	a8, 4201038c <sym_rtc_slow_persistent_start+0x348> (4201239c <_RNvXsd_NtNtNtCs6xIAXtVNyxs_4core3fmt3num3impjNtB9_7Display3fmt>)
+42011e25:	c93c      	movi.n	a9, 60
+42011e27:	0ad992        	addmi	a9, a9, 0xa00
+42011e2a:	919a      	add.n	a9, a1, a9
+42011e2c:	0989      	s32i.n	a8, a9, 0
+42011e2e:	f4a092        	movi	a9, 244
+42011e31:	09d992        	addmi	a9, a9, 0x900
+42011e34:	919a      	add.n	a9, a1, a9
+42011e36:	00c992        	addi	a9, a9, 0
+42011e39:	8a3c      	movi.n	a10, 56
+42011e3b:	0adaa2        	addmi	a10, a10, 0xa00
+42011e3e:	a1aa      	add.n	a10, a1, a10
+42011e40:	0a99      	s32i.n	a9, a10, 0
+42011e42:	493c      	movi.n	a9, 52
+42011e44:	0ad992        	addmi	a9, a9, 0xa00
+42011e47:	919a      	add.n	a9, a1, a9
+42011e49:	0989      	s32i.n	a8, a9, 0
+42011e4b:	f95191        	l32r	a9, 42010390 <sym_rtc_slow_persistent_start+0x34c> (3fc8996c <_data_start+0xf8>)
+42011e4e:	0a3c      	movi.n	a10, 48
+42011e50:	0adaa2        	addmi	a10, a10, 0xa00
+42011e53:	a1aa      	add.n	a10, a1, a10
+42011e55:	0a99      	s32i.n	a9, a10, 0
+42011e57:	c92c      	movi.n	a9, 44
+42011e59:	0ad992        	addmi	a9, a9, 0xa00
+42011e5c:	919a      	add.n	a9, a1, a9
+42011e5e:	0989      	s32i.n	a8, a9, 0
+42011e60:	480c      	movi.n	a8, 4
+42011e62:	0ad882        	addmi	a8, a8, 0xa00
+42011e65:	818a      	add.n	a8, a1, a8
+42011e67:	00c882        	addi	a8, a8, 0
+42011e6a:	892c      	movi.n	a9, 40
+42011e6c:	0ad992        	addmi	a9, a9, 0xa00
+42011e6f:	919a      	add.n	a9, a1, a9
+42011e71:	0989      	s32i.n	a8, a9, 0
+42011e73:	f94981        	l32r	a8, 42010398 <sym_rtc_slow_persistent_start+0x354> (420129b0 <_RNvXs8_NtNtNtCs6xIAXtVNyxs_4core3fmt3num3impmNtB9_7Display3fmt>)
+42011e76:	492c      	movi.n	a9, 36
+42011e78:	0ad992        	addmi	a9, a9, 0xa00
+42011e7b:	919a      	add.n	a9, a1, a9
+42011e7d:	0989      	s32i.n	a8, a9, 0
+42011e7f:	f0a082        	movi	a8, 240
+42011e82:	09d882        	addmi	a8, a8, 0x900
+42011e85:	818a      	add.n	a8, a1, a8
+42011e87:	00c882        	addi	a8, a8, 0
+42011e8a:	092c      	movi.n	a9, 32
+42011e8c:	0ad992        	addmi	a9, a9, 0xa00
+42011e8f:	919a      	add.n	a9, a1, a9
+42011e91:	0989      	s32i.n	a8, a9, 0
+42011e93:	b85c      	movi.n	a8, 91
+42011e95:	0ad882        	addmi	a8, a8, 0xa00
+42011e98:	818a      	add.n	a8, a1, a8
+42011e9a:	00c8a2        	addi	a10, a8, 0
+42011e9d:	f870b1        	l32r	a11, 42010060 <sym_rtc_slow_persistent_start+0x1c> (3c006ba0 <_rodata_start+0x6a80>)
+42011ea0:	f951c1        	l32r	a12, 420103e4 <sym_rtc_slow_persistent_start+0x3a0> (3c006a49 <_rodata_start+0x6929>)
+42011ea3:	082c      	movi.n	a8, 32
+42011ea5:	0ad882        	addmi	a8, a8, 0xa00
+42011ea8:	818a      	add.n	a8, a1, a8
+42011eaa:	00c8d2        	addi	a13, a8, 0
+42011ead:	f86d81        	l32r	a8, 42010064 <sym_rtc_slow_persistent_start+0x20> (42012000 <_RNvNtCs6xIAXtVNyxs_4core3fmt5write>)
+42011eb0:	000f06        	j	42011ef0 <main+0x1754>
+42011eb3:	f93981        	l32r	a8, 42010398 <sym_rtc_slow_persistent_start+0x354> (420129b0 <_RNvXs8_NtNtNtCs6xIAXtVNyxs_4core3fmt3num3impmNtB9_7Display3fmt>)
+42011eb6:	492c      	movi.n	a9, 36
+42011eb8:	0ad992        	addmi	a9, a9, 0xa00
+42011ebb:	919a      	add.n	a9, a1, a9
+42011ebd:	0989      	s32i.n	a8, a9, 0
+42011ebf:	f0a082        	movi	a8, 240
+42011ec2:	09d882        	addmi	a8, a8, 0x900
+42011ec5:	818a      	add.n	a8, a1, a8
+42011ec7:	00c882        	addi	a8, a8, 0
+42011eca:	092c      	movi.n	a9, 32
+42011ecc:	0ad992        	addmi	a9, a9, 0xa00
+42011ecf:	919a      	add.n	a9, a1, a9
+42011ed1:	0989      	s32i.n	a8, a9, 0
+42011ed3:	b85c      	movi.n	a8, 91
+42011ed5:	0ad882        	addmi	a8, a8, 0xa00
+42011ed8:	818a      	add.n	a8, a1, a8
+42011eda:	00c8a2        	addi	a10, a8, 0
+42011edd:	f860b1        	l32r	a11, 42010060 <sym_rtc_slow_persistent_start+0x1c> (3c006ba0 <_rodata_start+0x6a80>)
+42011ee0:	f940c1        	l32r	a12, 420103e0 <sym_rtc_slow_persistent_start+0x39c> (3c006a1c <_rodata_start+0x68fc>)
+42011ee3:	082c      	movi.n	a8, 32
+42011ee5:	0ad882        	addmi	a8, a8, 0xa00
+42011ee8:	818a      	add.n	a8, a1, a8
+42011eea:	00c8d2        	addi	a13, a8, 0
+42011eed:	f85d81        	l32r	a8, 42010064 <sym_rtc_slow_persistent_start+0x20> (42012000 <_RNvNtCs6xIAXtVNyxs_4core3fmt5write>)
+42011ef0:	0008e0        	callx8	a8
+42011ef3:	d158      	l32i.n	a5, a1, 52
+42011ef5:	f85681        	l32r	a8, 42010050 <sym_rtc_slow_persistent_start+0xc> (60038004 <_rtc_slow_bss_end+0x10038004>)
+42011ef8:	0020c0        	memw
+42011efb:	0898      	l32i.n	a9, a8, 0
+42011efd:	1a0c      	movi.n	a10, 1
+42011eff:	2099a0        	or	a9, a9, a10
+42011f02:	0020c0        	memw
+42011f05:	0899      	s32i.n	a9, a8, 0
+42011f07:	81d8      	l32i.n	a13, a1, 32
+42011f09:	f85181        	l32r	a8, 42010050 <sym_rtc_slow_persistent_start+0xc> (60038004 <_rtc_slow_bss_end+0x10038004>)
+42011f0c:	0020c0        	memw
+42011f0f:	0888      	l32i.n	a8, a8, 0
+42011f11:	108870        	and	a8, a8, a7
+42011f14:	ff1816        	beqz	a8, 42011f09 <main+0x176d>
+42011f17:	fe94c6        	j	4201196e <main+0x11d2>
+42011f1a:	0a0c      	movi.n	a10, 0
+42011f1c:	c0a082        	movi	a8, 192
+42011f1f:	f92091        	l32r	a9, 420103a0 <sym_rtc_slow_persistent_start+0x35c> (420126fc <_RNvNtNtCs6xIAXtVNyxs_4core5slice5index16slice_index_fail>)
+42011f22:	0cbd      	mov.n	a11, a12
+42011f24:	08cd      	mov.n	a12, a8
+42011f26:	0009e0        	callx8	a9
+42011f29:	f8fe81        	l32r	a8, 42010324 <sym_rtc_slow_persistent_start+0x2e0> (42013464 <_RINvNtCs31xVyTotjAn_7esp_hal3fmt28___unwrap_failed_with_messageNtB2_9NoneErrorReEB4_>)
+42011f2c:	0008e0        	callx8	a8
+42011f2f:	f8fd81        	l32r	a8, 42010324 <sym_rtc_slow_persistent_start+0x2e0> (42013464 <_RINvNtCs31xVyTotjAn_7esp_hal3fmt28___unwrap_failed_with_messageNtB2_9NoneErrorReEB4_>)
+42011f32:	0008e0        	callx8	a8
+42011f35:	f8fb81        	l32r	a8, 42010324 <sym_rtc_slow_persistent_start+0x2e0> (42013464 <_RINvNtCs31xVyTotjAn_7esp_hal3fmt28___unwrap_failed_with_messageNtB2_9NoneErrorReEB4_>)
+42011f38:	0008e0        	callx8	a8
+42011f3b:	f8fa81        	l32r	a8, 42010324 <sym_rtc_slow_persistent_start+0x2e0> (42013464 <_RINvNtCs31xVyTotjAn_7esp_hal3fmt28___unwrap_failed_with_messageNtB2_9NoneErrorReEB4_>)
+42011f3e:	0008e0        	callx8	a8
+42011f41:	6b1c      	movi.n	a11, 22
+42011f43:	f89b81        	l32r	a8, 420101b0 <sym_rtc_slow_persistent_start+0x16c> (420126f0 <_RNvNtCs6xIAXtVNyxs_4core9panicking18panic_bounds_check>)
+42011f46:	0008e0        	callx8	a8
+42011f49:	f8f681        	l32r	a8, 42010324 <sym_rtc_slow_persistent_start+0x2e0> (42013464 <_RINvNtCs31xVyTotjAn_7esp_hal3fmt28___unwrap_failed_with_messageNtB2_9NoneErrorReEB4_>)
+42011f4c:	0008e0        	callx8	a8
+42011f4f:	f8f581        	l32r	a8, 42010324 <sym_rtc_slow_persistent_start+0x2e0> (42013464 <_RINvNtCs31xVyTotjAn_7esp_hal3fmt28___unwrap_failed_with_messageNtB2_9NoneErrorReEB4_>)
+42011f52:	0008e0        	callx8	a8
+42011f55:	c0a0b2        	movi	a11, 192
+42011f58:	f89681        	l32r	a8, 420101b0 <sym_rtc_slow_persistent_start+0x16c> (420126f0 <_RNvNtCs6xIAXtVNyxs_4core9panicking18panic_bounds_check>)
+42011f5b:	0008e0        	callx8	a8
+42011f5e:	cb0c      	movi.n	a11, 12
+42011f60:	f89481        	l32r	a8, 420101b0 <sym_rtc_slow_persistent_start+0x16c> (420126f0 <_RNvNtCs6xIAXtVNyxs_4core9panicking18panic_bounds_check>)
+42011f63:	0008e0        	callx8	a8

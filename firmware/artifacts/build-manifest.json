@@ -1,0 +1,217 @@
+{
+  "release": "0.2.0",
+  "built_at_utc": "2026-12-13T05:50:16.750034+00:00",
+  "target": "xtensa-esp32s3-none-elf",
+  "chip": "esp32s3",
+  "board": "Reference configuration; physical board unspecified and not tested",
+  "transport": "native USB Serial/JTAG (GPIO20 D+, GPIO19 D-)",
+  "flash": {
+    "mode": "dio",
+    "frequency_mhz": 40,
+    "configured_size_bytes": 4194304,
+    "merged_write_offset": "0x0",
+    "partition_table_offset": "0x8000",
+    "app_partition_offset": "0x10000",
+    "app_partition_bytes": 1048576,
+    "xtal_frequency_mhz": 40
+  },
+  "toolchain": {
+    "rust": "rustc 1.100.0-nightly (860c29730 2026-11-16) (1.100.0.0)\nbinary: rustc\ncommit-hash: 860c29730837cf4d09ed05567438603730388d2a\ncommit-date: 2026-11-16\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.0-nightly\nLLVM version: 23.1.2",
+    "gcc": "xtensa-esp-elf-gcc (crosstool-NG esp-16.1.0_20260609) 16.1.0",
+    "espflash": "espflash 4.7.0",
+    "espup_installer_version": "0.19.0",
+    "esp_generate_template_version": "2.0.0",
+    "esp_hal": "1.2.3",
+    "esp_bootloader_esp_idf": "0.6.0"
+  },
+  "model": {
+    "bytes": 25648,
+    "sha256": "124ed354c726e344ba2fb0c3846b08d4234abfd3660ce761d0af43bf65b2b9f6",
+    "format": "EDGRTR02",
+    "classes": 12,
+    "max_input_bytes": 192,
+    "workspace_bytes": 2288,
+    "identical_trained_bytes_embedded_in_elf": true,
+    "identical_trained_bytes_embedded_in_merged_bin": true
+  },
+  "artifacts": {
+    "esp32s3-router-app.bin": {
+      "bytes": 84736,
+      "sha256": "6938c002eadb13a2e3855ba34d48a81714c728107f9893b189d62907bd7d741a"
+    },
+    "esp32s3-router-merged.bin": {
+      "bytes": 150272,
+      "sha256": "cf689394e20f274981e1acacc0d36ea55ca9ab647334f742a761d1e5b6dfb261"
+    },
+    "esp32s3-router.elf": {
+      "bytes": 2204288,
+      "sha256": "d1a5790d787b1cd975e343f0a1ac83300be4f9db7283ef05dfc139b1431389b3"
+    },
+    "esp32s3-router.map": {
+      "bytes": 977804,
+      "sha256": "b4f83f98251954533d8388d365c26f2449e5bb9bab712b5647ff1e4092cb65ec"
+    }
+  },
+  "elf_sections": {
+    ".rwtext": {
+      "bytes": 5236,
+      "address": 1077380096
+    },
+    ".rwtext.wifi": {
+      "bytes": 0,
+      "address": 1077385332
+    },
+    ".rwdata_dummy": {
+      "bytes": 6260,
+      "address": 1070104576
+    },
+    ".data": {
+      "bytes": 1376,
+      "address": 1070110836
+    },
+    ".data.wifi": {
+      "bytes": 0,
+      "address": 1070112212
+    },
+    ".bss": {
+      "bytes": 92,
+      "address": 1070112212
+    },
+    ".noinit": {
+      "bytes": 0,
+      "address": 1070112304
+    },
+    ".flash.appdesc": {
+      "bytes": 256,
+      "address": 1006632992
+    },
+    ".rodata_merge": {
+      "bytes": 0,
+      "address": 1006633248
+    },
+    ".rodata": {
+      "bytes": 28148,
+      "address": 1006633248
+    },
+    ".rodata.wifi": {
+      "bytes": 0,
+      "address": 1006661396
+    },
+    ".vectors": {
+      "bytes": 1024,
+      "address": 1077379072
+    },
+    ".rotext_dummy": {
+      "bytes": 65536,
+      "address": 1107296288
+    },
+    ".text": {
+      "bytes": 19129,
+      "address": 1107361824
+    },
+    ".rtc_fast.text": {
+      "bytes": 0,
+      "address": 1611653120
+    },
+    ".rtc_fast.data": {
+      "bytes": 0,
+      "address": 1611653120
+    },
+    ".rtc_fast.bss": {
+      "bytes": 0,
+      "address": 1611653120
+    },
+    ".rtc_fast.persistent": {
+      "bytes": 0,
+      "address": 1611653120
+    },
+    ".rtc_slow.text": {
+      "bytes": 0,
+      "address": 1342177280
+    },
+    ".rtc_slow.data": {
+      "bytes": 0,
+      "address": 1342177280
+    },
+    ".rtc_slow.bss": {
+      "bytes": 0,
+      "address": 1342177280
+    },
+    ".rtc_slow.persistent": {
+      "bytes": 0,
+      "address": 1342177280
+    },
+    ".stack": {
+      "bytes": 334032,
+      "address": 1070112304
+    },
+    ".espressif.metadata": {
+      "bytes": 15,
+      "address": 0
+    },
+    ".debug_loc": {
+      "bytes": 469803,
+      "address": 0
+    },
+    ".debug_abbrev": {
+      "bytes": 4525,
+      "address": 0
+    },
+    ".debug_info": {
+      "bytes": 679752,
+      "address": 0
+    },
+    ".debug_aranges": {
+      "bytes": 9016,
+      "address": 0
+    },
+    ".debug_ranges": {
+      "bytes": 98216,
+      "address": 0
+    },
+    ".debug_str": {
+      "bytes": 520994,
+      "address": 0
+    },
+    ".comment": {
+      "bytes": 65,
+      "address": 0
+    },
+    ".debug_frame": {
+      "bytes": 20700,
+      "address": 0
+    },
+    ".debug_line": {
+      "bytes": 175471,
+      "address": 0
+    }
+  },
+  "ram_accounting": {
+    "iram_vectors_and_code_bytes": 6260,
+    "dram_data_bss_noinit_bytes": 1468,
+    "static_ram_code_and_data_bytes": 7728,
+    "compiled_main_frame_bytes": 2688,
+    "linker_reserved_stack_region_bytes": 334032,
+    "dummy_sections_counted_twice": false,
+    "runtime_stack_high_water_bytes": null,
+    "note": "The main frame includes the model workspace and input state. Nested calls and interrupts add stack use. The .stack section reserves available space; it is not measured usage."
+  },
+  "independent_image_validation": {
+    "esptool": "esptool v5.7.0\n5.7.0",
+    "application_checksum": "valid",
+    "application_validation_sha256": "valid",
+    "bootloader_checksum": "valid",
+    "bootloader_validation_sha256": "valid"
+  },
+  "ram_accounting_note": "Section sizes do not measure live stack high-water mark. Workspace and line-reader live on stack; no heap allocator is linked. Include stack and interrupts in hardware budgeting.",
+  "validation": {
+    "cross_compiled_and_linked": true,
+    "image_generated": true,
+    "physical_flash_attempted": false,
+    "physical_execution_tested": false,
+    "hardware_latency_measured": false,
+    "hardware_stack_measured": false,
+    "merged_app_matches_at_0x10000": true,
+    "partition_table_verified_at_0x8000": true
+  }
+}

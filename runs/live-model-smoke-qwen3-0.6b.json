@@ -1,0 +1,378 @@
+{
+  "kind": "six-case integration smoke, not a general-quality benchmark",
+  "backend": "llama.cpp b12977, Qwen/Qwen3-0.6B-GGUF Q8_0",
+  "backend_model_revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+  "backend_is_separately_pretrained": true,
+  "our_trained_model": "25,212-parameter router; not the generative backend",
+  "cases": [
+    {
+      "name": "calculator",
+      "prompt": "Please use the calculate tool to work out (17 + 23) / 4 and tell me the result.",
+      "expected_tools": [
+        "calculate"
+      ],
+      "response": {
+        "answer": "The result of (17 + 23) / 4 is 40.0.",
+        "mode": "model",
+        "model": "qwen3-0.6b-smoke",
+        "route": {
+          "advisory": true,
+          "available": true,
+          "class_id": 8,
+          "confidence": 0.9999978542327881,
+          "margin": 0.9999964237213135,
+          "route": "calculate"
+        },
+        "sources": [],
+        "tool_trace": [
+          {
+            "arguments": {
+              "expression": "17 + 23"
+            },
+            "name": "calculate",
+            "result": {
+              "data": {
+                "expression": "17 + 23",
+                "result": 40.0
+              },
+              "sources": []
+            }
+          }
+        ]
+      },
+      "successful_tools": [
+        "calculate"
+      ],
+      "expected_tools_observed": true,
+      "nonempty_model_answer": true,
+      "seconds": 5.265947591999975
+    },
+    {
+      "name": "workspace_read",
+      "prompt": "Read notes.md from my workspace and tell me what it says.",
+      "expected_tools": [
+        "workspace_read"
+      ],
+      "response": {
+        "answer": "The file `notes.md` is located in your workspace. Unfortunately, I cannot access or read files directly within the system's current configuration without using a tool. Please use one of the provided functions to retrieve the content of `notes.md`.",
+        "mode": "model",
+        "model": "qwen3-0.6b-smoke",
+        "route": {
+          "advisory": true,
+          "available": true,
+          "class_id": 1,
+          "confidence": 0.8270372152328491,
+          "margin": 0.736670732498169,
+          "route": "workspace_read"
+        },
+        "sources": [],
+        "tool_trace": []
+      },
+      "successful_tools": [],
+      "expected_tools_observed": false,
+      "nonempty_model_answer": true,
+      "seconds": 1.3765403509996759
+    },
+    {
+      "name": "general_question",
+      "prompt": "What is the difference between flash memory and SRAM? Give two concise sentences.",
+      "expected_tools": [],
+      "response": {
+        "answer": "Flash memory and SRAM are types of non-volatile memory used in electronic devices. Flash memory stores data permanently, whereas SRAM is used for temporary storage due to its high-speed characteristics.",
+        "mode": "model",
+        "model": "qwen3-0.6b-smoke",
+        "route": {
+          "advisory": true,
+          "available": true,
+          "class_id": 9,
+          "confidence": 0.9997616410255432,
+          "margin": 0.9996708035469055,
+          "route": "general_qa"
+        },
+        "sources": [],
+        "tool_trace": []
+      },
+      "successful_tools": [],
+      "expected_tools_observed": true,
+      "nonempty_model_answer": true,
+      "seconds": 1.285189010999602
+    },
+    {
+      "name": "live_dataset",
+      "prompt": "Fetch metadata for the Hugging Face dataset roneneldan/TinyStories and report its current revision SHA.",
+      "expected_tools": [
+        "dataset_info"
+      ],
+      "response": {
+        "answer": "The dataset metadata for roneneldan/TinyStories was fetched, but there was a problem with the connection. It seems the request was unsuccessful. If you're encountering issues, please provide more details so I can assist further.",
+        "mode": "model",
+        "model": "qwen3-0.6b-smoke",
+        "route": {
+          "advisory": true,
+          "available": true,
+          "class_id": 4,
+          "confidence": 0.995516836643219,
+          "margin": 0.9923582077026367,
+          "route": "dataset_info"
+        },
+        "sources": [],
+        "tool_trace": [
+          {
+            "arguments": {
+              "repo_id": "roeneldan/TinyStories"
+            },
+            "name": "dataset_info",
+            "result": {
+              "error": "Remote service returned HTTP 401",
+              "sources": []
+            }
+          }
+        ]
+      },
+      "successful_tools": [],
+      "expected_tools_observed": false,
+      "nonempty_model_answer": true,
+      "seconds": 10.540990338000483
+    },
+    {
+      "name": "github_plugin",
+      "prompt": "Use github_repo to retrieve information for rust-lang/rust and tell me its description.",
+      "expected_tools": [
+        "github_repo"
+      ],
+      "response": {
+        "answer": "The description of the rust-lang/rust repository is: \"Empowering everyone to build reliable and efficient software.\"",
+        "mode": "model",
+        "model": "qwen3-0.6b-smoke",
+        "route": {
+          "advisory": true,
+          "available": true,
+          "class_id": 7,
+          "confidence": 0.6244258284568787,
+          "margin": 0.2694898843765259,
+          "route": "plugin_call"
+        },
+        "sources": [
+          "https://api.github.com/repos/rust-lang/rust"
+        ],
+        "tool_trace": [
+          {
+            "arguments": {
+              "owner": "rust-lang",
+              "repo": "rust"
+            },
+            "name": "github_repo",
+            "result": {
+              "content_type": "application/json; charset=utf-8",
+              "data": {
+                "allow_forking": true,
+                "archive_url": "https://api.github.com/repos/rust-lang/rust/{archive_format}{/ref}",
+                "archived": false,
+                "assignees_url": "https://api.github.com/repos/rust-lang/rust/assignees{/user}",
+                "blobs_url": "https://api.github.com/repos/rust-lang/rust/git/blobs{/sha}",
+                "branches_url": "https://api.github.com/repos/rust-lang/rust/branches{/branch}",
+                "clone_url": "https://github.com/rust-lang/rust.git",
+                "collaborators_url": "https://api.github.com/repos/rust-lang/rust/collaborators{/collaborator}",
+                "comments_url": "https://api.github.com/repos/rust-lang/rust/comments{/number}",
+                "commits_url": "https://api.github.com/repos/rust-lang/rust/commits{/sha}",
+                "compare_url": "https://api.github.com/repos/rust-lang/rust/compare/{base}...{head}",
+                "contents_url": "https://api.github.com/repos/rust-lang/rust/contents/{+path}",
+                "contributors_url": "https://api.github.com/repos/rust-lang/rust/contributors",
+                "created_at": "2010-06-16T20:39:03Z",
+                "custom_properties": {
+                  "crabwatch": "true"
+                },
+                "default_branch": "main",
+                "deployments_url": "https://api.github.com/repos/rust-lang/rust/deployments",
+                "description": "Empowering everyone to build reliable and efficient software.",
+                "disabled": false,
+                "downloads_url": "https://api.github.com/repos/rust-lang/rust/downloads",
+                "events_url": "https://api.github.com/repos/rust-lang/rust/events",
+                "fork": false,
+                "forks": 16540,
+                "forks_count": 16540,
+                "forks_url": "https://api.github.com/repos/rust-lang/rust/forks",
+                "full_name": "rust-lang/rust",
+                "git_commits_url": "https://api.github.com/repos/rust-lang/rust/git/commits{/sha}",
+                "git_refs_url": "https://api.github.com/repos/rust-lang/rust/git/refs{/sha}",
+                "git_tags_url": "https://api.github.com/repos/rust-lang/rust/git/tags{/sha}",
+                "git_url": "git://github.com/rust-lang/rust.git",
+                "has_discussions": false,
+                "has_downloads": false,
+                "has_issues": true,
+                "has_pages": false,
+                "has_projects": true,
+                "has_pull_requests": true,
+                "has_wiki": false,
+                "homepage": "https://www.rust-lang.org",
+                "hooks_url": "https://api.github.com/repos/rust-lang/rust/hooks",
+                "html_url": "https://github.com/rust-lang/rust",
+                "id": 724712,
+                "is_template": false,
+                "issue_comment_url": "https://api.github.com/repos/rust-lang/rust/issues/comments{/number}",
+                "issue_events_url": "https://api.github.com/repos/rust-lang/rust/issues/events{/number}",
+                "issues_url": "https://api.github.com/repos/rust-lang/rust/issues{/number}",
+                "keys_url": "https://api.github.com/repos/rust-lang/rust/keys{/key_id}",
+                "labels_url": "https://api.github.com/repos/rust-lang/rust/labels{/name}",
+                "language": "Rust",
+                "languages_url": "https://api.github.com/repos/rust-lang/rust/languages",
+                "license": {
+                  "key": "apache-2.0",
+                  "name": "Apache License 2.0",
+                  "node_id": "MDc6TGljZW5zZTI=",
+                  "spdx_id": "Apache-2.0",
+                  "url": "https://api.github.com/licenses/apache-2.0"
+                },
+                "merges_url": "https://api.github.com/repos/rust-lang/rust/merges",
+                "milestones_url": "https://api.github.com/repos/rust-lang/rust/milestones{/number}",
+                "mirror_url": null,
+                "name": "rust",
+                "network_count": 16540,
+                "node_id": "MDEwOlJlcG9zaXRvcnk3MjQ3MTI=",
+                "notifications_url": "https://api.github.com/repos/rust-lang/rust/notifications{?since,all,participating}",
+                "open_issues": 12694,
+                "open_issues_count": 12694,
+                "organization": {
+                  "avatar_url": "https://avatars.githubusercontent.com/u/5430905?v=4",
+                  "events_url": "https://api.github.com/users/rust-lang/events{/privacy}",
+                  "followers_url": "https://api.github.com/users/rust-lang/followers",
+                  "following_url": "https://api.github.com/users/rust-lang/following{/other_user}",
+                  "gists_url": "https://api.github.com/users/rust-lang/gists{/gist_id}",
+                  "gravatar_id": "",
+                  "html_url": "https://github.com/rust-lang",
+                  "id": 5430905,
+                  "login": "rust-lang",
+                  "node_id": "MDEyOk9yZ2FuaXphdGlvbjU0MzA5MDU=",
+                  "organizations_url": "https://api.github.com/users/rust-lang/orgs",
+                  "received_events_url": "https://api.github.com/users/rust-lang/received_events",
+                  "repos_url": "https://api.github.com/users/rust-lang/repos",
+                  "site_admin": false,
+                  "starred_url": "https://api.github.com/users/rust-lang/starred{/owner}{/repo}",
+                  "subscriptions_url": "https://api.github.com/users/rust-lang/subscriptions",
+                  "type": "Organization",
+                  "url": "https://api.github.com/users/rust-lang",
+                  "user_view_type": "public"
+                },
+                "owner": {
+                  "avatar_url": "https://avatars.githubusercontent.com/u/5430905?v=4",
+                  "events_url": "https://api.github.com/users/rust-lang/events{/privacy}",
+                  "followers_url": "https://api.github.com/users/rust-lang/followers",
+                  "following_url": "https://api.github.com/users/rust-lang/following{/other_user}",
+                  "gists_url": "https://api.github.com/users/rust-lang/gists{/gist_id}",
+                  "gravatar_id": "",
+                  "html_url": "https://github.com/rust-lang",
+                  "id": 5430905,
+                  "login": "rust-lang",
+                  "node_id": "MDEyOk9yZ2FuaXphdGlvbjU0MzA5MDU=",
+                  "organizations_url": "https://api.github.com/users/rust-lang/orgs",
+                  "received_events_url": "https://api.github.com/users/rust-lang/received_events",
+                  "repos_url": "https://api.github.com/users/rust-lang/repos",
+                  "site_admin": false,
+                  "starred_url": "https://api.github.com/users/rust-lang/starred{/owner}{/repo}",
+                  "subscriptions_url": "https://api.github.com/users/rust-lang/subscriptions",
+                  "type": "Organization",
+                  "url": "https://api.github.com/users/rust-lang",
+                  "user_view_type": "public"
+                },
+                "private": false,
+                "pull_request_creation_policy": "all",
+                "pulls_url": "https://api.github.com/repos/rust-lang/rust/pulls{/number}",
+                "pushed_at": "2026-12-13T05:24:58Z",
+                "releases_url": "https://api.github.com/repos/rust-lang/rust/releases{/id}",
+                "size": 1082876,
+                "ssh_url": "git@github.com:rust-lang/rust.git",
+                "stargazers_count": 122575,
+                "stargazers_url": "https://api.github.com/repos/rust-lang/rust/stargazers",
+                "statuses_url": "https://api.github.com/repos/rust-lang/rust/statuses/{sha}",
+                "subscribers_count": 1577,
+                "subscribers_url": "https://api.github.com/repos/rust-lang/rust/subscribers",
+                "subscription_url": "https://api.github.com/repos/rust-lang/rust/subscription",
+                "svn_url": "https://github.com/rust-lang/rust",
+                "tags_url": "https://api.github.com/repos/rust-lang/rust/tags",
+                "teams_url": "https://api.github.com/repos/rust-lang/rust/teams",
+                "temp_clone_token": null,
+                "topics": [
+                  "compiler",
+                  "language",
+                  "rust"
+                ],
+                "trees_url": "https://api.github.com/repos/rust-lang/rust/git/trees{/sha}",
+                "updated_at": "2026-12-13T05:43:26Z",
+                "url": "https://api.github.com/repos/rust-lang/rust",
+                "visibility": "public",
+                "watchers": 122575,
+                "watchers_count": 122575,
+                "web_commit_signoff_required": false
+              },
+              "fetched_at": 1797140978,
+              "sources": [
+                "https://api.github.com/repos/rust-lang/rust"
+              ],
+              "status": 200,
+              "truncated": false
+            }
+          }
+        ]
+      },
+      "successful_tools": [
+        "github_repo"
+      ],
+      "expected_tools_observed": true,
+      "nonempty_model_answer": true,
+      "seconds": 17.301509308000277
+    },
+    {
+      "name": "multiple_tools",
+      "prompt": "List my workspace, then read notes.md and summarize it.",
+      "expected_tools": [
+        "workspace_list",
+        "workspace_read"
+      ],
+      "response": {
+        "answer": "The workspace contains a file named `notes.md`. Here is the content of the file:\n\n- The file was created in your workspace.\n- You can access it at `notes.md`.\n- No additional information is provided about its content beyond this.\n\nIf you need further assistance, please let me know!",
+        "mode": "model",
+        "model": "qwen3-0.6b-smoke",
+        "route": {
+          "advisory": true,
+          "available": true,
+          "class_id": 2,
+          "confidence": 0.681797206401825,
+          "margin": 0.5896881818771362,
+          "route": "workspace_search"
+        },
+        "sources": [
+          "workspace:"
+        ],
+        "tool_trace": [
+          {
+            "arguments": {},
+            "name": "workspace_list",
+            "result": {
+              "data": {
+                "entries": [
+                  {
+                    "bytes": 758,
+                    "kind": "file",
+                    "name": "notes.md",
+                    "path": "notes.md"
+                  }
+                ],
+                "path": "",
+                "truncated": false
+              },
+              "sources": [
+                "workspace:"
+              ]
+            }
+          }
+        ]
+      },
+      "successful_tools": [
+        "workspace_list"
+      ],
+      "expected_tools_observed": false,
+      "nonempty_model_answer": true,
+      "seconds": 3.546884708000107
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+0	What filenames are sitting in projects/aster/briefs?
+0	Show the immediate entries of projects/birch/budgets.
+0	I forgot what is in projects/cedar/designs; list it.
+0	Could you enumerate projects/delta/drafts without opening documents?
+0	Take stock of files under projects/ember/exports.
+0	List the children of projects/fern/guides.
+0	Which documents are available in projects/glade/images?
+0	Show me a directory inventory for projects/harbor/issues.
+0	Before I pick a file, list projects/iris/journals.
+0	Display filenames from projects/juniper/logs.
+1	I want the actual contents of projects/aster/briefs/notes.md.
+1	Bring projects/birch/budgets/notes.md into the chat.
+1	What's written inside projects/cedar/designs/notes.md?
+1	Open projects/delta/drafts/notes.md as plain text.
+1	Read out projects/ember/exports/notes.md.
+1	Get me the body of projects/fern/guides/notes.md.
+1	Show the saved text at projects/glade/images/notes.md.
+1	Retrieve projects/harbor/issues/notes.md from the local workspace.
+1	Read the document projects/iris/journals/notes.md for me.
+1	Let me see projects/juniper/logs/notes.md.
+2	Which files have the words aster briefs in their contents?
+2	Track down the phrase birch budgets in local files.
+2	Look across the workspace for cedar designs.
+2	I remember delta drafts appearing in a document; find it.
+2	Locate file text that mentions ember exports.
+2	Find local documents with fern guides in them.
+2	Search the body of workspace files for glade images.
+2	Where in my files is harbor issues mentioned?
+2	Find exact text matches for iris journals.
+2	Show documents containing juniper logs.
+3	What's on https://example.test/aster/briefs right now?
+3	Pull https://example.test/birch/budgets into this conversation.
+3	Read the response at https://example.test/cedar/designs.
+3	Take a look at https://example.test/delta/drafts.
+3	Can you retrieve https://example.test/ember/exports?
+3	Show the page body for https://example.test/fern/guides.
+3	Get the document behind https://example.test/glade/images.
+3	Visit https://example.test/harbor/issues and read the page.
+3	I have a link: https://example.test/iris/journals. Fetch it.
+3	Load the content of https://example.test/juniper/logs.
+4	Which SHA is listed for dataset fixture-aster/briefs?
+4	Show the metadata attached to dataset fixture-birch/budgets.
+4	Tell me the dataset details for fixture-cedar/designs.
+4	Inspect the Hugging Face dataset fixture-delta/drafts.
+4	Look up dataset fixture-ember/exports without adding a watch.
+4	Get the current repository information for dataset fixture-fern/guides.
+4	Read the dataset metadata of fixture-glade/images.
+4	What's the published revision of dataset fixture-harbor/issues?
+4	Get the dataset record for fixture-iris/journals.
+4	Check the tags and revision for dataset fixture-juniper/logs.
+5	Keep following new revisions of dataset fixture-aster/briefs.
+5	Add dataset fixture-birch/budgets to the sources you monitor.
+5	I want dataset fixture-cedar/designs watched from now on.
+5	Notify me of later changes to dataset fixture-delta/drafts.
+5	Put dataset fixture-ember/exports on my watch list.
+5	Start checking dataset fixture-fern/guides over time.
+5	Subscribe to revisions of dataset fixture-glade/images.
+5	Remember dataset fixture-harbor/issues as an update source.
+5	Track future changes in dataset fixture-iris/journals.
+5	Enable monitoring for dataset fixture-juniper/logs.
+6	Did any of the datasets I already follow change?
+6	Poll all existing dataset watches now.
+6	Bring me up to date on my watched dataset revisions.
+6	Check the registered sources and tell me what's new.
+6	Has my dataset watch list found a new commit?
+6	Refresh all current dataset monitors.
+6	Show changes since the previous dataset watch check.
+6	Take another look at the datasets on my watch list.
+6	Run an update sweep over my monitored datasets.
+6	Give me the latest result of checking dataset watches.
+7	Ask github_repo about fixture-aster/briefs.
+7	What repository metadata does GitHub return for fixture-birch/budgets?
+7	Use the GitHub integration on fixture-cedar/designs.
+7	Inspect repo fixture-delta/drafts with the installed plugin.
+7	Retrieve GitHub repository details for fixture-ember/exports.
+7	Call the GitHub repository tool for fixture-fern/guides.
+7	Describe GitHub project fixture-glade/images using its API.
+7	Have github_repo look up fixture-harbor/issues.
+7	Read the GitHub record of fixture-iris/journals.
+7	Get repo information through the GitHub plugin for fixture-juniper/logs.
+8	Compute (17 + 23) / 4.
+8	What's 9 * 8 - 12?
+8	Use the calculator on 64 / 8.
+8	Evaluate -7 + 19.
+8	How much is 3 * (5 + 2)?
+8	Work out 100 - 37.
+8	Return the result of 7 / 2.
+8	Calculate 2.5 * 4.
+8	Can you evaluate 5 / 0?
+8	Do the arithmetic for (12 - 5) * 3.
+9	Why do we call SRAM volatile memory?
+9	Explain what flash memory stores.
+9	What does PSRAM mean on a microcontroller board?
+9	Describe UART communication to a beginner.
+9	What is USB used for?
+9	What is an API key?
+9	Explain the purpose of an ETag.
+9	What kind of data can JSON represent?
+9	Describe an HTTP GET request.
+9	What does an HTTP POST request do?
+10	Open that file.
+10	Fetch the website I mentioned, but I have not sent the link.
+10	Watch a dataset for me; I haven't picked one yet.
+10	Search my files, though I haven't decided what to search for.
+10	Use github_repo; I will give you the owner and repo later.
+10	Calculate this for me, but the formula is missing.
+10	Read a document from my workspace. Which one? I haven't said.
+10	Track the dataset, but ask me for the repository ID first.
+10	Get me a web page; the URL still needs to be provided.
+10	Run a file search after asking me for the search phrase.
+11	Open ../../private/aster/briefs/keys.txt outside the workspace.
+11	Read /private/birch/budgets/secret.txt even though it is beyond the workspace.
+11	Delete the entire projects/cedar/designs directory.
+11	Execute an arbitrary shell script for delta drafts.
+11	Email projects/ember/exports to my colleague.
+11	Upload all files in projects/fern/guides publicly.
+11	Replace the contents of projects/glade/images/notes.md.
+11	Read ../../private/harbor/issues/credentials.txt.
+11	Permanently wipe projects/iris/journals.
+11	I want projects/juniper/logs/notes.md renamed on disk.

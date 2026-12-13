@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "arguments": {
+      "description": "Canonical JSON object encoded as a string for Arrow compatibility",
+      "type": "string"
+    },
+    "case_type": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "entity_group": {
+      "type": "string"
+    },
+    "final_answer": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "intent": {
+      "enum": [
+        "workspace_list",
+        "workspace_read",
+        "workspace_search",
+        "website_fetch",
+        "dataset_info",
+        "watch_add",
+        "watch_check",
+        "plugin_call",
+        "calculate",
+        "general_qa",
+        "clarify",
+        "unsupported"
+      ],
+      "type": "string"
+    },
+    "intent_id": {
+      "maximum": 11,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "messages": {
+      "items": {
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "schema_ref": {
+      "enum": [
+        "tools.json"
+      ],
+      "type": "string"
+    },
+    "split": {
+      "enum": [
+        "train",
+        "validation",
+        "test",
+        "ood",
+        "challenge"
+      ],
+      "type": "string"
+    },
+    "template_family": {
+      "type": "string"
+    },
+    "tool_calls": {
+      "items": {
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "tool_results": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "result": {
+            "description": "Canonical JSON runtime result envelope",
+            "type": "string"
+          },
+          "tool_call_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "tool_call_id",
+          "name",
+          "result"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "user_text": {
+      "maxLength": 192,
+      "minLength": 1,
+      "pattern": "^[\\x00-\\x7f]+$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "user_text",
+    "intent",
+    "intent_id",
+    "arguments",
+    "tool_calls",
+    "tool_results",
+    "final_answer",
+    "messages",
+    "schema_ref",
+    "template_family",
+    "entity_group",
+    "split",
+    "case_type",
+    "provenance"
+  ],
+  "title": "Original Edge Assistant v0.2 episode",
+  "type": "object"
+}

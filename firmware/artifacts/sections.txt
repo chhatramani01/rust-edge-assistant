@@ -1,0 +1,36 @@
+/workspace/scratch/7b8510fbb2be/rust-personal-assistant/firmware/artifacts/esp32s3-router.elf  :
+section                   size         addr
+.rwtext                   5236   1077380096
+.rwtext.wifi                 0   1077385332
+.rwdata_dummy             6260   1070104576
+.data                     1376   1070110836
+.data.wifi                   0   1070112212
+.bss                        92   1070112212
+.noinit                      0   1070112304
+.flash.appdesc             256   1006632992
+.rodata_merge                0   1006633248
+.rodata                  28148   1006633248
+.rodata.wifi                 0   1006661396
+.vectors                  1024   1077379072
+.rotext_dummy            65536   1107296288
+.text                    19129   1107361824
+.rtc_fast.text               0   1611653120
+.rtc_fast.data               0   1611653120
+.rtc_fast.bss                0   1611653120
+.rtc_fast.persistent         0   1611653120
+.rtc_slow.text               0   1342177280
+.rtc_slow.data               0   1342177280
+.rtc_slow.bss                0   1342177280
+.rtc_slow.persistent         0   1342177280
+.stack                  334032   1070112304
+.espressif.metadata         15            0
+.debug_loc              469803            0
+.debug_abbrev             4525            0
+.debug_info             679752            0
+.debug_aranges            9016            0
+.debug_ranges            98216            0
+.debug_str              520994            0
+.comment                    65            0
+.debug_frame             20700            0
+.debug_line             175471            0
+Total                  2439646

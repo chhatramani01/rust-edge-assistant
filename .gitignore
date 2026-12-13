@@ -1,0 +1,9 @@
+**/target/
+**/__pycache__/
+*.pyc
+.env
+.env.*
+desktop/state.json
+desktop/state.json.tmp
+desktop/config.local.json
+firmware/esp32s3-router/esp32s3-router.map

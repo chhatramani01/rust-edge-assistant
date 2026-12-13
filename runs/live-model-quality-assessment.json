@@ -1,0 +1,81 @@
+{
+  "kind": "Small, manually assessed integration smoke; not an accuracy benchmark",
+  "backend": {
+    "repo_id": "Qwen/Qwen3-4B-GGUF",
+    "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "filename": "Qwen3-4B-Q4_K_M.gguf",
+    "bytes": 2497280256,
+    "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf?download=true",
+    "quantization": "Q4_K_M",
+    "download_seconds": 70.86974743500014
+  },
+  "backend_runtime": "llama.cpp b12977, CPU, 6 threads, 8192 context, reasoning off",
+  "desktop_binary_sha256": "c2912566e9471a61f762b463ec502c3201b1e4d715446aa32a3439619458c4ea",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "seed": 20261213
+  },
+  "first_attempt": {
+    "max_predict": 512,
+    "provider_timeout_seconds": 60,
+    "completed_cases": [
+      "calculator"
+    ],
+    "report": "runs/live-model-smoke-qwen3-4b-q4-k-m.json"
+  },
+  "bounded_follow_up": {
+    "max_predict": 128,
+    "provider_timeout_seconds": 120,
+    "completed_cases": [
+      "workspace_read",
+      "general_question"
+    ],
+    "report": "runs/live-model-smoke-qwen3-4b-q4-k-m-bounded.json"
+  },
+  "outcomes": [
+    {
+      "case": "calculator",
+      "outcome": "pass",
+      "seconds": 53.435439895000854,
+      "evidence": "Tool expression exactly (17 + 23) / 4; tool result 10.0; final answer 10.0."
+    },
+    {
+      "case": "workspace_read",
+      "outcome": "timeout_failure",
+      "seconds": 153.811,
+      "evidence": "No final answer. The answer-generation round exceeded its 120-second timeout; backend cancellation logged after 118 generated tokens. Intermediate exact tool arguments were not returned in the error."
+    },
+    {
+      "case": "general_question",
+      "outcome": "pass",
+      "seconds": 72.09,
+      "evidence": "Correct two-sentence distinction: nonvolatile flash, volatile SRAM; persistent storage versus faster temporary memory."
+    },
+    {
+      "case": "multiple_tools",
+      "outcome": "interrupted_unscored",
+      "evidence": "Request began but was stopped to bound optional test time. No completed model-directed multi-tool result is claimed."
+    },
+    {
+      "case": "live_dataset",
+      "outcome": "not_tested_with_4b",
+      "evidence": "Not repeated with this backend. The Rust dataset tool separately passed live public HTTP smoke."
+    },
+    {
+      "case": "github_plugin",
+      "outcome": "not_tested_with_4b",
+      "evidence": "Not repeated with this backend. The Rust GitHub plugin separately passed live public HTTP smoke."
+    }
+  ],
+  "conclusion": "Qwen3-4B Q4_K_M corrected the tested 0.6B calculator and SRAM mistakes, but the slow CPU caused a real workspace timeout. This does not establish broad reliable question answering or complete model-directed workflow reliability. The client supports a configurable 1–600 second per-model-request timeout (default 120); a faster backend or longer explicit timeout may be needed.",
+  "preserved_smaller_backend_report": "runs/live-model-smoke-qwen3-0.6b.json",
+  "timeout_log": "runs/live-model-smoke-qwen3-4b-q4-k-m-bounded-server.log",
+  "no_paid_api": true,
+  "no_credentials_used": true,
+  "pretrained_weights_in_release": false,
+  "trained_router_is_distinct": true
+}

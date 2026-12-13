@@ -1,0 +1,21 @@
+[package]
+name = "edge-assistant-desktop"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+description = "Local Rust personal assistant with bounded workspace, HTTP tools, model tool calling, and dataset watches"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "=2.12.1", features = ["json", "native-certs"] }
+tiny_http = "0.12"
+url = "2"
+sha2 = "0.10"
+edge-router-core = { path = "../router-core" }
+
+[workspace]
+
+[profile.release]
+lto = "thin"
+strip = true

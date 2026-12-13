@@ -1,0 +1,69 @@
+{
+  "checked_at_utc": "2026-12-13T05:47:12Z",
+  "proxy_mode": true,
+  "uses_credentials": false,
+  "checks": [
+    {
+      "tool": "workspace_list",
+      "ok": true,
+      "elapsed_seconds": 0.001,
+      "sources": [
+        "workspace:"
+      ],
+      "summary": {
+        "sha": null,
+        "name": null
+      }
+    },
+    {
+      "tool": "workspace_search",
+      "ok": true,
+      "elapsed_seconds": 0.001,
+      "sources": [
+        "workspace:notes.md",
+        "workspace:notes.md"
+      ],
+      "summary": {
+        "sha": null,
+        "name": null
+      }
+    },
+    {
+      "tool": "dataset_info",
+      "ok": true,
+      "elapsed_seconds": 8.352,
+      "sources": [
+        "https://huggingface.co/datasets/roneneldan/TinyStories",
+        "https://huggingface.co/api/datasets/roneneldan/TinyStories"
+      ],
+      "summary": {
+        "sha": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+        "name": null
+      }
+    },
+    {
+      "tool": "github_repo",
+      "ok": true,
+      "elapsed_seconds": 6.781,
+      "sources": [
+        "https://api.github.com/repos/rust-lang/rust"
+      ],
+      "summary": {
+        "sha": null,
+        "name": "rust-lang/rust"
+      }
+    },
+    {
+      "tool": "edge_router",
+      "ok": true,
+      "result": {
+        "advisory": true,
+        "available": true,
+        "class_id": 2,
+        "confidence": 0.9796201586723328,
+        "margin": 0.959375262260437,
+        "route": "workspace_search"
+      }
+    }
+  ]
+}

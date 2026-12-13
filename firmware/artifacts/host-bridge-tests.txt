@@ -1,0 +1,10 @@
+test_input_limits_prevent_multiline_or_truncated_request (test_serial_bridge.ProtocolTests.test_input_limits_prevent_multiline_or_truncated_request) ... ok
+test_invalid_route_cannot_advance_to_desktop (test_serial_bridge.ProtocolTests.test_invalid_route_cannot_advance_to_desktop) ... ok
+test_proxy_or_remote_endpoints_are_not_accepted (test_serial_bridge.ProtocolTests.test_proxy_or_remote_endpoints_are_not_accepted) ... ok
+test_rom_output_and_fragmented_json_are_handled (test_serial_bridge.ProtocolTests.test_rom_output_and_fragmented_json_are_handled) ... ok
+test_timeout_arguments_are_positive_and_finite (test_serial_bridge.ProtocolTests.test_timeout_arguments_are_positive_and_finite) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

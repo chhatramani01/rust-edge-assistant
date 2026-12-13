@@ -1,0 +1,1 @@
+{"host_microseconds_per_classification":24.0514613,"iterations":10000,"note":"Host benchmark; not ESP32 latency.","target":"x86_64","workspace_bytes":2288}

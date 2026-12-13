@@ -1,0 +1,105 @@
+{
+  "kind": "bounded 4B follow-up smoke (3 cases plus prior calculator), not a general-quality benchmark",
+  "backend": "llama.cpp b12977, Qwen/Qwen3-4B-GGUF Q4_K_M",
+  "backend_model_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+  "backend_is_separately_pretrained": true,
+  "our_trained_model": "25,212-parameter router; not the generative backend",
+  "quantization": "Q4_K_M",
+  "threads": 6,
+  "context_tokens": 8192,
+  "reasoning": "off",
+  "max_predict": 128,
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "seed": 20261213
+  },
+  "credentials_used": false,
+  "prior_attempt_report": "runs/live-model-smoke-qwen3-4b-q4-k-m.json",
+  "skipped_cases": [
+    {
+      "name": "calculator",
+      "reason": "Calculator verified in prior 512-token attempt"
+    },
+    {
+      "name": "live_dataset",
+      "reason": "Not repeated in bounded 4B smoke; live API implementations separately tested"
+    },
+    {
+      "name": "github_plugin",
+      "reason": "Not repeated in bounded 4B smoke; live API implementations separately tested"
+    }
+  ],
+  "provider_timeout_seconds": 120,
+  "cases": [
+    {
+      "name": "workspace_read",
+      "prompt": "Read notes.md from my workspace and tell me what it says.",
+      "expected_tools": [
+        "workspace_read"
+      ],
+      "error": "HTTP Error 400: Bad Request",
+      "error_body": "{\"error\":\"Remote connection failed; verify connectivity, TLS, source allowlist, and provider settings\"}",
+      "expected_tools_observed": false,
+      "nonempty_model_answer": false,
+      "seconds": 153.81109527900026,
+      "quality_assessment": {
+        "outcome": "timeout_failure",
+        "correct_arguments_verified": false,
+        "answer_correctness": "unscored: no final answer returned",
+        "notes": "The model completed its first tool-call round, then generated 118 tokens in the answer round before the configured 120-second per-model-request timeout cancelled the request. The HTTP error did not include intermediate tool traces, so exact arguments are not claimed verified. Backend log records cancellation and approximately 0.99 tokens/s."
+      }
+    },
+    {
+      "name": "general_question",
+      "prompt": "What is the difference between flash memory and SRAM? Give two concise sentences.",
+      "expected_tools": [],
+      "response": {
+        "answer": "Flash memory is a type of non-volatile memory that retains data even when power is turned off, while SRAM (Static Random-Access Memory) is a type of volatile memory that requires continuous power to retain data. Flash memory is commonly used for long-term storage, whereas SRAM is used for faster, temporary data access in computers and other devices.",
+        "mode": "model",
+        "model": "qwen3-4b-q4-smoke",
+        "route": {
+          "advisory": true,
+          "available": true,
+          "class_id": 9,
+          "confidence": 0.9997616410255432,
+          "margin": 0.9996708035469055,
+          "route": "general_qa"
+        },
+        "sources": [],
+        "tool_trace": []
+      },
+      "successful_tools": [],
+      "expected_tools_observed": true,
+      "nonempty_model_answer": true,
+      "seconds": 72.08631648400024,
+      "quality_assessment": {
+        "outcome": "pass",
+        "flash_nonvolatile_correct": true,
+        "sram_volatile_correct": true,
+        "two_sentence_instruction_followed": true,
+        "notes": "The two-sentence answer correctly states that flash retains data without power and SRAM needs continuous power. It correctly distinguishes long-term storage from faster temporary memory. This is one stable factual question, not a general knowledge benchmark."
+      }
+    }
+  ],
+  "backend_artifact": {
+    "repo_id": "Qwen/Qwen3-4B-GGUF",
+    "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "filename": "Qwen3-4B-Q4_K_M.gguf",
+    "bytes": 2497280256,
+    "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf?download=true",
+    "quantization": "Q4_K_M",
+    "download_seconds": 70.86974743500014
+  },
+  "run_status": "Stopped after general QA to bound the optional verification time; the subsequent multi-tool attempt was interrupted and is unscored.",
+  "interrupted_case": {
+    "name": "multiple_tools",
+    "request_submitted": true,
+    "final_response_received": false,
+    "scored": false,
+    "reason": "Operator stopped optional smoke to respect the remaining time budget."
+  }
+}

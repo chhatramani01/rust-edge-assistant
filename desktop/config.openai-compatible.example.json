@@ -1,0 +1,19 @@
+{
+  "listen": "127.0.0.1:8765",
+  "workspace_root": "demo-workspace",
+  "allowed_hosts": [
+    "huggingface.co",
+    "api.github.com",
+    "www.rust-lang.org"
+  ],
+  "provider": {
+    "kind": "openai_compatible",
+    "base_url": "http://127.0.0.1:8080/v1",
+    "model": "your-tool-capable-model",
+    "api_key_env": null,
+    "timeout_seconds": 120
+  },
+  "plugins_dir": "plugins",
+  "state_file": "state.json",
+  "watch_interval_seconds": 300
+}

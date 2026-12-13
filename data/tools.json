@@ -1,0 +1,185 @@
+[
+  {
+    "function": {
+      "description": "List immediate files in the configured workspace directory.",
+      "name": "workspace_list",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "maxLength": 1024,
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "Read text from a workspace-relative file.",
+      "name": "workspace_read",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "maxLength": 1024,
+            "type": "string"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "Search workspace text for a literal phrase.",
+      "name": "workspace_search",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "maxLength": 1024,
+            "type": "string"
+          },
+          "query": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "Fetch a public HTTPS URL on an explicitly allowed host.",
+      "name": "website_fetch",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "url": {
+            "maxLength": 4096,
+            "type": "string"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "Get metadata for a Hugging Face dataset repository.",
+      "name": "dataset_info",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "repo_id": {
+            "maxLength": 160,
+            "type": "string"
+          }
+        },
+        "required": [
+          "repo_id"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "Add a dataset repository to the local update watch list.",
+      "name": "watch_add",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "repo_id": {
+            "maxLength": 160,
+            "type": "string"
+          }
+        },
+        "required": [
+          "repo_id"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "Check the configured dataset watches for revision changes.",
+      "name": "watch_check",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {},
+        "required": [],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "Example installed plugin: read GitHub repository metadata.",
+      "name": "github_repo",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "owner": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string"
+          },
+          "repo": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "owner",
+          "repo"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "description": "Evaluate bounded arithmetic with +, -, *, / and parentheses.",
+      "name": "calculate",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "expression": {
+            "maxLength": 256,
+            "type": "string"
+          }
+        },
+        "required": [
+          "expression"
+        ],
+        "type": "object"
+      }
+    },
+    "type": "function"
+  }
+]

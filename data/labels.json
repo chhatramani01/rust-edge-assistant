@@ -1,0 +1,14 @@
+[
+  "workspace_list",
+  "workspace_read",
+  "workspace_search",
+  "website_fetch",
+  "dataset_info",
+  "watch_add",
+  "watch_check",
+  "plugin_call",
+  "calculate",
+  "general_qa",
+  "clarify",
+  "unsupported"
+]

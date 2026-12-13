@@ -1,0 +1,38 @@
+esptool v5.7.0
+Image size: 150272 bytes
+
+ESP32-S3 Image Header
+=====================
+Image version: 1
+Entry point: 0x403c88f4
+Segments: 3
+Flash size: 4MB
+Flash freq: 40m
+Flash mode: DIO
+
+ESP32-S3 Extended Image Header
+==============================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 9 (ESP32-S3)
+Minimal chip revision: v0.0, (legacy min_rev = 0)
+Maximal chip revision: v0.99
+
+Segments Information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x013b0  0x3fce2820  0x00000018  BYTE_ACCESSIBLE, MEM_INTERNAL, DRAM
+      1  0x00d74  0x403c8700  0x000013d0  MEM_INTERNAL, IRAM
+      2  0x02ef8  0x403cb700  0x0000214c  MEM_INTERNAL, IRAM
+
+ESP32-S3 Image Footer
+=====================
+Checksum: 0xe9 (valid)
+Validation hash: d97653405b254ee86341d774f8e726f8b81966275a371160ad5cc5613b10e0c7 (valid)
+
+Bootloader Information
+======================
+Bootloader version: 1
+ESP-IDF: v6.1-829-g9a97f6c54ec
+Compile time:

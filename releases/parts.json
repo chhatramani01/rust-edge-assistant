@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "archive": "rust-edge-assistant-v0.2.0.zip",
+  "bytes": 15690598,
+  "sha256": "9465be42e02a5d07af3b940b28438f9bb8d4ccf1bfb89af0111c1e94b3498f32",
+  "parts": [
+    {
+      "name": "rust-edge-assistant-v0.2.0.zip.part01",
+      "bytes": 8388608,
+      "sha256": "44716e7446a17fd2942e263b5ecf8bbadf186ed0acc0aaee233dd95a8bbc9fd2"
+    },
+    {
+      "name": "rust-edge-assistant-v0.2.0.zip.part02",
+      "bytes": 7301990,
+      "sha256": "11fc859dee8b48d3bb25cb4d1696c3ae3edeb75d560103f35cdf2ee1186c9645"
+    }
+  ]
+}

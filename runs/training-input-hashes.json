@@ -1,0 +1,22 @@
+{
+  "challenge.tsv": {
+    "sha256": "850da5ee5f1005ff67eed3244032453df15ba6afe9bd21b6b865b23128cc98e0",
+    "rows": 120
+  },
+  "train.tsv": {
+    "sha256": "d83ef65fda8ec84a8876a2984efd5e75c500bcb028f54e25b57617769862dd2e",
+    "rows": 84000
+  },
+  "ood.tsv": {
+    "sha256": "8c1765a75f37f4d2d6ea9926afb89c49560a3adf88d8179e703c659ea136bf5d",
+    "rows": 12000
+  },
+  "validation.tsv": {
+    "sha256": "5aaccbdc4d579ccdb4a3f5f9303307a66df1538aceef20cb86f3e091cdc592cd",
+    "rows": 12000
+  },
+  "test.tsv": {
+    "sha256": "e7411437b9270e80658e208dfb2bf00abdeef06ff275d3280449ce752704f387",
+    "rows": 12000
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "repository": "chhatramani/rust-assistant-tools-v2",
+  "expected_revision": "39dde54edf91c7bcde602ad3e1626f242a1d136e",
+  "token_stored_in_report": false,
+  "checks": {
+    "private_metadata": {
+      "passed": true,
+      "sha": "39dde54edf91c7bcde602ad3e1626f242a1d136e",
+      "source": "https://huggingface.co/datasets/chhatramani/rust-assistant-tools-v2"
+    },
+    "watch_baseline_and_no_duplicate_event": {
+      "passed": true,
+      "event_count": 1,
+      "sha": "39dde54edf91c7bcde602ad3e1626f242a1d136e"
+    },
+    "live_website_fetch": {
+      "passed": true,
+      "status": 200,
+      "text_chars": 5586,
+      "truncated": false,
+      "sources": [
+        "https://huggingface.co/docs/hub/datasets-cards"
+      ]
+    },
+    "watch_revision_change": {
+      "passed": true,
+      "note": "Previous state deliberately seeded with a synthetic zero SHA; current revision fetched live. No remote dataset mutation.",
+      "current_sha": "39dde54edf91c7bcde602ad3e1626f242a1d136e"
+    }
+  }
+}

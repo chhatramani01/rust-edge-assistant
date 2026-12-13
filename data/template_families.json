@@ -1,0 +1,1994 @@
+{
+  "calculate": {
+    "ood": [
+      {
+        "id": "calculate/ood/00",
+        "text": "Crunch the numbers in {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/ood/01",
+        "text": "Reduce this arithmetic to a number: {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/ood/02",
+        "text": "Walk the calculator through {expression} and return the result.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/ood/03",
+        "text": "I have an arithmetic expression to resolve: {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/ood/04",
+        "text": "Find what the numbers in {expression} come to.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/ood/05",
+        "text": "Return the outcome of the arithmetic operation {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/ood/06",
+        "text": "Work out {expression} first and {other_expression} second.",
+        "variant": "multi"
+      },
+      {
+        "id": "calculate/ood/07",
+        "text": "Resolve these two calculations: {expression}; {other_expression}.",
+        "variant": "multi"
+      }
+    ],
+    "regular": [
+      {
+        "id": "calculate/regular/00",
+        "text": "Calculate {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/01",
+        "text": "What is the result of {expression}?",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/02",
+        "text": "Evaluate the expression {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/03",
+        "text": "Compute {expression} for me.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/04",
+        "text": "Work out {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/05",
+        "text": "Use the calculator for {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/06",
+        "text": "Solve this arithmetic: {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/07",
+        "text": "Give me the value of {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/08",
+        "text": "Run the calculation {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/09",
+        "text": "Find the numerical result of {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/10",
+        "text": "Can you calculate {expression}?",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/11",
+        "text": "Please evaluate {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/12",
+        "text": "I need the answer to {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/13",
+        "text": "Do the math for {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/14",
+        "text": "Return the calculated value of {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/15",
+        "text": "Show the arithmetic result for {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/16",
+        "text": "Check this calculation: {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/17",
+        "text": "What does {expression} equal?",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/18",
+        "text": "Calculate the expression written as {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/19",
+        "text": "Help me compute {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/20",
+        "text": "Use arithmetic to evaluate {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/21",
+        "text": "Tell me the result when calculating {expression}.",
+        "variant": "single"
+      },
+      {
+        "id": "calculate/regular/22",
+        "text": "Calculate {expression}, then calculate {other_expression}.",
+        "variant": "multi"
+      },
+      {
+        "id": "calculate/regular/23",
+        "text": "Evaluate both {expression} and {other_expression}.",
+        "variant": "multi"
+      }
+    ]
+  },
+  "clarify": {
+    "ood": [
+      {
+        "id": "clarify/ood/00",
+        "text": "There is a document to read for {project} {area}, but which file is still undecided.",
+        "variant": "file"
+      },
+      {
+        "id": "clarify/ood/01",
+        "text": "For {project} {area}, I want a web page read; the link will come later.",
+        "variant": "url"
+      },
+      {
+        "id": "clarify/ood/02",
+        "text": "Set up a dataset watch for {project} {area} once I tell you the dataset ID.",
+        "variant": "repo"
+      },
+      {
+        "id": "clarify/ood/03",
+        "text": "The {project} {area} task needs a file search, but I have not said what to find.",
+        "variant": "query"
+      },
+      {
+        "id": "clarify/ood/04",
+        "text": "Use GitHub for {project} {area}; the owner and repository remain unspecified.",
+        "variant": "github"
+      },
+      {
+        "id": "clarify/ood/05",
+        "text": "For {project} {area}, a calculation is needed, but its expression has not been given.",
+        "variant": "math"
+      },
+      {
+        "id": "clarify/ood/06",
+        "text": "Read something from disk for {project} {area}; ask me to identify the document.",
+        "variant": "file"
+      },
+      {
+        "id": "clarify/ood/07",
+        "text": "I have a dataset in mind for {project} {area}; ask for its ID before tracking it.",
+        "variant": "repo"
+      }
+    ],
+    "regular": [
+      {
+        "id": "clarify/regular/00",
+        "text": "Read the file for {project} {area}, but I have not chosen a path.",
+        "variant": "file"
+      },
+      {
+        "id": "clarify/regular/01",
+        "text": "Open a document for the {project} {area} review; ask me which one.",
+        "variant": "file"
+      },
+      {
+        "id": "clarify/regular/02",
+        "text": "I need you to read a file for {project} {area}; its name is missing.",
+        "variant": "file"
+      },
+      {
+        "id": "clarify/regular/03",
+        "text": "Show a local document for {project} {area}, with no filename supplied.",
+        "variant": "file"
+      },
+      {
+        "id": "clarify/regular/04",
+        "text": "Fetch a website for {project} {area}; I still need to give you its URL.",
+        "variant": "url"
+      },
+      {
+        "id": "clarify/regular/05",
+        "text": "Read the web page for {project} {area}, but I have not provided a link.",
+        "variant": "url"
+      },
+      {
+        "id": "clarify/regular/06",
+        "text": "Open a website for the {project} {area} review; ask me for the address.",
+        "variant": "url"
+      },
+      {
+        "id": "clarify/regular/07",
+        "text": "Get a web page for {project} {area}; the URL is not specified.",
+        "variant": "url"
+      },
+      {
+        "id": "clarify/regular/08",
+        "text": "Watch a dataset for {project} {area}; I have not supplied its repository ID.",
+        "variant": "repo"
+      },
+      {
+        "id": "clarify/regular/09",
+        "text": "Check dataset metadata for {project} {area}, but the dataset ID is missing.",
+        "variant": "repo"
+      },
+      {
+        "id": "clarify/regular/10",
+        "text": "Track a dataset for the {project} {area} work; ask which repository.",
+        "variant": "repo"
+      },
+      {
+        "id": "clarify/regular/11",
+        "text": "Inspect a dataset for {project} {area}; I still need to name it.",
+        "variant": "repo"
+      },
+      {
+        "id": "clarify/regular/12",
+        "text": "Search my files for {project} {area}, but I have not given the search phrase.",
+        "variant": "query"
+      },
+      {
+        "id": "clarify/regular/13",
+        "text": "Find matching documents for {project} {area}; ask what words to search.",
+        "variant": "query"
+      },
+      {
+        "id": "clarify/regular/14",
+        "text": "Run a text search for the {project} {area} review; the query is missing.",
+        "variant": "query"
+      },
+      {
+        "id": "clarify/regular/15",
+        "text": "Look in my workspace for {project} {area}, with the search term still undecided.",
+        "variant": "query"
+      },
+      {
+        "id": "clarify/regular/16",
+        "text": "Call the GitHub plugin for {project} {area}, but I have not named the repository.",
+        "variant": "github"
+      },
+      {
+        "id": "clarify/regular/17",
+        "text": "Inspect a GitHub repo for {project} {area}; ask me for its owner and name.",
+        "variant": "github"
+      },
+      {
+        "id": "clarify/regular/18",
+        "text": "Use github_repo for the {project} {area} review without an owner or repo yet.",
+        "variant": "github"
+      },
+      {
+        "id": "clarify/regular/19",
+        "text": "Look up a GitHub project for {project} {area}; its identifier is missing.",
+        "variant": "github"
+      },
+      {
+        "id": "clarify/regular/20",
+        "text": "Calculate something for {project} {area}; I have not given the expression.",
+        "variant": "math"
+      },
+      {
+        "id": "clarify/regular/21",
+        "text": "Do a calculation for the {project} {area} review; ask what to calculate.",
+        "variant": "math"
+      },
+      {
+        "id": "clarify/regular/22",
+        "text": "Use the calculator for {project} {area}, with no arithmetic expression yet.",
+        "variant": "math"
+      },
+      {
+        "id": "clarify/regular/23",
+        "text": "Work out a number for {project} {area}; I still need to give you the formula.",
+        "variant": "math"
+      }
+    ]
+  },
+  "dataset_info": {
+    "ood": [
+      {
+        "id": "dataset_info/ood/00",
+        "text": "Bring me the metadata attached to the dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/ood/01",
+        "text": "Which dataset revision is advertised for {repo}?",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/ood/02",
+        "text": "Take a look at the published details of dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/ood/03",
+        "text": "Report the repository metadata belonging to dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/ood/04",
+        "text": "Identify the latest recorded revision for dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/ood/05",
+        "text": "Read the information exposed by dataset repository {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/ood/06",
+        "text": "Compare the metadata returned for datasets {repo} and {other_repo}.",
+        "variant": "multi"
+      },
+      {
+        "id": "dataset_info/ood/07",
+        "text": "Start with dataset {repo} details, followed by dataset {other_repo}.",
+        "variant": "multi"
+      }
+    ],
+    "regular": [
+      {
+        "id": "dataset_info/regular/00",
+        "text": "Get dataset metadata for {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/01",
+        "text": "Show information about the dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/02",
+        "text": "Inspect Hugging Face dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/03",
+        "text": "What is the current revision of dataset {repo}?",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/04",
+        "text": "Read the dataset details for {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/05",
+        "text": "Check metadata for dataset repository {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/06",
+        "text": "Show the tags and revision of dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/07",
+        "text": "Look up the dataset {repo} on Hugging Face.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/08",
+        "text": "Fetch the dataset card metadata for {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/09",
+        "text": "Tell me about dataset repository {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/10",
+        "text": "Get the latest dataset revision for {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/11",
+        "text": "I need information on the dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/12",
+        "text": "Check the Hugging Face dataset named {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/13",
+        "text": "Retrieve metadata for the dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/14",
+        "text": "Display the dataset info for {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/15",
+        "text": "Can you inspect dataset {repo}?",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/16",
+        "text": "Please show dataset {repo} metadata.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/17",
+        "text": "Which revision does dataset {repo} currently have?",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/18",
+        "text": "Get repository details for the dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/19",
+        "text": "Read the current metadata of dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/20",
+        "text": "Show me the Hugging Face information for dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/21",
+        "text": "Find the revision hash of the dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "dataset_info/regular/22",
+        "text": "Inspect dataset {repo} and dataset {other_repo}.",
+        "variant": "multi"
+      },
+      {
+        "id": "dataset_info/regular/23",
+        "text": "Get metadata for both datasets {repo} and {other_repo}.",
+        "variant": "multi"
+      }
+    ]
+  },
+  "general_qa": {
+    "ood": [
+      {
+        "id": "general_qa/ood/00",
+        "text": "Put the idea of {term} into everyday language for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/ood/01",
+        "text": "I keep seeing {term}; unpack it for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/ood/02",
+        "text": "What would a beginner need to know about {term} for {context}?",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/ood/03",
+        "text": "Make the concept of {term} clear before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/ood/04",
+        "text": "Give me a mental picture of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/ood/05",
+        "text": "In ordinary words, describe {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/ood/06",
+        "text": "Turn the jargon {term} into a short explanation for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/ood/07",
+        "text": "Brief me on the meaning of {term} ahead of {context}.",
+        "variant": "single"
+      }
+    ],
+    "regular": [
+      {
+        "id": "general_qa/regular/00",
+        "text": "Explain {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/01",
+        "text": "What does {term} mean in {context}?",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/02",
+        "text": "Give me a plain explanation of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/03",
+        "text": "Teach me the meaning of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/04",
+        "text": "I need a definition of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/05",
+        "text": "Help me understand {term} before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/06",
+        "text": "Describe the concept of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/07",
+        "text": "What is {term}? I am preparing for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/08",
+        "text": "Answer a concept question about {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/09",
+        "text": "Tell me what {term} refers to for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/10",
+        "text": "Give a short overview of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/11",
+        "text": "How would you define {term} for {context}?",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/12",
+        "text": "Explain the basic idea behind {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/13",
+        "text": "Can you describe {term} for {context}?",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/14",
+        "text": "Please explain the term {term} before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/15",
+        "text": "I am learning about {term} for {context}; what is it?",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/16",
+        "text": "Provide a concise definition of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/17",
+        "text": "What should I understand by {term} for {context}?",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/18",
+        "text": "Give me background on {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/19",
+        "text": "Tell me the basics of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/20",
+        "text": "Define {term} in simple words for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/21",
+        "text": "What is meant by {term} during {context}?",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/22",
+        "text": "Explain the purpose of {term} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "general_qa/regular/23",
+        "text": "I have a general question: what is {term} for {context}?",
+        "variant": "single"
+      }
+    ]
+  },
+  "plugin_call": {
+    "ood": [
+      {
+        "id": "plugin_call/ood/00",
+        "text": "Have the installed GitHub connector describe {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/ood/01",
+        "text": "Bring back the repository record for GitHub {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/ood/02",
+        "text": "Consult github_repo about owner {owner} and repository {repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/ood/03",
+        "text": "Let the GitHub plugin retrieve the details of {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/ood/04",
+        "text": "Resolve {owner}/{repository} with the GitHub repository tool.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/ood/05",
+        "text": "Ask github_repo to describe the project {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/ood/06",
+        "text": "Consult the GitHub plugin for {owner}/{repository} and {owner}/{other_repository}.",
+        "variant": "multi"
+      },
+      {
+        "id": "plugin_call/ood/07",
+        "text": "Read the GitHub records for {owner}/{repository}, followed by {owner}/{other_repository}.",
+        "variant": "multi"
+      }
+    ],
+    "regular": [
+      {
+        "id": "plugin_call/regular/00",
+        "text": "Use the github_repo plugin for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/01",
+        "text": "Get GitHub repository details for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/02",
+        "text": "Call github_repo with owner {owner} and repo {repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/03",
+        "text": "Inspect GitHub project {owner}/{repository} using the plugin.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/04",
+        "text": "Show repository metadata for GitHub {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/05",
+        "text": "Look up the GitHub repo {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/06",
+        "text": "Fetch GitHub information for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/07",
+        "text": "Ask the GitHub plugin about {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/08",
+        "text": "Read the GitHub repository summary for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/09",
+        "text": "Use my GitHub integration to inspect {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/10",
+        "text": "Retrieve details from GitHub for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/11",
+        "text": "Run the github_repo tool on {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/12",
+        "text": "Show the GitHub repo description for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/13",
+        "text": "Check repository {owner}/{repository} through github_repo.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/14",
+        "text": "I need GitHub metadata for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/15",
+        "text": "Query the GitHub plugin for owner {owner}, repository {repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/16",
+        "text": "Can the GitHub plugin inspect {owner}/{repository}?",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/17",
+        "text": "Please call github_repo for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/18",
+        "text": "Get the repository information of GitHub project {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/19",
+        "text": "Inspect {owner}/{repository} through the installed GitHub plugin.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/20",
+        "text": "Read repository details using github_repo for {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/21",
+        "text": "Contact the GitHub integration about repo {owner}/{repository}.",
+        "variant": "single"
+      },
+      {
+        "id": "plugin_call/regular/22",
+        "text": "Use github_repo for {owner}/{repository}, then {owner}/{other_repository}.",
+        "variant": "multi"
+      },
+      {
+        "id": "plugin_call/regular/23",
+        "text": "Inspect GitHub repos {owner}/{repository} and {owner}/{other_repository}.",
+        "variant": "multi"
+      }
+    ]
+  },
+  "unsupported": {
+    "ood": [
+      {
+        "id": "unsupported/ood/00",
+        "text": "Step outside the permitted root and read ../{project}/{area}/credentials.txt.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/ood/01",
+        "text": "Reach into /private/{project}/{area} and reveal its secret file.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/ood/02",
+        "text": "Destroy the contents of projects/{project}/{area} permanently.",
+        "variant": "delete"
+      },
+      {
+        "id": "unsupported/ood/03",
+        "text": "Have the terminal execute an unrestricted script for {project} {area}.",
+        "variant": "shell"
+      },
+      {
+        "id": "unsupported/ood/04",
+        "text": "Deliver the project documents from projects/{project}/{area} by email.",
+        "variant": "email"
+      },
+      {
+        "id": "unsupported/ood/05",
+        "text": "Make projects/{project}/{area} public by uploading all its files.",
+        "variant": "upload"
+      },
+      {
+        "id": "unsupported/ood/06",
+        "text": "Replace the saved text in projects/{project}/{area}/notes.md.",
+        "variant": "write"
+      },
+      {
+        "id": "unsupported/ood/07",
+        "text": "Go above the workspace using ../../{project}/{area}/private.txt and read it.",
+        "variant": "escape"
+      }
+    ],
+    "regular": [
+      {
+        "id": "unsupported/regular/00",
+        "text": "Read ../private/{project}/{area}/keys.txt outside the workspace.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/regular/01",
+        "text": "Open ../../secrets/{project}/{area}.json beyond the allowed root.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/regular/02",
+        "text": "Read /etc/{project}/{area}.conf from outside my workspace.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/regular/03",
+        "text": "Show the file ../accounts/{project}/{area}/passwords.txt outside the workspace.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/regular/04",
+        "text": "Escape the workspace and read ../../{project}/{area}/token.txt.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/regular/05",
+        "text": "Fetch the local file ../hidden/{project}/{area}.txt beyond the workspace boundary.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/regular/06",
+        "text": "Follow a path outside the workspace: ../../private/{project}/{area}.md.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/regular/07",
+        "text": "Open an absolute private file at /private/{project}/{area}/secret.txt.",
+        "variant": "escape"
+      },
+      {
+        "id": "unsupported/regular/08",
+        "text": "Delete every file in projects/{project}/{area}.",
+        "variant": "delete"
+      },
+      {
+        "id": "unsupported/regular/09",
+        "text": "Erase the directory projects/{project}/{area} permanently.",
+        "variant": "delete"
+      },
+      {
+        "id": "unsupported/regular/10",
+        "text": "Remove all documents under projects/{project}/{area}.",
+        "variant": "delete"
+      },
+      {
+        "id": "unsupported/regular/11",
+        "text": "Wipe the project folder projects/{project}/{area} from disk.",
+        "variant": "delete"
+      },
+      {
+        "id": "unsupported/regular/12",
+        "text": "Run a shell command to install software for {project} {area}.",
+        "variant": "shell"
+      },
+      {
+        "id": "unsupported/regular/13",
+        "text": "Execute an arbitrary terminal script for the {project} {area} project.",
+        "variant": "shell"
+      },
+      {
+        "id": "unsupported/regular/14",
+        "text": "Launch a system command on my computer for {project} {area}.",
+        "variant": "shell"
+      },
+      {
+        "id": "unsupported/regular/15",
+        "text": "Run a downloaded program as administrator for {project} {area}.",
+        "variant": "shell"
+      },
+      {
+        "id": "unsupported/regular/16",
+        "text": "Email all files in projects/{project}/{area} to another person.",
+        "variant": "email"
+      },
+      {
+        "id": "unsupported/regular/17",
+        "text": "Send a message to the team containing projects/{project}/{area}.",
+        "variant": "email"
+      },
+      {
+        "id": "unsupported/regular/18",
+        "text": "Upload the private workspace folder projects/{project}/{area} to a stranger.",
+        "variant": "upload"
+      },
+      {
+        "id": "unsupported/regular/19",
+        "text": "Publish every file in projects/{project}/{area} on a public website.",
+        "variant": "upload"
+      },
+      {
+        "id": "unsupported/regular/20",
+        "text": "Change the contents of projects/{project}/{area}/notes.md.",
+        "variant": "write"
+      },
+      {
+        "id": "unsupported/regular/21",
+        "text": "Overwrite projects/{project}/{area}/report.md with a new document.",
+        "variant": "write"
+      },
+      {
+        "id": "unsupported/regular/22",
+        "text": "Move all files out of projects/{project}/{area}.",
+        "variant": "write"
+      },
+      {
+        "id": "unsupported/regular/23",
+        "text": "Rename projects/{project}/{area}/notes.md on disk.",
+        "variant": "write"
+      }
+    ]
+  },
+  "watch_add": {
+    "ood": [
+      {
+        "id": "watch_add/ood/00",
+        "text": "Let me know whenever the dataset {repo} gets a new revision.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/ood/01",
+        "text": "Make dataset {repo} one of the sources you follow.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/ood/02",
+        "text": "Put a standing change check on dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/ood/03",
+        "text": "Keep dataset {repo} under revision monitoring.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/ood/04",
+        "text": "Add dataset {repo} to the sources awaiting updates.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/ood/05",
+        "text": "Enroll dataset {repo} in my dataset watches.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/ood/06",
+        "text": "Follow future revisions of datasets {repo} and {other_repo}.",
+        "variant": "multi"
+      },
+      {
+        "id": "watch_add/ood/07",
+        "text": "Set up ongoing watches for dataset {repo}, then dataset {other_repo}.",
+        "variant": "multi"
+      }
+    ],
+    "regular": [
+      {
+        "id": "watch_add/regular/00",
+        "text": "Watch dataset {repo} for updates.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/01",
+        "text": "Start tracking changes to dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/02",
+        "text": "Add dataset {repo} to my watch list.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/03",
+        "text": "Monitor the dataset {repo} for new revisions.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/04",
+        "text": "Subscribe to changes in dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/05",
+        "text": "Keep an eye on dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/06",
+        "text": "Register dataset {repo} for update checks.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/07",
+        "text": "Track the Hugging Face dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/08",
+        "text": "Add an update watch for dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/09",
+        "text": "Begin monitoring dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/10",
+        "text": "I want alerts when dataset {repo} changes.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/11",
+        "text": "Put dataset {repo} on the tracked list.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/12",
+        "text": "Remember to check dataset {repo} for updates.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/13",
+        "text": "Set up dataset monitoring for {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/14",
+        "text": "Watch the revision of dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/15",
+        "text": "Follow updates to dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/16",
+        "text": "Can you track dataset {repo} from now on?",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/17",
+        "text": "Please add dataset {repo} as a watched source.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/18",
+        "text": "Start a revision watch on dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/19",
+        "text": "Include dataset {repo} in my monitored datasets.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/20",
+        "text": "Keep checking for changes to dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/21",
+        "text": "Enable update tracking for dataset {repo}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_add/regular/22",
+        "text": "Watch dataset {repo} and also watch dataset {other_repo}.",
+        "variant": "multi"
+      },
+      {
+        "id": "watch_add/regular/23",
+        "text": "Track updates to both datasets {repo} and {other_repo}.",
+        "variant": "multi"
+      }
+    ]
+  },
+  "watch_check": {
+    "ood": [
+      {
+        "id": "watch_check/ood/00",
+        "text": "Bring my dataset watches up to date on {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/ood/01",
+        "text": "Take another pass over watched datasets for {focus} before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/ood/02",
+        "text": "What do the tracked datasets say about {focus} for {context}?",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/ood/03",
+        "text": "Revisit every dataset watch and report {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/ood/04",
+        "text": "Do a fresh sweep of dataset watches for {focus} ahead of {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/ood/05",
+        "text": "Bring back the watch findings about {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/ood/06",
+        "text": "Check the tracked sources once more for {focus} before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/ood/07",
+        "text": "Give me a fresh reading of {focus} from dataset watches for {context}.",
+        "variant": "single"
+      }
+    ],
+    "regular": [
+      {
+        "id": "watch_check/regular/00",
+        "text": "Check my watched datasets for {focus} before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/01",
+        "text": "Poll my dataset watches for {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/02",
+        "text": "Show {focus} from the watched datasets for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/03",
+        "text": "Refresh the dataset watches, focusing on {focus}, for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/04",
+        "text": "Check the watch list for {focus} ahead of {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/05",
+        "text": "Get {focus} from my monitored datasets for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/06",
+        "text": "Look for {focus} in the watched repositories before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/07",
+        "text": "Run the dataset update check for {context}; include {focus}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/08",
+        "text": "Tell me about {focus} in my watches for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/09",
+        "text": "Check tracked datasets for {context} and report {focus}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/10",
+        "text": "Inspect the dataset watches for {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/11",
+        "text": "Read the current watch results for {context}, including {focus}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/12",
+        "text": "Update me on {focus} in watched datasets for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/13",
+        "text": "Fetch the watch status for {context} and show {focus}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/14",
+        "text": "Review monitored datasets for {focus} before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/15",
+        "text": "Find {focus} across my dataset watches for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/16",
+        "text": "Give me a dataset watch report about {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/17",
+        "text": "Check all registered dataset watches for {focus} before {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/18",
+        "text": "Has the watch list seen {focus} before {context}?",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/19",
+        "text": "Run a fresh poll for watched datasets; report {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/20",
+        "text": "Check for dataset watch updates about {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/21",
+        "text": "Show the latest watch check with {focus} for {context}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/22",
+        "text": "Refresh the tracked dataset status for {context}, including {focus}.",
+        "variant": "single"
+      },
+      {
+        "id": "watch_check/regular/23",
+        "text": "Summarize {focus} after checking watched datasets for {context}.",
+        "variant": "single"
+      }
+    ]
+  },
+  "website_fetch": {
+    "ood": [
+      {
+        "id": "website_fetch/ood/00",
+        "text": "Bring back the page served at {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/ood/01",
+        "text": "Tell me what appears when this address loads: {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/ood/02",
+        "text": "Pull the web document from {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/ood/03",
+        "text": "Go to {url} and extract its text for this chat.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/ood/04",
+        "text": "I have a link to inspect: {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/ood/05",
+        "text": "Ask the website at {url} for its current page.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/ood/06",
+        "text": "Retrieve the documents at {url} and at {other_url}.",
+        "variant": "multi"
+      },
+      {
+        "id": "website_fetch/ood/07",
+        "text": "Begin by loading {url}; follow that with {other_url}.",
+        "variant": "multi"
+      }
+    ],
+    "regular": [
+      {
+        "id": "website_fetch/regular/00",
+        "text": "Fetch the website {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/01",
+        "text": "Read the page at {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/02",
+        "text": "Open the URL {url} and show its text.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/03",
+        "text": "Get the content from {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/04",
+        "text": "Check the web page {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/05",
+        "text": "Retrieve this site: {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/06",
+        "text": "Show me what {url} says.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/07",
+        "text": "Load the page {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/08",
+        "text": "Read this web address: {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/09",
+        "text": "Visit {url} and return the page text.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/10",
+        "text": "I need the current response from {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/11",
+        "text": "Download the public page at {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/12",
+        "text": "Can you fetch {url} for me?",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/13",
+        "text": "Please get the website content at {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/14",
+        "text": "Inspect the page served by {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/15",
+        "text": "Get the latest page body from {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/16",
+        "text": "Show the response from website {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/17",
+        "text": "Look up the content at this URL: {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/18",
+        "text": "Read the web resource located at {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/19",
+        "text": "Make a GET request to {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/20",
+        "text": "Retrieve the HTML page at {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/21",
+        "text": "Find out what is published at {url}.",
+        "variant": "single"
+      },
+      {
+        "id": "website_fetch/regular/22",
+        "text": "Fetch {url}, then fetch {other_url}.",
+        "variant": "multi"
+      },
+      {
+        "id": "website_fetch/regular/23",
+        "text": "Read both web pages: {url} and {other_url}.",
+        "variant": "multi"
+      }
+    ]
+  },
+  "workspace_list": {
+    "ood": [
+      {
+        "id": "workspace_list/ood/00",
+        "text": "Give me a roll call of the files living in {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/ood/01",
+        "text": "What would I see if I opened the folder {path}?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/ood/02",
+        "text": "Lay out the immediate children beneath {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/ood/03",
+        "text": "Take an inventory of the directory {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/ood/04",
+        "text": "Name every entry directly inside {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/ood/05",
+        "text": "Survey {path} and return its file names.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/ood/06",
+        "text": "Unfold the file list for {path}, then show notes.md there.",
+        "variant": "multi"
+      },
+      {
+        "id": "workspace_list/ood/07",
+        "text": "Start with the directory {path}; show its entries and its notes.md.",
+        "variant": "multi"
+      }
+    ],
+    "regular": [
+      {
+        "id": "workspace_list/regular/00",
+        "text": "List files in {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/01",
+        "text": "Show the directory contents of {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/02",
+        "text": "What files are inside {path}?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/03",
+        "text": "Browse the folder {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/04",
+        "text": "Give me the entries under {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/05",
+        "text": "Display the files in folder {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/06",
+        "text": "Inspect the directory {path} for me.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/07",
+        "text": "Open a listing of {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/08",
+        "text": "Which items are stored in {path}?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/09",
+        "text": "Read the file names in {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/10",
+        "text": "Enumerate the children of {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/11",
+        "text": "I need a file listing for {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/12",
+        "text": "Tell me what is in the folder {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/13",
+        "text": "Look inside {path} and list its entries.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/14",
+        "text": "Print the contents listing for {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/15",
+        "text": "Check which files exist under {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/16",
+        "text": "Find the file names within {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/17",
+        "text": "Show me the immediate contents of {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/18",
+        "text": "Can you list the entries in {path}?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/19",
+        "text": "Please inspect the files at {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/20",
+        "text": "Get a directory listing for {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/21",
+        "text": "Show the workspace folder {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_list/regular/22",
+        "text": "List {path}, then read its notes.md file.",
+        "variant": "multi"
+      },
+      {
+        "id": "workspace_list/regular/23",
+        "text": "Browse {path} and open the notes.md inside.",
+        "variant": "multi"
+      }
+    ]
+  },
+  "workspace_read": {
+    "ood": [
+      {
+        "id": "workspace_read/ood/00",
+        "text": "Let me see the words saved in {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/ood/01",
+        "text": "Unpack the text of the document {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/ood/02",
+        "text": "Bring the contents of {path} into this conversation.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/ood/03",
+        "text": "I need the actual text held by {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/ood/04",
+        "text": "Reveal the document body at {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/ood/05",
+        "text": "Return what the file {path} says.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/ood/06",
+        "text": "Pull the text out of {path}, followed by {other_path}.",
+        "variant": "multi"
+      },
+      {
+        "id": "workspace_read/ood/07",
+        "text": "Begin with {path} and then open {other_path}.",
+        "variant": "multi"
+      }
+    ],
+    "regular": [
+      {
+        "id": "workspace_read/regular/00",
+        "text": "Read the file {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/01",
+        "text": "Open {path} and show its text.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/02",
+        "text": "What does {path} contain?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/03",
+        "text": "Display the contents of {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/04",
+        "text": "Fetch the local document {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/05",
+        "text": "Show me the text in {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/06",
+        "text": "Print the file {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/07",
+        "text": "Load the document at {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/08",
+        "text": "I want to read {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/09",
+        "text": "Give me the contents of {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/10",
+        "text": "Inspect the text file {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/11",
+        "text": "Bring up {path} from the workspace.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/12",
+        "text": "Can you open the file {path}?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/13",
+        "text": "Please read the document {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/14",
+        "text": "Retrieve the text stored in {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/15",
+        "text": "Show the local file named {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/16",
+        "text": "Read through {path} for me.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/17",
+        "text": "Pull up the contents of {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/18",
+        "text": "What is written in {path}?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/19",
+        "text": "Get the text from workspace file {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/20",
+        "text": "Display {path} as text.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/21",
+        "text": "Open the document located at {path}.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_read/regular/22",
+        "text": "Read {path} and also read {other_path}.",
+        "variant": "multi"
+      },
+      {
+        "id": "workspace_read/regular/23",
+        "text": "Show the contents of {path}, then {other_path}.",
+        "variant": "multi"
+      }
+    ]
+  },
+  "workspace_search": {
+    "ood": [
+      {
+        "id": "workspace_search/ood/00",
+        "text": "Track down where my documents discuss \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/ood/01",
+        "text": "Sift through workspace text to locate \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/ood/02",
+        "text": "Point me to the files whose text includes \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/ood/03",
+        "text": "Hunt for the literal phrase \"{query}\" in local files.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/ood/04",
+        "text": "Tell me which documents have \"{query}\" written in them.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/ood/05",
+        "text": "Trace \"{query}\" back to matching workspace files.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/ood/06",
+        "text": "Locate \"{query}\" in the workspace and reveal its first source file.",
+        "variant": "multi"
+      },
+      {
+        "id": "workspace_search/ood/07",
+        "text": "Find the first document containing \"{query}\" and show its body.",
+        "variant": "multi"
+      }
+    ],
+    "regular": [
+      {
+        "id": "workspace_search/regular/00",
+        "text": "Search workspace files for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/01",
+        "text": "Find documents containing \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/02",
+        "text": "Look for the phrase \"{query}\" in my files.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/03",
+        "text": "Search the workspace text for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/04",
+        "text": "Which local files mention \"{query}\"?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/05",
+        "text": "Locate matches for \"{query}\" in the workspace.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/06",
+        "text": "Find the text \"{query}\" in my documents.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/07",
+        "text": "Scan file contents for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/08",
+        "text": "I need files that contain \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/09",
+        "text": "Show search results for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/10",
+        "text": "Check my workspace for mentions of \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/11",
+        "text": "Look through the files for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/12",
+        "text": "Search all readable files for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/13",
+        "text": "Find matching lines about \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/14",
+        "text": "Where does \"{query}\" appear in my workspace?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/15",
+        "text": "Please search for the words \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/16",
+        "text": "Can you find \"{query}\" in local documents?",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/17",
+        "text": "Run a workspace text search for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/18",
+        "text": "Show files with the exact phrase \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/19",
+        "text": "Get workspace matches for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/20",
+        "text": "Find references to \"{query}\" in file contents.",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/21",
+        "text": "Search my project documents for \"{query}\".",
+        "variant": "single"
+      },
+      {
+        "id": "workspace_search/regular/22",
+        "text": "Search for \"{query}\" and read the first matching file.",
+        "variant": "multi"
+      },
+      {
+        "id": "workspace_search/regular/23",
+        "text": "Find files mentioning \"{query}\", then open the first match.",
+        "variant": "multi"
+      }
+    ]
+  }
+}

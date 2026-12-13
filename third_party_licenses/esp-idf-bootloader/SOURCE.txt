@@ -1,0 +1,3 @@
+Upstream ESP-IDF license for the Espressif bootloader included in the merged firmware image.
+Source: https://raw.githubusercontent.com/espressif/esp-idf/master/LICENSE
+Retrieved 2026-12-13. Upstream component notices and mixed-license components may carry additional terms; this release preserves the distributed bootloader without modification.

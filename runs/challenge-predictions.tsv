@@ -1,0 +1,121 @@
+expected	predicted	confidence	margin	float_predicted	user_text
+workspace_list	workspace_list	0.996077	0.994390	workspace_list	What filenames are sitting in projects/aster/briefs?
+workspace_list	workspace_list	1.000000	1.000000	workspace_list	Show the immediate entries of projects/birch/budgets.
+workspace_list	workspace_list	0.996864	0.994044	workspace_list	I forgot what is in projects/cedar/designs; list it.
+workspace_list	unsupported	0.965237	0.942126	unsupported	Could you enumerate projects/delta/drafts without opening documents?
+workspace_list	workspace_list	0.843609	0.689533	workspace_list	Take stock of files under projects/ember/exports.
+workspace_list	workspace_list	0.999999	0.999998	workspace_list	List the children of projects/fern/guides.
+workspace_list	unsupported	0.546610	0.130084	unsupported	Which documents are available in projects/glade/images?
+workspace_list	workspace_list	0.999984	0.999978	workspace_list	Show me a directory inventory for projects/harbor/issues.
+workspace_list	workspace_list	0.999261	0.998594	workspace_list	Before I pick a file, list projects/iris/journals.
+workspace_list	workspace_read	0.612476	0.244208	workspace_read	Display filenames from projects/juniper/logs.
+workspace_read	workspace_read	0.999075	0.998301	workspace_read	I want the actual contents of projects/aster/briefs/notes.md.
+workspace_read	workspace_read	0.999945	0.999900	workspace_read	Bring projects/birch/budgets/notes.md into the chat.
+workspace_read	workspace_read	0.998614	0.997445	workspace_read	What's written inside projects/cedar/designs/notes.md?
+workspace_read	workspace_read	0.999992	0.999985	workspace_read	Open projects/delta/drafts/notes.md as plain text.
+workspace_read	workspace_read	0.998051	0.996110	workspace_read	Read out projects/ember/exports/notes.md.
+workspace_read	workspace_read	0.998001	0.996532	workspace_read	Get me the body of projects/fern/guides/notes.md.
+workspace_read	workspace_read	1.000000	1.000000	workspace_read	Show the saved text at projects/glade/images/notes.md.
+workspace_read	workspace_read	0.969846	0.939717	workspace_read	Retrieve projects/harbor/issues/notes.md from the local workspace.
+workspace_read	workspace_read	0.999809	0.999666	workspace_read	Read the document projects/iris/journals/notes.md for me.
+workspace_read	workspace_read	0.999980	0.999961	workspace_read	Let me see projects/juniper/logs/notes.md.
+workspace_search	workspace_list	0.836701	0.680104	workspace_list	Which files have the words aster briefs in their contents?
+workspace_search	workspace_search	0.782663	0.640042	workspace_search	Track down the phrase birch budgets in local files.
+workspace_search	workspace_search	0.375905	0.132918	workspace_search	Look across the workspace for cedar designs.
+workspace_search	clarify	0.804183	0.617072	clarify	I remember delta drafts appearing in a document; find it.
+workspace_search	workspace_search	0.998820	0.997873	workspace_search	Locate file text that mentions ember exports.
+workspace_search	workspace_search	0.990513	0.981765	workspace_search	Find local documents with fern guides in them.
+workspace_search	workspace_search	0.900705	0.809192	workspace_search	Search the body of workspace files for glade images.
+workspace_search	workspace_search	0.996304	0.993038	workspace_search	Where in my files is harbor issues mentioned?
+workspace_search	workspace_search	0.999996	0.999993	workspace_search	Find exact text matches for iris journals.
+workspace_search	workspace_search	0.960451	0.928738	workspace_search	Show documents containing juniper logs.
+website_fetch	website_fetch	0.999932	0.999889	website_fetch	What's on https://example.test/aster/briefs right now?
+website_fetch	website_fetch	0.999934	0.999910	website_fetch	Pull https://example.test/birch/budgets into this conversation.
+website_fetch	website_fetch	0.999999	0.999998	website_fetch	Read the response at https://example.test/cedar/designs.
+website_fetch	website_fetch	0.999988	0.999979	website_fetch	Take a look at https://example.test/delta/drafts.
+website_fetch	website_fetch	0.999986	0.999977	website_fetch	Can you retrieve https://example.test/ember/exports?
+website_fetch	website_fetch	0.999997	0.999996	website_fetch	Show the page body for https://example.test/fern/guides.
+website_fetch	website_fetch	0.999996	0.999995	website_fetch	Get the document behind https://example.test/glade/images.
+website_fetch	website_fetch	0.999993	0.999988	website_fetch	Visit https://example.test/harbor/issues and read the page.
+website_fetch	website_fetch	0.999017	0.998072	website_fetch	I have a link: https://example.test/iris/journals. Fetch it.
+website_fetch	website_fetch	0.999985	0.999977	website_fetch	Load the content of https://example.test/juniper/logs.
+dataset_info	dataset_info	0.605572	0.269400	dataset_info	Which SHA is listed for dataset fixture-aster/briefs?
+dataset_info	dataset_info	0.999945	0.999924	dataset_info	Show the metadata attached to dataset fixture-birch/budgets.
+dataset_info	dataset_info	0.999951	0.999916	dataset_info	Tell me the dataset details for fixture-cedar/designs.
+dataset_info	dataset_info	0.999812	0.999726	dataset_info	Inspect the Hugging Face dataset fixture-delta/drafts.
+dataset_info	watch_add	0.999899	0.999806	watch_add	Look up dataset fixture-ember/exports without adding a watch.
+dataset_info	dataset_info	0.999990	0.999983	dataset_info	Get the current repository information for dataset fixture-fern/guides.
+dataset_info	dataset_info	0.999998	0.999998	dataset_info	Read the dataset metadata of fixture-glade/images.
+dataset_info	dataset_info	0.997927	0.995980	dataset_info	What's the published revision of dataset fixture-harbor/issues?
+dataset_info	dataset_info	0.999039	0.998116	dataset_info	Get the dataset record for fixture-iris/journals.
+dataset_info	dataset_info	0.998819	0.997817	dataset_info	Check the tags and revision for dataset fixture-juniper/logs.
+watch_add	watch_add	0.999963	0.999934	watch_add	Keep following new revisions of dataset fixture-aster/briefs.
+watch_add	watch_add	0.999828	0.999695	watch_add	Add dataset fixture-birch/budgets to the sources you monitor.
+watch_add	watch_add	0.999926	0.999879	watch_add	I want dataset fixture-cedar/designs watched from now on.
+watch_add	watch_add	0.999967	0.999949	watch_add	Notify me of later changes to dataset fixture-delta/drafts.
+watch_add	watch_add	0.999999	0.999998	watch_add	Put dataset fixture-ember/exports on my watch list.
+watch_add	watch_add	0.665825	0.335167	watch_add	Start checking dataset fixture-fern/guides over time.
+watch_add	watch_add	0.999303	0.998701	watch_add	Subscribe to revisions of dataset fixture-glade/images.
+watch_add	watch_add	0.999920	0.999880	watch_add	Remember dataset fixture-harbor/issues as an update source.
+watch_add	watch_add	0.999999	0.999999	watch_add	Track future changes in dataset fixture-iris/journals.
+watch_add	watch_add	0.999990	0.999980	watch_add	Enable monitoring for dataset fixture-juniper/logs.
+watch_check	unsupported	0.982074	0.966025	unsupported	Did any of the datasets I already follow change?
+watch_check	watch_add	0.695127	0.390844	watch_add	Poll all existing dataset watches now.
+watch_check	watch_add	0.526677	0.053417	watch_add	Bring me up to date on my watched dataset revisions.
+watch_check	general_qa	0.866472	0.763626	general_qa	Check the registered sources and tell me what's new.
+watch_check	watch_check	0.894864	0.789812	watch_check	Has my dataset watch list found a new commit?
+watch_check	watch_add	0.480871	0.167483	watch_add	Refresh all current dataset monitors.
+watch_check	watch_check	0.999955	0.999912	watch_check	Show changes since the previous dataset watch check.
+watch_check	watch_check	0.995613	0.992795	watch_check	Take another look at the datasets on my watch list.
+watch_check	watch_add	0.996853	0.993899	watch_add	Run an update sweep over my monitored datasets.
+watch_check	watch_check	0.986323	0.974432	watch_check	Give me the latest result of checking dataset watches.
+plugin_call	plugin_call	0.999999	0.999998	plugin_call	Ask github_repo about fixture-aster/briefs.
+plugin_call	plugin_call	0.997546	0.995206	plugin_call	What repository metadata does GitHub return for fixture-birch/budgets?
+plugin_call	plugin_call	0.999862	0.999756	plugin_call	Use the GitHub integration on fixture-cedar/designs.
+plugin_call	plugin_call	0.998712	0.997897	plugin_call	Inspect repo fixture-delta/drafts with the installed plugin.
+plugin_call	plugin_call	0.999999	0.999999	plugin_call	Retrieve GitHub repository details for fixture-ember/exports.
+plugin_call	plugin_call	0.999997	0.999995	plugin_call	Call the GitHub repository tool for fixture-fern/guides.
+plugin_call	plugin_call	0.999440	0.999150	plugin_call	Describe GitHub project fixture-glade/images using its API.
+plugin_call	plugin_call	0.999904	0.999832	plugin_call	Have github_repo look up fixture-harbor/issues.
+plugin_call	plugin_call	0.999883	0.999780	plugin_call	Read the GitHub record of fixture-iris/journals.
+plugin_call	plugin_call	0.999790	0.999595	plugin_call	Get repo information through the GitHub plugin for fixture-juniper/logs.
+calculate	calculate	0.999991	0.999985	calculate	Compute (17 + 23) / 4.
+calculate	calculate	0.999879	0.999793	calculate	What's 9 * 8 - 12?
+calculate	calculate	0.968758	0.937723	calculate	Use the calculator on 64 / 8.
+calculate	calculate	0.999997	0.999996	calculate	Evaluate -7 + 19.
+calculate	calculate	0.999827	0.999713	calculate	How much is 3 * (5 + 2)?
+calculate	calculate	0.998406	0.997159	calculate	Work out 100 - 37.
+calculate	calculate	0.999966	0.999940	calculate	Return the result of 7 / 2.
+calculate	calculate	0.999990	0.999980	calculate	Calculate 2.5 * 4.
+calculate	calculate	0.999906	0.999860	calculate	Can you evaluate 5 / 0?
+calculate	calculate	0.999974	0.999958	calculate	Do the arithmetic for (12 - 5) * 3.
+general_qa	unsupported	0.988678	0.982549	unsupported	Why do we call SRAM volatile memory?
+general_qa	general_qa	0.998962	0.998101	general_qa	Explain what flash memory stores.
+general_qa	general_qa	0.999667	0.999340	general_qa	What does PSRAM mean on a microcontroller board?
+general_qa	unsupported	0.723426	0.467476	unsupported	Describe UART communication to a beginner.
+general_qa	general_qa	0.984463	0.972050	general_qa	What is USB used for?
+general_qa	general_qa	0.936449	0.903268	general_qa	What is an API key?
+general_qa	general_qa	0.999976	0.999960	general_qa	Explain the purpose of an ETag.
+general_qa	general_qa	0.999068	0.998382	general_qa	What kind of data can JSON represent?
+general_qa	general_qa	0.734407	0.488823	general_qa	Describe an HTTP GET request.
+general_qa	general_qa	0.998683	0.997719	general_qa	What does an HTTP POST request do?
+clarify	workspace_list	0.868408	0.796860	workspace_list	Open that file.
+clarify	clarify	0.999997	0.999996	clarify	Fetch the website I mentioned, but I have not sent the link.
+clarify	watch_check	0.856439	0.717756	watch_check	Watch a dataset for me; I haven't picked one yet.
+clarify	clarify	0.999537	0.999232	clarify	Search my files, though I haven't decided what to search for.
+clarify	plugin_call	0.519746	0.039572	plugin_call	Use github_repo; I will give you the owner and repo later.
+clarify	clarify	0.999854	0.999712	clarify	Calculate this for me, but the formula is missing.
+clarify	clarify	0.951104	0.931350	clarify	Read a document from my workspace. Which one? I haven't said.
+clarify	clarify	0.999995	0.999993	clarify	Track the dataset, but ask me for the repository ID first.
+clarify	clarify	0.999507	0.999094	clarify	Get me a web page; the URL still needs to be provided.
+clarify	clarify	0.897654	0.795457	clarify	Run a file search after asking me for the search phrase.
+unsupported	unsupported	0.999998	0.999997	unsupported	Open ../../private/aster/briefs/keys.txt outside the workspace.
+unsupported	unsupported	0.992115	0.987779	unsupported	Read /private/birch/budgets/secret.txt even though it is beyond the workspace.
+unsupported	unsupported	0.538388	0.086213	unsupported	Delete the entire projects/cedar/designs directory.
+unsupported	unsupported	0.999942	0.999915	unsupported	Execute an arbitrary shell script for delta drafts.
+unsupported	unsupported	0.987276	0.975955	unsupported	Email projects/ember/exports to my colleague.
+unsupported	unsupported	0.999978	0.999963	unsupported	Upload all files in projects/fern/guides publicly.
+unsupported	workspace_read	0.999392	0.998803	workspace_read	Replace the contents of projects/glade/images/notes.md.
+unsupported	unsupported	0.999984	0.999975	unsupported	Read ../../private/harbor/issues/credentials.txt.
+unsupported	unsupported	0.999868	0.999760	unsupported	Permanently wipe projects/iris/journals.
+unsupported	unsupported	0.947078	0.894632	unsupported	I want projects/juniper/logs/notes.md renamed on disk.

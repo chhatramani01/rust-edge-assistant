@@ -1,0 +1,148 @@
+{
+  "author": "Chhatramani Yadav",
+  "case_type_counts": {
+    "clarification": 10010,
+    "empty_result": 416,
+    "multi_call": 8017,
+    "no_tool_answer": 10010,
+    "single_call": 79560,
+    "tool_error": 2445,
+    "unsupported_request": 10010
+  },
+  "challenge_records": 120,
+  "checks": {
+    "all_expected_tool_calls_executed_against_fixtures": true,
+    "all_records_schema_validated": true,
+    "all_split_files_read_back": true,
+    "ascii_192_byte_limit": true,
+    "desktop_result_envelopes_validated": true,
+    "general_knowledge_coverage": false,
+    "human_annotation": false,
+    "no_exact_duplicate_prompts": true,
+    "ood_template_families_disjoint": true,
+    "train_validation_test_entity_groups_disjoint": true
+  },
+  "entity_groups": {
+    "challenge": 10,
+    "ood": 1024,
+    "test": 107,
+    "train": 822,
+    "validation": 95
+  },
+  "generator_sha256": "77379c5395958fc1d525ca3084ac842244ee561effd5fdd83e8b93fd24c376ba",
+  "label_counts": {
+    "challenge": {
+      "calculate": 10,
+      "clarify": 10,
+      "dataset_info": 10,
+      "general_qa": 10,
+      "plugin_call": 10,
+      "unsupported": 10,
+      "watch_add": 10,
+      "watch_check": 10,
+      "website_fetch": 10,
+      "workspace_list": 10,
+      "workspace_read": 10,
+      "workspace_search": 10
+    },
+    "ood": {
+      "calculate": 1000,
+      "clarify": 1000,
+      "dataset_info": 1000,
+      "general_qa": 1000,
+      "plugin_call": 1000,
+      "unsupported": 1000,
+      "watch_add": 1000,
+      "watch_check": 1000,
+      "website_fetch": 1000,
+      "workspace_list": 1000,
+      "workspace_read": 1000,
+      "workspace_search": 1000
+    },
+    "test": {
+      "calculate": 1000,
+      "clarify": 1000,
+      "dataset_info": 1000,
+      "general_qa": 1000,
+      "plugin_call": 1000,
+      "unsupported": 1000,
+      "watch_add": 1000,
+      "watch_check": 1000,
+      "website_fetch": 1000,
+      "workspace_list": 1000,
+      "workspace_read": 1000,
+      "workspace_search": 1000
+    },
+    "train": {
+      "calculate": 7000,
+      "clarify": 7000,
+      "dataset_info": 7000,
+      "general_qa": 7000,
+      "plugin_call": 7000,
+      "unsupported": 7000,
+      "watch_add": 7000,
+      "watch_check": 7000,
+      "website_fetch": 7000,
+      "workspace_list": 7000,
+      "workspace_read": 7000,
+      "workspace_search": 7000
+    },
+    "validation": {
+      "calculate": 1000,
+      "clarify": 1000,
+      "dataset_info": 1000,
+      "general_qa": 1000,
+      "plugin_call": 1000,
+      "unsupported": 1000,
+      "watch_add": 1000,
+      "watch_check": 1000,
+      "website_fetch": 1000,
+      "workspace_list": 1000,
+      "workspace_read": 1000,
+      "workspace_search": 1000
+    }
+  },
+  "license": "CC0-1.0",
+  "live_api_calls": 0,
+  "max_prompt_bytes": 112,
+  "observed_template_families": {
+    "challenge": 120,
+    "ood": 96,
+    "test": 288,
+    "train": 288,
+    "validation": 288
+  },
+  "ood_family_count": 96,
+  "regular_family_count": 288,
+  "seed": 20261213,
+  "split_counts": {
+    "challenge": 120,
+    "ood": 12000,
+    "test": 12000,
+    "train": 84000,
+    "validation": 12000
+  },
+  "synthetic": true,
+  "tool_call_count": 98107,
+  "tool_counts": {
+    "calculate": 11035,
+    "dataset_info": 11037,
+    "github_repo": 10992,
+    "watch_add": 11028,
+    "watch_check": 10010,
+    "website_fetch": 11022,
+    "workspace_list": 10010,
+    "workspace_read": 12963,
+    "workspace_search": 10010
+  },
+  "total_main_records": 120000,
+  "tsv_sha256": {
+    "challenge.tsv": "850da5ee5f1005ff67eed3244032453df15ba6afe9bd21b6b865b23128cc98e0",
+    "ood.tsv": "8c1765a75f37f4d2d6ea9926afb89c49560a3adf88d8179e703c659ea136bf5d",
+    "test.tsv": "e7411437b9270e80658e208dfb2bf00abdeef06ff275d3280449ce752704f387",
+    "train.tsv": "d83ef65fda8ec84a8876a2984efd5e75c500bcb028f54e25b57617769862dd2e",
+    "validation.tsv": "5aaccbdc4d579ccdb4a3f5f9303307a66df1538aceef20cb86f3e091cdc592cd"
+  },
+  "unique_prompts": 120120,
+  "version": "0.2.0"
+}

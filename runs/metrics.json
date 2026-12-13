@@ -1,0 +1,1423 @@
+{
+  "architecture": {
+    "activation": "ReLU",
+    "classes": 12,
+    "feature_extractor": "FNV1a word + character trigram capped counts, L2 normalized",
+    "features": 512,
+    "hidden": 48
+  },
+  "batch_size": 256,
+  "epochs": 24,
+  "evaluations": {
+    "challenge": {
+      "confusion_matrix": [
+        [
+          7,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ]
+      ],
+      "count": 120,
+      "float32_accuracy": 0.85,
+      "float32_correct": 102,
+      "float32_cross_entropy": 0.5976127269560798,
+      "int8_accuracy": 0.85,
+      "int8_correct": 102,
+      "per_class": [
+        {
+          "accuracy": 0.7,
+          "correct": 7,
+          "count": 10,
+          "label": "workspace_list"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 10,
+          "count": 10,
+          "label": "workspace_read"
+        },
+        {
+          "accuracy": 0.8,
+          "correct": 8,
+          "count": 10,
+          "label": "workspace_search"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 10,
+          "count": 10,
+          "label": "website_fetch"
+        },
+        {
+          "accuracy": 0.9,
+          "correct": 9,
+          "count": 10,
+          "label": "dataset_info"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 10,
+          "count": 10,
+          "label": "watch_add"
+        },
+        {
+          "accuracy": 0.4,
+          "correct": 4,
+          "count": 10,
+          "label": "watch_check"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 10,
+          "count": 10,
+          "label": "plugin_call"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 10,
+          "count": 10,
+          "label": "calculate"
+        },
+        {
+          "accuracy": 0.8,
+          "correct": 8,
+          "count": 10,
+          "label": "general_qa"
+        },
+        {
+          "accuracy": 0.7,
+          "correct": 7,
+          "count": 10,
+          "label": "clarify"
+        },
+        {
+          "accuracy": 0.9,
+          "correct": 9,
+          "count": 10,
+          "label": "unsupported"
+        }
+      ],
+      "quantization_prediction_changes": 0,
+      "thresholds": [
+        {
+          "accepted": 107,
+          "accepted_accuracy": 0.897196261682243,
+          "accepted_correct": 96,
+          "coverage": 0.8916666666666667,
+          "threshold": 0.8
+        },
+        {
+          "accepted": 99,
+          "accepted_accuracy": 0.9393939393939394,
+          "accepted_correct": 93,
+          "coverage": 0.825,
+          "threshold": 0.9
+        }
+      ],
+      "uncalibrated_softmax_ece_10_bins": 0.10324216360847155
+    },
+    "ood": {
+      "confusion_matrix": [
+        [
+          987,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13
+        ],
+        [
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          285,
+          715,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          878,
+          63,
+          42,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          940,
+          55,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          85,
+          0,
+          0,
+          908,
+          0
+        ],
+        [
+          0,
+          126,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          874
+        ]
+      ],
+      "count": 12000,
+      "float32_accuracy": 0.942,
+      "float32_correct": 11304,
+      "float32_cross_entropy": 0.2690826893246854,
+      "int8_accuracy": 0.9418333333333333,
+      "int8_correct": 11302,
+      "per_class": [
+        {
+          "accuracy": 0.987,
+          "correct": 987,
+          "count": 1000,
+          "label": "workspace_list"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "workspace_read"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "workspace_search"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "website_fetch"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "dataset_info"
+        },
+        {
+          "accuracy": 0.715,
+          "correct": 715,
+          "count": 1000,
+          "label": "watch_add"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "watch_check"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "plugin_call"
+        },
+        {
+          "accuracy": 0.878,
+          "correct": 878,
+          "count": 1000,
+          "label": "calculate"
+        },
+        {
+          "accuracy": 0.94,
+          "correct": 940,
+          "count": 1000,
+          "label": "general_qa"
+        },
+        {
+          "accuracy": 0.908,
+          "correct": 908,
+          "count": 1000,
+          "label": "clarify"
+        },
+        {
+          "accuracy": 0.874,
+          "correct": 874,
+          "count": 1000,
+          "label": "unsupported"
+        }
+      ],
+      "quantization_prediction_changes": 8,
+      "thresholds": [
+        {
+          "accepted": 11187,
+          "accepted_accuracy": 0.9710378117457763,
+          "accepted_correct": 10863,
+          "coverage": 0.93225,
+          "threshold": 0.8
+        },
+        {
+          "accepted": 10722,
+          "accepted_accuracy": 0.9795747062115276,
+          "accepted_correct": 10503,
+          "coverage": 0.8935,
+          "threshold": 0.9
+        }
+      ],
+      "uncalibrated_softmax_ece_10_bins": 0.022634342471758526
+    },
+    "test": {
+      "confusion_matrix": [
+        [
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000
+        ]
+      ],
+      "count": 12000,
+      "float32_accuracy": 1.0,
+      "float32_correct": 12000,
+      "float32_cross_entropy": 0.000019857824765525813,
+      "int8_accuracy": 1.0,
+      "int8_correct": 12000,
+      "per_class": [
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "workspace_list"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "workspace_read"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "workspace_search"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "website_fetch"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "dataset_info"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "watch_add"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "watch_check"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "plugin_call"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "calculate"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "general_qa"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "clarify"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "unsupported"
+        }
+      ],
+      "quantization_prediction_changes": 0,
+      "thresholds": [
+        {
+          "accepted": 12000,
+          "accepted_accuracy": 1.0,
+          "accepted_correct": 12000,
+          "coverage": 1.0,
+          "threshold": 0.8
+        },
+        {
+          "accepted": 12000,
+          "accepted_accuracy": 1.0,
+          "accepted_correct": 12000,
+          "coverage": 1.0,
+          "threshold": 0.9
+        }
+      ],
+      "uncalibrated_softmax_ece_10_bins": 0.00001986907919247945
+    },
+    "train": {
+      "confusion_matrix": [
+        [
+          7000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000
+        ]
+      ],
+      "count": 84000,
+      "float32_accuracy": 1.0,
+      "float32_correct": 84000,
+      "float32_cross_entropy": 0.000017464391315142183,
+      "int8_accuracy": 1.0,
+      "int8_correct": 84000,
+      "per_class": [
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "workspace_list"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "workspace_read"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "workspace_search"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "website_fetch"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "dataset_info"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "watch_add"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "watch_check"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "plugin_call"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "calculate"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "general_qa"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "clarify"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 7000,
+          "count": 7000,
+          "label": "unsupported"
+        }
+      ],
+      "quantization_prediction_changes": 0,
+      "thresholds": [
+        {
+          "accepted": 84000,
+          "accepted_accuracy": 1.0,
+          "accepted_correct": 84000,
+          "coverage": 1.0,
+          "threshold": 0.8
+        },
+        {
+          "accepted": 84000,
+          "accepted_accuracy": 1.0,
+          "accepted_correct": 84000,
+          "coverage": 1.0,
+          "threshold": 0.9
+        }
+      ],
+      "uncalibrated_softmax_ece_10_bins": 0.00001748022720927284
+    },
+    "validation": {
+      "confusion_matrix": [
+        [
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000
+        ]
+      ],
+      "count": 12000,
+      "float32_accuracy": 1.0,
+      "float32_correct": 12000,
+      "float32_cross_entropy": 0.000018816060724065645,
+      "int8_accuracy": 1.0,
+      "int8_correct": 12000,
+      "per_class": [
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "workspace_list"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "workspace_read"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "workspace_search"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "website_fetch"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "dataset_info"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "watch_add"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "watch_check"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "plugin_call"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "calculate"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "general_qa"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "clarify"
+        },
+        {
+          "accuracy": 1.0,
+          "correct": 1000,
+          "count": 1000,
+          "label": "unsupported"
+        }
+      ],
+      "quantization_prediction_changes": 0,
+      "thresholds": [
+        {
+          "accepted": 12000,
+          "accepted_accuracy": 1.0,
+          "accepted_correct": 12000,
+          "coverage": 1.0,
+          "threshold": 0.8
+        },
+        {
+          "accepted": 12000,
+          "accepted_accuracy": 1.0,
+          "accepted_correct": 12000,
+          "coverage": 1.0,
+          "threshold": 0.9
+        }
+      ],
+      "uncalibrated_softmax_ece_10_bins": 0.000018858253955841065
+    }
+  },
+  "float32_file_bytes": 100864,
+  "int8_file_bytes": 25648,
+  "labels": [
+    "workspace_list",
+    "workspace_read",
+    "workspace_search",
+    "website_fetch",
+    "dataset_info",
+    "watch_add",
+    "watch_check",
+    "plugin_call",
+    "calculate",
+    "general_qa",
+    "clarify",
+    "unsupported"
+  ],
+  "nearest_centroid_baseline": {
+    "challenge": {
+      "accuracy": 0.7916666666666666,
+      "correct": 95,
+      "count": 120
+    },
+    "ood": {
+      "accuracy": 0.8441666666666666,
+      "correct": 10130,
+      "count": 12000
+    },
+    "test": {
+      "accuracy": 0.911,
+      "correct": 10932,
+      "count": 12000
+    },
+    "train": {
+      "accuracy": 0.9123333333333333,
+      "correct": 76636,
+      "count": 84000
+    },
+    "validation": {
+      "accuracy": 0.913,
+      "correct": 10956,
+      "count": 12000
+    }
+  },
+  "notes": [
+    "Synthetic template data is not evidence of open-domain generalization.",
+    "Challenge prompts are AI-authored, not independent human evaluation.",
+    "Softmax scores are uncalibrated and never grant tool authorization.",
+    "INT8 weight storage with floating-point arithmetic; no integer-only kernel.",
+    "Training and evaluation run on host CPU, not ESP32."
+  ],
+  "optimizer": "AdamW",
+  "parameters": 25212,
+  "seed": 20261213,
+  "selected_epoch": 24,
+  "selection": "lowest validation cross entropy",
+  "training_examples": 84000,
+  "training_seconds": 9.354086686,
+  "version": "0.2.0",
+  "weight_decay": 0.0001,
+  "workspace_bytes": 2288
+}

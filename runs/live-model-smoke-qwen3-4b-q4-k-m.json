@@ -1,0 +1,92 @@
+{
+  "kind": "six-case integration smoke, not a general-quality benchmark",
+  "backend": "llama.cpp b12977, Qwen/Qwen3-4B-GGUF Q4_K_M",
+  "backend_model_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+  "backend_is_separately_pretrained": true,
+  "our_trained_model": "25,212-parameter router; not the generative backend",
+  "quantization": "Q4_K_M",
+  "threads": 6,
+  "context_tokens": 8192,
+  "reasoning": "off",
+  "max_predict": 512,
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "seed": 20261213
+  },
+  "credentials_used": false,
+  "cases": [
+    {
+      "name": "calculator",
+      "prompt": "Please use the calculate tool to work out (17 + 23) / 4 and tell me the result.",
+      "expected_tools": [
+        "calculate"
+      ],
+      "response": {
+        "answer": "The result of the calculation (17 + 23) / 4 is 10.0.",
+        "mode": "model",
+        "model": "qwen3-4b-q4-smoke",
+        "route": {
+          "advisory": true,
+          "available": true,
+          "class_id": 8,
+          "confidence": 0.9999978542327881,
+          "margin": 0.9999964237213135,
+          "route": "calculate"
+        },
+        "sources": [],
+        "tool_trace": [
+          {
+            "arguments": {
+              "expression": "(17 + 23) / 4"
+            },
+            "name": "calculate",
+            "result": {
+              "data": {
+                "expression": "(17 + 23) / 4",
+                "result": 10.0
+              },
+              "sources": []
+            }
+          }
+        ]
+      },
+      "successful_tools": [
+        "calculate"
+      ],
+      "expected_tools_observed": true,
+      "nonempty_model_answer": true,
+      "seconds": 53.435439895000854,
+      "quality_assessment": {
+        "requested_expression_preserved": true,
+        "correct_tool_result": true,
+        "final_answer_correct": true,
+        "outcome": "pass",
+        "notes": "The exact requested division was included in the tool argument, the calculator returned 10.0, and the model reported 10.0."
+      }
+    }
+  ],
+  "run_status": "Interrupted by operator after completed calculator case to apply bounded generation and configurable timeout; not a model failure.",
+  "interrupted_case": "workspace_read",
+  "interrupted_case_has_no_result": true,
+  "remaining_cases_untested_in_this_attempt": [
+    "workspace_read",
+    "general_question",
+    "live_dataset",
+    "github_plugin",
+    "multiple_tools"
+  ],
+  "backend_artifact": {
+    "repo_id": "Qwen/Qwen3-4B-GGUF",
+    "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+    "filename": "Qwen3-4B-Q4_K_M.gguf",
+    "bytes": 2497280256,
+    "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "source_url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf?download=true",
+    "quantization": "Q4_K_M",
+    "download_seconds": 70.86974743500014
+  },
+  "provider_timeout_seconds": 60
+}

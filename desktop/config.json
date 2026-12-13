@@ -1,0 +1,9 @@
+{
+  "listen": "127.0.0.1:8765",
+  "workspace_root": "demo-workspace",
+  "allowed_hosts": ["huggingface.co", "api.github.com", "www.rust-lang.org"],
+  "provider": null,
+  "plugins_dir": "plugins",
+  "state_file": "state.json",
+  "watch_interval_seconds": 300
+}

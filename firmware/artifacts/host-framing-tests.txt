@@ -1,0 +1,12 @@
+   Compiling esp32s3-router v0.2.0 (/workspace/scratch/7b8510fbb2be/rust-personal-assistant/firmware/esp32s3-router)
+    Finished `test` profile [optimized + debuginfo] target(s) in 0.20s
+     Running unittests src/lib.rs (target/x86_64-unknown-linux-gnu/debug/build/esp32s3-router/5c1ce73d8885384d/out/esp32s3_router-5c1ce73d8885384d)
+
+running 4 tests
+test tests::crlf_yields_one_event_and_control_bytes_are_not_silently_removed ... ok
+test tests::invalid_ascii_line_is_rejected_and_next_line_recovers ... ok
+test tests::oversized_line_cannot_execute_its_valid_prefix_or_suffix ... ok
+test tests::exact_limit_is_one_complete_line ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

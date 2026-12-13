@@ -1,0 +1,35 @@
+{
+  "release": "0.2.0",
+  "date": "2026-12-13",
+  "router_core_tests": 4,
+  "trainer_tests": 2,
+  "desktop_rust_tests": 13,
+  "firmware_host_framing_tests": 4,
+  "serial_bridge_tests": 5,
+  "ui_approval_handler_test": true,
+  "desktop_javascript_syntax_checked": true,
+  "desktop_release_built_on": "x86_64-unknown-linux-gnu",
+  "router_cross_compiled_targets": [
+    "aarch64-linux-android",
+    "riscv32imc-unknown-none-elf"
+  ],
+  "firmware_linked_target": "xtensa-esp32s3-none-elf",
+  "firmware_image_inspected_with": "esptool 5.7.0",
+  "model_identical_inside_elf_and_merged_image": true,
+  "dataset_all_rows_arrow_loaded": 120120,
+  "dataset_decoded_tool_results_verified": 98107,
+  "private_hf_dataset_metadata_test": true,
+  "watch_baseline_no_duplicate_event_test": true,
+  "live_website_fetch_test": true,
+  "physical_board_flash_or_execution_test": false,
+  "physical_board_latency_or_power_test": false,
+  "real_browser_visual_test": false,
+  "windows_macos_desktop_execution_test": false,
+  "notes": [
+    "Test counts are recorded from component test outputs, not a single test command.",
+    "Mock provider tests validate protocol, not language-model quality.",
+    "See live-model reports for pretrained-backend successes, failures and untested cases."
+  ],
+  "watch_change_with_synthetic_prior_revision_test": true,
+  "final_desktop_binary_sha256": "c2912566e9471a61f762b463ec502c3201b1e4d715446aa32a3439619458c4ea"
+}
